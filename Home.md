@@ -204,7 +204,8 @@ You can load games that do not work on the carousel in Media Access.
 
 How To Load Media Access
 =========================
-Load Classic Mode then press Menu button and then select Media Access then its File browser with pop up and you see the files on the USB Drive, the File Loader dose not work it can not read the files from the USB Stick, I have tried to fix it but it just will not see the file on the USB, you can not load 2,3 and 4 disk games in it anyway, you can only do that in Media Access.
+If you click on the Gamelist Slot that on the carousel of game covers, that tells you what gamelist your on(like for Favorites Gamelist: Games Favorites 1) that is highlighted when you load a Carousel Gamelist in the CGC, and then press fire, it will load Basic(Classic Mode) for you, then all you do is press Menu button on THEC64 Joystick and then select Media Access, then its File browser with pop up on the screen and you can see the files on the USB Drive.
+The File Loader dose not work it can not read the files from the USB Stick, I have tried to fix it but it just will not see the file on the USB, you can not load 2,3 and 4 disk games in it anyway, you can only do that in Media Access.
 You do not need 2 file browsers on THEC64 anyway.
 
 3.PCUAE Restore Toolkit.

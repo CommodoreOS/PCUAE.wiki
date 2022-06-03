@@ -86,7 +86,9 @@ Only run this again to remove the script from firmware if needed.
 DO NOT disable or enable this over and over, cause you could mess-up your firmware, use the Autoboot Mode Button after you have used Add/Remove Script Button to disable/enable it, if you need too, more info on Autoboot Mode is at 7. How to use Autoboot Mode.
 
 PCUAE Key Combinations
+=======================
 PCUAE Mode
+==============
 For more info on the Modes in PCUAE, go to How to Use the Modes is at section 13 of this WIKI.
 CTRL and the F Keys – Press and Hold Down the CTRL key and then press the F key you want to use for 2 seconds in PCUAE Mode below.
 
@@ -117,6 +119,7 @@ RT = Right Triangle button, Menu = The Menu button on THEC64 Joystick.
 There are mode detail below about the Modes in section 13 of this WIKI.
 
 PCUAE Mode TheCarousel v1.3.2/1.5.2/1.6.1 C64 Joystick Swap/Soft/Hard Reset/Freeze Keys/Buttons.
+=============================================================================================================
 These Shortcut Keys/Buttons ONLY work on TheCarousel v1.3.2/1.5.2/1.6.1 and on the C64 Mode Only, they are not available for the VIC20 Mode.
 Press these Shortcut Keys/Buttons below only on the C64 Screen or in a C64 Game that is running from the Carousel.
 
@@ -190,11 +193,19 @@ If using Classic Mode C64/VIC20 BASIC Screen, use CTRL+F7 to load the PCUAE Opti
 There are more options in this menu for you to try out, more info about that in a other section of this wiki.
 
 The Carousel Gamelist Changer(CGC)
+======================================
 Press and Hold CTRL(Menu) and then hold down F1(Left Fire) for 3 or 4 seconds to launch the Carousel Gamelist Changer screen.
 Select one of the gamelist on the screen to load in the Carousel.
 Make your own carousels on the PC with PCUAE Manager.
 Each carousel can hold up to 255 entries.
 Look below for more info on How to Load Gamelists in CGC.
+
+You can load games that do not work on the carousel in Media Access. 
+
+How To Load Media Access
+=========================
+Load Classic Mode then press Menu button and then select Media Access then its File browser with pop up and you see the files on the USB Drive, the File Loader dose not work it can not read the files from the USB Stick, I have tried to fix it but it just will not see the file on the USB, you can not load 2,3 and 4 disk games in it anyway, you can only do that in Media Access.
+You do not need 2 file browsers on THEC64 anyway.
 
 3.PCUAE Restore Toolkit.
 =========================
@@ -232,7 +243,7 @@ Boot into the Firmware Carousel to upgrade the machine then once the firmware is
 If you try to upgrade the firmware using the PCUAE USB Drive without going into TheCarousel Firmware, it will overwrite PCUAE and corrupt it, In this case
 you will need to format the PCUAE USB Drive and reinstall PCUAE again so PLEASE BE CARFUL
 
-Alternatively you can power down the machine, remove PCUAE USB Drive and update the firmware using a clean USB Drive.
+Alternatively you can power down the machine, remove PCUAE USB Drive and update the firmware using a clean USB Stick or SD Card.
 Reinsert PCUAE USB Drive, restart the machine to Start PCUAE again or Start PCUAE by using the fake update in settings if it does not autoboot.
 
 6.How to use Gadget Mode

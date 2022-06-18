@@ -2,10 +2,13 @@ PCUAE WIKI
 ============
 PCUAE WIKI – UPDATED – 24 – 03 – 2022 – Added Update to PCUAE Network Mode Section.
 
+PCUAAE will be added to this at the back of the Wiki .
+
 REMEMBER to export Favorites 1 gamelist from PCUAEManager onto the PCUAE USB Stick otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do.
 
 1.About PCUAE and Overview
 ===========================
+
 PCUAE Overview – Quick Start Guide, Modes, Options, Shortcut Keys.
 
 PCUAE is a series of scripts and modifications, it allows you to run games from USB on the Carousel and different versions of the Carousels and different Modes on the machines, For THEC64 Mini, THEC64 Maxi and THEVIC20. It is been developed by Spannernick.
@@ -26,16 +29,15 @@ Main Modes
 
 1. PCUAE Mode – Enhanced with multiple 254 Game Slots per Carousel and 1 Info Game Slot for info on what Carousel your on, and a Favorites Carousel for the games you like the most, Add games using PCUAEManager.
 2. Amiga Mode – Run it as A1200 with Classic Workbench 1.3 or load games with Tiny Launcher or AGS using WHDLoad from HDF(Amiga Hard Drive File).
-3. Linux Mode – Turn the machine in to a Linux system, you can edit CJM files or edit D64 files with this so do not need to use a PC to do it, Eg: Enable Accurate Disk by editing the D64 File with _AD and change it name to Game_AD.d64 to load in it Media Access in THEC64.
-4. Firmware Mode – Run standard Carousel, upgrade your firmware.
-5. RA Mode – Run Retroarch and most of its Emulators.
-6. VICE Mode – 7 Classic Machines(PET, VIC20, C64, PLUS/4, C128, C64 DTV and Super C64) with VICE Menu options.
+3. Linux Mode –  Turn the machine in to a Linux system, you can edit CJM files or edit D64 files with this so do not need to use a PC to do it, Eg: Enable Accurate Disk by editing the D64 File with _AD and change it name to Game_AD.d64 to load in it Media Access in THEC64.
+4. Firmware Mode - Run standard Carousel, upgrade your firmware.
+5. RA Mode – Run Retroarch or Pandory on THEA500 and most of its Emulators.
+6. VICE Mode - 7 Classic Machines(PET, VIC20, C64, PLUS/4, C128, C64 DTV and Super C64) with VICE Menu options.
 
 Optional Modes
-1. Gadget Mode – Connect to a PC and access the PCUAE USB stick and Export games from PCUAE Manager to PCUAE USB stick.
-2. PCUAE Firmware Mode – Run the Virtual Firmware in PCUAE.
-3. Restore Toolkit – Backup or Flash the Full NAND CHIP(Where the firmware is stored) on the machines. This now works on both THEC64 Mini and Maxi FEL Modes, it needs PCUAE Firmware Mode enabled to work though.
-4. PCUAE Network Mode – Connect to the internet to load BBS boards in VICE Mode(PCUAE1.9.0b1).
+1. Gadget Mode - Connect to a PC and access the PCUAE USB stick and Export games from PCUAE Manager to PCUAE USB stick.
+2. Restore Toolkit – Backup or Flash the Full NAND CHIP(Where the firmware is stored) on the machines. This now works on both THEC64 Mini and Maxi FEL Modes, it needs PCUAE Firmware Mode enabled to work though.
+3. PCUAE Network Mode – Connect to the internet to load BBS boards in VICE Mode(PCUAE1.9.0b1).
 
 N.B. Gadget Mode has 2 sub modes:
 
@@ -48,6 +50,7 @@ Quick Start Guide
 ===================
 How to install PCUAE
 =====================
+
 To install PCUAE download PCUAE Manager from [here](https://1drv.ms/u/s!AsiWKsjhQ2jek94vKS00-7aWA1BVcQ?e=ighOmn).
 You install PCUAE Manager the same way you do with PCUAE, but pick a location on your PC not on the PCUAE USB Drive, it will install to the C: drive under C:\Games\Project Carousel USB/PCUAE Manager folder if you do not change it, once its installed click on its icon on the desktop to load PCUAE Manager.
 Open PCUAE Manager and click on the PCUAE Tab and you will see PCUAE Install to a USB drive, click on that item.
@@ -62,6 +65,7 @@ It should take about 40 seconds for PCUAE to boot up and show the first carousel
 
 How to Install a Mode Pack
 =============================
+
 To install a Mode Pack, its very easy, you download them from PCUAE Manager and then install them to the PCUAE USB drive.
 
 If you want to add the Modes Packs then install them the same way as How to install PCUAE, Click on `PCUAE Tab` then click on `Mode Packs` then click on `Install Amiga Mode`, `Install Atari Mode`, `Install Linux Mode`, `Install Retroarch Mode` or `Install Vice Mode`.
@@ -85,8 +89,10 @@ Modes will not work until you Add Autoboot Start-Up Script to the firmware.
 Only run this again to remove the script from firmware if needed.
 DO NOT disable or enable this over and over, cause you could mess-up your firmware, use the Autoboot Mode Button after you have used Add/Remove Script Button to disable/enable it, if you need too, more info on Autoboot Mode is at 7. How to use Autoboot Mode.
 
+
 PCUAE Key Combinations
 =======================
+
 PCUAE Mode
 ==============
 For more info on the Modes in PCUAE, go to How to Use the Modes is at section 13 of this WIKI.
@@ -706,3 +712,130 @@ There is an option in VICE Configuration Menu that enables Full Height Display, 
 The screen is a bit smaller but better than when stretched and not the right aspect ratio. It is hard to get a proper size screen on THEC64 Mini because of resolution limitations.
 You can disable the CTRL key shortcuts in VICE Mode if you want to use the keyboard in Basic. This is useful in Vice Mode to avoid launching a different Vice machine while typing a program.
 Press CTRL key and Forward Slash (CTRL+/) Keys on THEC64 Maxi/VIC20 or on a USB PC keyboard on THEC64 Mini to disable or enable the CTRL key combination.
+
+
+PCUAAE Info
+============
+
+Pandory Mode added to The Mode Changer and with New Background Music and 50/60hz switch under Bash Playlist, this only works in PCUAAE if you run Pandory from USB Menu then it will load Pandory normally.
+
+Pandory and PCUAAE in Action… https://youtu.be/lteh5z8EYc8
+
+Pandory is now called RA Mode so its inline with PCUAE and Workbench Mode is now AMIGA Mode.
+
+You will need to download AMiNIMiga from its website to use it in AMIGA Mode... https://www.aminimiga.com
+Pandory Download link … https://github.com/emuchicken/pandory-a500/?fbclid=IwAR1pvE_1kYJXwSttG64coDvgdeyOiIUmXojErOfDvR6ij9soWvNO4oTnvM4
+
+IMPORTANT
+===========
+INSTALL PCUAAE AND ACTIVATE AUTOBOOT MODE BEFORE installing The NEW UPDATE FROM RGL v1.1.0 or 1.1.1, HOST RUN had been REMOVED from Amiberry now, HOST RUN Works IN PCUAAE only.
+You WILL NOT be able to run PCUAAE if you have updated before installing PCUAAE Autoboot Mode.
+You will now have to wait for another hack to come out that will allow you to run Linux code from within the carousel, like the Fake Update on PCUAE and THEC64.
+
+How to install PCUAAE on the USB Stick
+=================================
+1. Make Sure the USB Stick uses Fat32 and Master Boot Record.
+2. Install PCUAAE to a USB Stick, Click on its setup file and browse to the USB Stick you want to use PCUAAE on, and then click on Install button.
+3. Run PCUAAE Startup LHA file in A500-Games Folder in the USB Menu.
+4. Activate Autoboot Mode, it will ask you if you want to when you start PCUAAE from PCUAAE Startup LHA.
+5. Once its finished activating Autoboot Mode, let it restart the machine, if it installed correctly it will reboot back into PCUAAE.
+6. Turn off A500 and install Pandory to the root of the USB Stick.
+7. Plug USB Stick back in A500 and turn it on and wait for PCUAAE to boot up.
+8. start The Mode Changer, hold down Menu button and X button together for 2 seconds or until screen goes black. when the menu comes up pick Pandory Mode and wait for it to load Pandory.
+9. Your done... :) if you want to run another Mode just do the same but install and pick a different Mode, the modes are on Github too, download them from PCUAAE Release 1.0.7, link below.
+
+The Carousel Version Changer
+=============================
+1. You can change the carousel version from TheCarousel Manhattan v1.0.0 to v1.1.1 and back.
+2. Press Home+Y or CTRL+F3 on a keyboard to load up The Carousel Changer.
+3. Pick one of the carousels in the menu, TheCarousel Manhattan v1.0.0 or TheCarousel Manhattan v1.1.1 and it will load that version.
+4. Host-Run support is on TheCarousel Manhattan v 1.0.0 and ADF support is on TheCarousel Manhattan v1.1.1.
+and thats it for now, hope this helps.
+
+The Mode Changer
+==================
+1. You can change the Modes with Menu+X buttons or on the keyboard CTRL+F5.
+2. You need to install the Modes you want, just run the Mode Set Pack you want to install and install it to the root of the USB Stick.
+3. You can download the Mode packs from PCUAAE v1.07... https://github.com/CommodoreOS/PCUAAE/releases/tag/PCUAAEv1.0.7.
+4. You install the modes the same way as PCUAAE, install them to the USB Stick your using for PCUAAE and to the root of the USB Stick.
+5. Pandory Mode is now available so if you pick its mode then you turn off the A500 and back on it will load it again, Download link is above, all modes are like that, they all start from starting PCUAAE and THE A500 Mini.
+
+There was a error in the Autoboot Mode Setup `PCUAAE Autoboot Mode First Boot Up` it was making 2 Autoboot scripts in the firmware cause one line had a `t` missing on the end of its line, this is fixed now.
+
+Rerun the Autoboot Mode setup using the PCUAAE_StartUp.LHA file so load PCUAAE from USB Media Access but remove first the file on the root of the USB Stick called `autoboot_fake_update_disabled` if you have not done a clean install otherwise it will skip it, it should refresh Autoboot Mode and remove the other script from the firmware if it's there, so there is only one then reboot PCUAAE.
+
+or you could do a clean install but keep all the modes(WORKBENCH_Mode, LINUX_Mode, VICE_Mode and so on) and delete the PCUAE_Mode folder too, that way you do not need to install the Modes again, just reinstall PCUAAE again.
+
+About AMIGA Mode
+=====================
+How To Exit Workbench
+======================
+
+Workbench Mode is in the latest release.
+
+There are two ways...
+1. In `AMIGA Mode` you can press `Menu button` or `Home Button` to get out of `Workbench` and after Workbench reloads, `let it load up first or you could corrupt Workbench`, once its finished loading then pull out the Power Cable for 2 seconds then plug it back in and `The Mode Changer` should come up then select `PCUAAE Mode` to get out of it, it was the only way I could do it, we really need our own version of Amiberry, or RGLs Amiberry code needs changing and then recompiled so the Menu and Home buttons do nothing.
+
+2. You can use a `USB Keyboard`, plug the keyboard in before turning on `THEA500 Mini` otherwise the keyboard will not work, then on the `Workbench Screen` press `CTRL+F5` to load `The Mode Changer`.
+
+So to do things in `PCUAAE` you need to press `Menu Button` and then the other button so like: `Menu+X` for `The Mode Changer` and `Menu+Y` for `The Carousel Version Changer` but you can not do that in `AMIGA Mode` cause `Amiberry` crashes when you press the `Menu button` its better to use a `USB Keyboard` to exit from it.
+
+About the other Modes
+======================
+It has 5 modes that you can add by installing them, PCUAAE Mode comes with the Main PCUAAE Setup install so thats why there are 6 Modes.
+
+I call them Modes cause RGL added to THEC64 - Carousel Mode, Classic Mode and Boot Mode so that gave me the idea and they are like modules, part of a module progream that has other modules added to it, to give it more functionality.
+
+Run the Mode Setup.exe by double clicking on its setup file and then click on browse to find the PCUAAE USB Stick you want to use the Mode on, and then click on Extract button to start the install and wait for it to finish, once finished it will disappear.
+
+Modes can be downloaded from PCUAAE v1.0.7 release... https://github.com/CommodoreOS/PCUAAE/releases/tag/PCUAAEv1.0.7
+
+Look for the Mode Packs in PCUAAE v1.0.7 release, they are named like this: 
+
+`pcuaae-atari-mode-pack-1.0.7-setup.exe`
+`pcuaae-linux-mode-pack-1.0.7-setup.exe`
+`pcuaae-vice-mode-pack-1.0.7-setup.exe`
+
+1. PCUAAE Mode - Load TheCarousel Manhattan v1.0.0 or 1.1.1.
+2. AMIGA Mode - Run AMiNIMiga, Your own Workbench or Built-in Workbench.
+4. ATARI Mode - You can run ATARI 800, 800XL/XE and 5200 Emulators, like on PCUAE.
+5. LINUX Mode - [Based on LXDE](http://www.lxde.org), made by jj0 post here https://thec64community.online/thread/487/thec64-windows-mod.
+7. VICE Mode - Run 7 CBM Machines from the VICE Emulator with VICE Mode Config Menu.
+8. RA Mode - Pandory With New Background Music and 50/60hz switch under Bash Playlist.
+
+You will need to download AMiNIMiga from its website... https://www.aminimiga.com/
+Pandory Download link ... https://github.com/emuchicken/pandory-a500/?fbclid=IwAR1pvE_1kYJXwSttG64coDvgdeyOiIUmXojErOfDvR6ij9soWvNO4oTnvM4
+
+How to use Autoboot Mode
+======================
+You can now activate Autoboot Mode by using the Autoboot Mode Yes/No Screen that comes up automatically when you run the PCUAAE from the USB Media Access for the first time so all you do is press the YES button on the screen to activate Autoboot and thats it, it will only come up one then never again until you remove the file called **autoboot_fake_update_disabled** on the root of the USB Stick.
+
+If you have Autoboot Start-Up Script in the firmware already and remove the file it will refresh the script on the firmware, a easy quick way of updating it.
+
+To Change Autoboot Mode just load up Autoboot Mode in The Mode Changer.
+
+N.B. Autoboot adds a small file(script) on to the firmware. It lies dormant if no USB with PCUAAE on is inserted into a USB port and boots to stock firmware. You would not know that is was there.
+
+Alternatively boot to firmware and use the USB Media Access option to launch PCUAE, but some modes may not work.
+
+You need to first Activate Autoboot by adding the Autoboot Start-Up Script, to the firmware, do this first before anything else, look at Add/Remove Autoboot Start-Up Script Button below if you have not activated Autoboot Mode yet.
+
+Autoboot Mode Button
+=====================
+To Turn ON or OFF Autoboot Mode select Autoboot Mode Button, Its the safest option to turn it on and off cause it writes only to the USB Stick.
+
+Autoboot Mode is ON but you need to install the Start Up Script first to activate Autoboot Mode, Autoboot Mode is OFF until you do.
+
+You should see the screen say Autoboot ON or Autoboot OFF when you turn it Off or On using the Autoboot Mode Button.
+
+Add/Remove Autoboot Start-Up Script Button 
+===========================================
+If you want to Add/Remove Autoboot Start-Up Script to/from Firmware then select Add/Remove Script Button and then just press Yes or No buttons when it asked if you want to Add or Remove it.
+ 
+This needs copying to the firmware (only once) to enable Autoboot Mode. 
+
+Modes will not work until you Add Autoboot Start-Up Script to the firmware. 
+
+Only run this again to remove the script from firmware if needed. 
+
+DO NOT disable or enable this over and over, cause you could mess-up your firmware, use the Autoboot Mode Button after you copied the Autoboot Start-Up Script to the firmware to turn it off or on, if you need too.

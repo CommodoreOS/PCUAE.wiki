@@ -63,7 +63,7 @@ Make sure the carousel from the firmware has loaded and PCUAE USB stick is in on
 Highlight Spanner Icon(Device Settings) then press LFire then Highlight System Information then press LFire again, you will see a Fake Update in there called theC64-9_9_90.bin, Now Highlight Apply Button and then press LFire for the last time, PCUAE will start and you will see a black screen for about 5 or 10 seconds and you should see the Autoboot Mode Screen appear so you can activate Autoboot Mode, if you want to activate it then press LFire on Yes or No buttons on the screen, if Yes then it will Activate Autoboot and copy the Autoboot Start-up Script to the firmware so PCUAE can Autoboot, if No then it will continue to load PCUAE, this screen will only show once, once its closes the screen you should see Two Boot Screens, RGL Boot Screen, the machines boot screen and then PCUAE Boot Screen then a black screen again for 10 seconds, maybe a little longer, then it will boot into TheCarousel Firmware if you have not exported Favorites 1 with PCUAE Manager.
 It should take about 40 seconds for PCUAE to boot up and show the first carousel, it will boot into the same carousel your machine uses but in PCUAE Mode but only if you have exported Favorites 1, it only needs Favorites 1 Gamelist View to load into PCUAE Mode if its not included then TheCarousel Firmware will load.
 
-How to Install a Mode Pack
+How to Install a Mode Pack - Not for in PCUAAE
 =============================
 
 To install a Mode Pack, its very easy, you download them from PCUAE Manager and then install them to the PCUAE USB drive.
@@ -95,10 +95,10 @@ PCUAE Key Combinations
 
 PCUAE Mode
 ==============
-For more info on the Modes in PCUAE, go to How to Use the Modes is at section 13 of this WIKI.
+For more info on the Modes in PCUAE, go to... `How to Use the Modes`, its at section 13 of this WIKI.
 CTRL and the F Keys – Press and Hold Down the CTRL key and then press the F key you want to use for 2 seconds in PCUAE Mode below.
 
-CTRL+F1 – Carousel Gamelist Changer – Select one of the gamelist on the screen to load in the Carousel(in next version of PCUAE).
+CTRL+F1 – Carousel Gamelist Changer – Select one of the gamelist on the screen to load in the Carousel(in next version of PCUAE) - Not Available in PCUAAE
 CTRL+F3 – Carousel Version Changer – Change to a different carousel version(1.0.5,1.3.2,1.5.2).
 CTRL+F5 – Mode Changer – Change to a different Mode(Amiga, Atari, Linux, Retroarch, VICE Modes).
 CTRL+F7 – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
@@ -108,12 +108,12 @@ CTRL+RESTORE – Reboot the Machine(CTRL+TAB on a USB PC Keyboard) – This make
 THEC64 Joystick Button Combinations
 Menu, Fire and the Triangle buttons – Press and Hold the Menu Button and then press the Left Fire, Right Fire or the Left, Right Triangle buttons you want to use for 2 seconds in PCUAE Mode, this makes it easier for you use PCUAE mode on THEC64 Mini, THEC64 Joystick now works in the menus on THEC64 Mini too now.
 
-Menu+Left Triangle Button – Carousel Version Changer – Change to a different Carousel version(1.0.5,1.3.2,1.5.2,1.6.1).
-Menu+Right Triangle Button – Mode Changer – Change to a different Mode(Amiga, Atari, Linux, Retroarch, VICE Modes).
+Menu+Left Triangle Button(PCUAAE - Menu+Y) – Carousel Version Changer – Change to a different Carousel versions(1.0.5,1.6.1)(PCUAAE - 1.0.0, 1.1.1.
+Menu+Right Triangle Button(PCUAAE - Menu+X) – Mode Changer – Change to a different Mode(Amiga, Atari, Linux, Retroarch, VICE Modes).
 Menu+Left Fire 1 Button – TheCarousel Gamelist Changer – Change to a different Carousel Gamelist thats been added with the PCUAE Manager.
-Menu+Right Fire 2 Button – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
+Menu+Right Fire 2 Button – PCUAE Options Menu(PCUAAE - Menu+A) – A menu with options in it for PCUAE Mode.
 
-2.How To Start A Mode
+2.How To Start A Mode Not Available in PCUAAE
 =====================
 Make sure you install the Mode you want to use first from the PCUAE Manager if its not installed already, the Mode Changer will show you what Modes are installed before running the Mode Changer Menu.
 
@@ -126,24 +126,13 @@ There are mode detail below about the Modes in section 13 of this WIKI.
 
 PCUAE Mode TheCarousel v1.3.2/1.5.2/1.6.1 C64 Joystick Swap/Soft/Hard Reset/Freeze Keys/Buttons.
 =============================================================================================================
-These Shortcut Keys/Buttons ONLY work on TheCarousel v1.3.2/1.5.2/1.6.1 and on the C64 Mode Only, they are not available for the VIC20 Mode.
+These Shortcut Keys/Buttons ONLY work on TheCarousel v1.6.1 and on the C64 Mode Only, they are not available for the VIC20 Mode.
 Press these Shortcut Keys/Buttons below only on the C64 Screen or in a C64 Game that is running from the Carousel.
-
-This was originally added to TheCarousel v1.3.2 by Gurce, then Retro Games LTD added it to update 1.5.2.
-
-* Programs will stay in memory.
-
-Thanks goes to Gurce for making this possible.. 🙂
-
-Theses are for TheCarousel v1.3.2/1.5.2/1.6.1.
 
 Switch Joystick Ports
 ======================
-TheCarousel 1.3.2
-To switch the joystick in use, between joystick port 1 or port 2 when running a C64 program, press and hold CTRL Key then press Left Arrow Key(above CTRL Key) to switch between port 1 or port 2, you will see Joystick Swap on the screen when you have swapped joystick ports.
-This will override the J1 filename flag or CJM primary port setting, if either are supplied.
 
-TheCarousel 1.5.2/1.6.1
+TheCarousel 1.6.1
 To switch the joystick in use, between joystick port 1 or port 2 when running a C64 program, press and hold THEC64 Joystick ☰(Menu) button and then press Joystick Ⓐ(A) Button for port 1 or Joystick Ⓑ(B) Button for port 2.
 This will override the J1 filename flag or CJM primary port setting, if either are supplied.
 
@@ -151,44 +140,23 @@ To perform a soft or hard reset, or cartridge freeze on THEC64 Mini/Maxi or THEV
 
 Soft Reset
 ===========
-TheCarousel 1.3.2
-A soft reset may be performed by holding the CTRL Key, and pressing R key, (Mini1.5.2)F12(Maxi1.5.2)The Power Button when in classic mode. This will usually leave most of the C64 memory *intact
 
-TheCarousel 1.5.2/1.6.1
+TheCarousel /1.6.1
 A soft reset may be performed by holding the Left SHIFT key and pressing F12 on the Mini or on the Maxi The Power Button when in classic mode. This will usually leave most of the C64 memory *intact
 
 Hard Reset
 ===========
-TheCarousel 1.3.2
-A hard reset is done by holding the CTRL Key and pressing H key when in Classic Mode. This will reset the C64 memory and clearing it.
 
-TheCarousel 1.5.2/1.6.1
+TheCarousel 1.6.1
 A hard reset is done by holding the Left SHIFT and pressing on THEC64 Mini the Windows key and F12 key on the USB Keyboard or on THEC64 Maxi – THEC64/VIC20 Key(Commodore Key) and the Power Button when in Classic Mode. This will reset the C64 memory and clearing it.
 
 Cartridge Freeze
 ==================
-TheCarousel 1.3.2
-A cartridge freeze is done by holding down the CTRL Key, then the F key, when in classic mode. If you are running a suitable cartridge image, such as a Super Snapshot or Action Replay, it will instigate the inbuilt cartridge features whilst leaving the C64 memory *intact.
 
-TheCarousel 1.5.2
+TheCarousel 1.6.1
 A cartridge freeze is done by holding down the Right SHIFT key then press on THEC64 Mini – the F12 key on the USB keyboard or on THEC64 Maxi – pressing the Power Button when in classic mode.
 If you are running a suitable cartridge image, such as a Super Snapshot or Action Replay, it will instigate the inbuilt cartridge features whilst leaving the C64 memory *intact.
 
-Switch SID Chips(6581/8580)
-===============================
-These options are for TheCarousel v1.3.2 Only.
-You can not do this inside a CJM file or in PCUAE Manager, the option does not work.
-To switch SID chips is done by holding the CTRL Key and pressing the S key, when in Classic Mode, you need to do a soft reset after you have done this for it to change the SID 6581 to SID 8580 and back.
-This will usually leave most of the C64 memory *intact
-
-Warp Mode
-=============
-To enable Warp Mode, to speed up loading times by holding the CTRL Key and pressing the W key and press it again to disable it, when in Classic Mode.
-
-User Port Mode
-===============
-To enable User Port Joystick Mode, by holding the CTRL Key and pressing the U key and press it again to disable it, when in Classic Mode,
-connect 4 USB Joysticks to the machines USB Ports, you will need a 4 port USB Hub for this to work.
 
 The PCUAE Option Menu
 ======================
@@ -198,7 +166,7 @@ You can use the CRSR Keys and SHIFT too, to navigate or on a USB Keyboard use th
 If using Classic Mode C64/VIC20 BASIC Screen, use CTRL+F7 to load the PCUAE Option Menu, its so the save screen does not pop up as your loading the PCUAE Option Menu.
 There are more options in this menu for you to try out, more info about that in a other section of this wiki.
 
-The Carousel Gamelist Changer(CGC)
+The Carousel Gamelist Changer(CGC)Not Available in PCUAAE
 ======================================
 Press and Hold CTRL(Menu) and then hold down F1(Left Fire) for 3 or 4 seconds to launch the Carousel Gamelist Changer screen.
 Select one of the gamelist on the screen to load in the Carousel.
@@ -208,13 +176,13 @@ Look below for more info on How to Load Gamelists in CGC.
 
 You can load games that do not work on the carousel in Media Access. 
 
-How To Load Media Access
+How To Load Media Access Not Available in PCUAAE
 =========================
-If you click on the Gamelist Slot that on the carousel of game covers, that tells you what gamelist your on(like for Favorites Gamelist: Games Favorites 1) that is highlighted when you load a Carousel Gamelist in the CGC, and then press fire, it will load Basic(Classic Mode) for you, then all you do is press Menu button on THEC64 Joystick and then select Media Access, then its File browser with pop up on the screen and you can see the files on the USB Drive.
+If you click on the Gamelist Slot that on the carousel game covers, that tells you what gamelist your on(like for Favorites Gamelist: Games Favorites 1) that is highlighted when you load a Carousel Gamelist in the CGC, and then press fire, it will load Basic(Classic Mode) for you, then all you do is press Menu button on THEC64 Joystick and then select Media Access, then its File browser with pop up on the screen and you can see the files on the USB Drive.
 The File Loader dose not work it can not read the files from the USB Stick, I have tried to fix it but it just will not see the file on the USB, you can not load 2,3 and 4 disk games in it anyway, you can only do that in Media Access.
-You do not need 2 file browsers on THEC64 anyway.
+You do not need 2 file browsers on THEC64 anyway so just ignore the old File Loader now.
 
-3.PCUAE Restore Toolkit.
+3.PCUAE Restore Toolkit Not Available in PCUAAE
 =========================
 PCUAE Restore Toolkit in a Recovery tool, you can flash or backup the whole of the NAND on your machine.
 It can be run it in FEL Mode by having the PCUAE USB Drive in the machine when you run THEC64 Mini FEL Mode, it will automatically boot up on the screen when you run FEL Mode, It will only work on THEC64 Mini FEL Mode at the moment.
@@ -227,8 +195,8 @@ You will need the NAND backups that are on here to flash your NAND with, the onl
 
 More info here on How to Start RT in FEL Mode and Flashing THEC64 Mini/Maxi… https://projectcarouselusb.online/how-to-start-rt-in-thec64-maxi-fel-mode
 
-4.How to Load Gamelists in CGC(Carousel Gamelist Changer)
-==========================================================
+4.How to Load Gamelists in CGC(Carousel Gamelist Changer)Not Available in PCUAAE
+========================================================================================
 Press and hold the CTRL key then the F1 key or Press the Menu button and left fire button(THEC64 Joystick) then the screen will come up use THEC64 Joystick to select a new gamelist in the Carousel Gamelist Changer Screen.
 Select a new gamelist and press RETURN or Fire and the Carousel will load with up with 254 game slots from that folder, 1 Game Slot of the Info Games Slots so you know what Gamelist your on when the carousel loads up.
 To make your own gamelists see PCU Manager WIKI.
@@ -714,7 +682,7 @@ You can disable the CTRL key shortcuts in VICE Mode if you want to use the keybo
 Press CTRL key and Forward Slash (CTRL+/) Keys on THEC64 Maxi/VIC20 or on a USB PC keyboard on THEC64 Mini to disable or enable the CTRL key combination.
 
 
-PCUAAE Info
+16.PCUAAE Info
 ============
 
 Pandory Mode added to The Mode Changer and with New Background Music and 50/60hz switch under Bash Playlist, this only works in PCUAAE if you run Pandory from USB Menu then it will load Pandory normally.

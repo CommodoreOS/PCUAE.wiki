@@ -1,6 +1,6 @@
 PCUAE WIKI
 ============
-PCUAE WIKI – UPDATED – 24 – 03 – 2022 – Added Update to PCUAE Network Mode Section.
+PCUAE WIKI – UPDATED – 19 – 06 – 2022 – Added Update to PCUAE Network Mode Section.
 
 PCUAAE will be added to this at the back of the Wiki .
 

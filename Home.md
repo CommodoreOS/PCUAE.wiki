@@ -2,7 +2,7 @@ PCUAE WIKI
 ============
 PCUAE WIKI – UPDATED – 19 – 06 – 2022 – Added Update to PCUAE Network Mode Section.
 
-PCUAAE will be added to this at the end of the Wiki, it starts at Option 16.
+PCUAAE will be added to this at the end of the Wiki, it starts at Option [16.PCUAAE Info](https://github.com/CommodoreOS/PCUAE/wiki#16pcuaae-info).
 
 REMEMBER to export Favorites 1 gamelist from PCUAEManager onto the PCUAE USB Stick otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do.
 

@@ -487,12 +487,13 @@ echo ” and remove any other lines with the same GUID number.
 
 14.How to use PCUAE Network Mode
 ==================================
-This allows you to use the internet on your machine and load up BBS Boards in VICE Mode and C64 Mode…. FINALLY… 🙂
-You will need a compatible Ethernet Adapter for this to work, the .ko files that are loaded in to the kernal when it recognises a compatible adapter are in PCUAE USB:/Carousel_Games/Options/PCUAE_Network_Mode/Mini or Maxi/lib/modules/3.4.39 so you maybe able to do a search for the .ko name and might be able to find a compatible adapter that way.
-You can use WIFI Adapters Dongles too, you will need to put your routers wireless network SSID and Password in the wpa_supplicant.conf file in the network folder, then it will connect and give you a IP Address.
-This has only been tested with these type of adapters, its a DM9601 USB2Ethernet Adapter and it works ok….. https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313&_nkw=Ethernet+RJ45+Connector+To+USB+2.0+LAN+Network+Card&_sacat=0
-This is my one…
-DM9601 USB2Ethernet Adapter
+This allows you to use the internet on your THEC64MINI, THEC64 Maxi and THEVIC20 by load up BBS Boards in VICE Mode and C64 Mode…. FINALLY… 🙂
+You will need a compatible Ethernet Adapter for this to work, the .ko files that are loaded in to the kernal when it recognises a compatible adapter are in `PCUAE USB:/Carousel_Games/Options/PCUAE_Network_Mode/Mini or Maxi/lib/modules/3.4.39` so you need to find a network Adapter that compatible with the ko files that are included with PCUAE Network Mode.
+You can use WIFI Adapters Dongles too, you will need to put your routers wireless network SSID and Password in PCUAE Options Menu and PCUAE Network Mode Settings, then it will connect and give you a IP Address.
+I have only tested it with 2 Adapters, this one... DM9601 USB2Ethernet Adapter and it works ok….. https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313&_nkw=Ethernet+RJ45+Connector+To+USB+2.0+LAN+Network+Card&_sacat=0
+Here is a PCUAENM USB Network Adapters compatibility List, you can add the USB Ethernet/WIFI Adapters/Dongles you have tested with PCUAE Network Mode, if they work or not work so we have a record of what ones are ok and which ones are not, please help filling it in... :) just add a adapter the same way I have.
+
+[docs.google.com/spreadsheets/d/19VruLK59SFVOeYtsTnog4mWo_EKTlwrTQm-_-o4u3Qk/edit?usp=sharing](http://docs.google.com/spreadsheets/d/19VruLK59SFVOeYtsTnog4mWo_EKTlwrTQm-_-o4u3Qk/edit?usp=sharing)
 
 Starting PCUAE Network Mode
 =============================

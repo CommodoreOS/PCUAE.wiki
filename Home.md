@@ -704,19 +704,19 @@ You will now have to wait for another hack to come out that will allow you to ru
 How to install PCUAAE on the USB Stick
 =================================
 1. Make Sure the USB Stick uses Fat32 and Master Boot Record.
-2. Install PCUAAE to a USB Stick, Click on its setup file and browse to the USB Stick you want to use PCUAAE on, and then click on Install button.
+2. Install PCUAAE to a USB Stick, Click on its setup file you can download [PCUAEManager](https://github.com/lantzelot-swe/PCUGameManager/releases) and download it from there and browse to the USB Stick you want to use PCUAAE on, and then click on Install button, ocen installed you can Put The USB Drive into THEA500 Mini.
 3. Run PCUAAE Startup LHA file in A500-Games Folder in the USB Menu.
 4. Activate Autoboot Mode, it will ask you if you want to when you start PCUAAE from PCUAAE Startup LHA.
 5. Once its finished activating Autoboot Mode, let it restart the machine, if it installed correctly it will reboot back into PCUAAE.
 6. Turn off A500 and install Pandory to the root of the USB Stick.
-7. Plug USB Stick back in A500 and turn it on and wait for PCUAAE to boot up.
-8. start The Mode Changer, hold down Menu button and X button together for 2 seconds or until screen goes black. when the menu comes up pick Pandory Mode and wait for it to load Pandory.
-9. Your done... :) if you want to run another Mode just do the same but install and pick a different Mode, the modes are on Github too, download them from PCUAAE Release 1.0.7, link below.
+7. Plug USB Stick back in THEA500 Mini and turn it on and wait for PCUAAE to boot up.
+8. Start The Mode Changer, hold down Menu button and X button together for 2 seconds or until screen goes black, when the menu comes up pick RA Mode(Pandory) you installed and wait for it to load RA Mode(Pandory).
+9. Your done... :) if you want to run another Mode just do the same but install and pick a different Mode, the modes are on Github too, download them from PCUAE Release 2.0.0, link https://github.com/CommodoreOS/PCUAE/releases.
 
 The Carousel Version Changer
 =============================
 1. You can change the carousel version from TheCarousel Manhattan v1.0.0 to v1.1.1 and back.
-2. Press Home+Y or CTRL+F3 on a keyboard to load up The Carousel Changer.
+2. Press Menu+Y or CTRL+F3 on a keyboard to load up The Carousel Changer.
 3. Pick one of the carousels in the menu, TheCarousel Manhattan v1.0.0 or TheCarousel Manhattan v1.1.1 and it will load that version.
 4. Host-Run support is on TheCarousel Manhattan v 1.0.0 and ADF support is on TheCarousel Manhattan v1.1.1.
 and thats it for now, hope this helps.
@@ -740,20 +740,19 @@ About AMIGA Mode
 How To Exit Workbench
 ======================
 
-Workbench Mode is in the latest release.
+Workbench Mode is now AMIGA Mode in the latest release.
 
-There are two ways...
-1. In `AMIGA Mode` you can press `Menu button` or `Home Button` to get out of `Workbench` and after Workbench reloads, `let it load up first or you could corrupt Workbench`, once its finished loading then pull out the Power Cable for 2 seconds then plug it back in and `The Mode Changer` should come up then select `PCUAAE Mode` to get out of it, it was the only way I could do it, we really need our own version of Amiberry, or RGLs Amiberry code needs changing and then recompiled so the Menu and Home buttons do nothing.
+1. If you made sure that the Menu button is always used as a Virtual Keyboard then Amiberry will never crash and restart, if you press Home button it will cause its acting as a exit button, then you be able to press Menu+X to load the Mode Changer or Menu+Y to go back to PCUAE Mode. 
 
-2. You can use a `USB Keyboard`, plug the keyboard in before turning on `THEA500 Mini` otherwise the keyboard will not work, then on the `Workbench Screen` press `CTRL+F5` to load `The Mode Changer`.
+2. You can use a USB Keyboard, plug the keyboard in before turning on THEA500 Mini otherwise the keyboard will not work, then on the Workbench Screen press `CTRL+F5` to load `The Mode Changer`.
 
 So to do things in `PCUAAE` you need to press `Menu Button` and then the other button so like: `Menu+X` for `The Mode Changer` and `Menu+Y` for `The Carousel Version Changer` but you can not do that in `AMIGA Mode` cause `Amiberry` crashes when you press the `Menu button` its better to use a `USB Keyboard` to exit from it.
 
 About the other Modes
 ======================
-It has 5 modes that you can add by installing them, PCUAAE Mode comes with the Main PCUAAE Setup install so thats why there are 6 Modes.
+It has 5 modes that you can add by installing them, PCUAAE Mode comes with the Main PCUAE Setup install so thats why there are 6 Modes.
 
-I call them Modes cause RGL added to THEC64 - Carousel Mode, Classic Mode and Boot Mode so that gave me the idea and they are like modules, part of a module progream that has other modules added to it, to give it more functionality.
+I call them Modes cause RGL added to THEC64 - Carousel Mode, Classic Mode and Boot Mode so that gave me the idea and they are like modules, part of a module program that has other modules added to it, to give it more functionality.
 
 Run the Mode Setup.exe by double clicking on its setup file and then click on browse to find the PCUAAE USB Stick you want to use the Mode on, and then click on Extract button to start the install and wait for it to finish, once finished it will disappear.
 
@@ -777,17 +776,17 @@ Pandory Download link ... https://github.com/emuchicken/pandory-a500/?fbclid=IwA
 
 How to use Autoboot Mode
 ======================
-You can now activate Autoboot Mode by using the Autoboot Mode Yes/No Screen that comes up automatically when you run the PCUAAE from the USB Media Access for the first time so all you do is press the YES button on the screen to activate Autoboot and thats it, it will only come up one then never again until you remove the file called **autoboot_fake_update_disabled** on the root of the USB Stick.
+You can now activate Autoboot Mode by using the Autoboot Mode Yes/No Screen that comes up automatically when you run PCUAAE from the USB Media Access for the first time so all you do is press the YES button on the screen to activate Autoboot and thats it, it will only come up once and then never again until you remove the file called **autoboot_fake_update_disabled** on the root of the USB Stick.
 
-If you have Autoboot Start-Up Script in the firmware already and remove the file it will refresh the script on the firmware, a easy quick way of updating it.
+If you have Autoboot Start-Up Script in the firmware already and remove the file it will refresh the script on the firmware, if you want it to, a easy quick way of updating it.
 
 To Change Autoboot Mode just load up Autoboot Mode in The Mode Changer.
 
-N.B. Autoboot adds a small file(script) on to the firmware. It lies dormant if no USB with PCUAAE on is inserted into a USB port and boots to stock firmware. You would not know that is was there.
+N.B. Autoboot adds a small file(script) on to the firmware. It lies dormant if no USB with PCUAAE is inserted into a USB port and boots to stock firmware. You would not know that is was there.
 
-Alternatively boot to firmware and use the USB Media Access option to launch PCUAE, but some modes may not work.
+Alternatively boot to firmware and use the USB Media Access option to launch PCUAAE, but some modes may not work.
 
-You need to first Activate Autoboot by adding the Autoboot Start-Up Script, to the firmware, do this first before anything else, look at Add/Remove Autoboot Start-Up Script Button below if you have not activated Autoboot Mode yet.
+You need to first Activate Autoboot by adding the Autoboot Start-Up Script, to the firmware, do this first before anything else, look at Add/Remove Autoboot Start-Up Script Button below or in PCUAE Wiki if you have not activated Autoboot Mode yet.
 
 Autoboot Mode Button
 =====================

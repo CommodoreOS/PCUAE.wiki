@@ -697,6 +697,7 @@ Pandory Download link … https://github.com/emuchicken/pandory-a500/?fbclid=IwA
 
 IMPORTANT
 ===========
+You can now download PCUAAE from PCUAE on here now but can as well download PCUAEManager and use that to download it and the Modes too... https://github.com/CommodoreOS/PCUAE/wiki#quick-start-guide
 INSTALL PCUAAE AND ACTIVATE AUTOBOOT MODE BEFORE installing The NEW UPDATE FROM RGL v1.1.0 or 1.1.1, HOST RUN had been REMOVED from Amiberry now, HOST RUN Works IN PCUAAE only.
 You WILL NOT be able to run PCUAAE if you have updated before installing PCUAAE Autoboot Mode.
 You will now have to wait for another hack to come out that will allow you to run Linux code from within the carousel, like the Fake Update on PCUAE and THEC64.
@@ -704,7 +705,7 @@ You will now have to wait for another hack to come out that will allow you to ru
 How to install PCUAAE on the USB Stick
 =================================
 1. Make Sure the USB Stick uses Fat32 and Master Boot Record.
-2. Install PCUAAE to a USB Stick, Click on its setup file you can download [PCUAEManager](https://github.com/lantzelot-swe/PCUGameManager/releases) and download it from there and browse to the USB Stick you want to use PCUAAE on, and then click on Install button, ocen installed you can Put The USB Drive into THEA500 Mini.
+2. Install PCUAAE to a USB Stick, Click on its setup file you can download it from [PCUAEManager](https://github.com/lantzelot-swe/PCUGameManager/releases) and download it from there and browse to the USB Stick you want to use PCUAAE on, and then click on Install button, ocen installed you can Put The USB Drive into THEA500 Mini.
 3. Run PCUAAE Startup LHA file in A500-Games Folder in the USB Menu.
 4. Activate Autoboot Mode, it will ask you if you want to when you start PCUAAE from PCUAAE Startup LHA.
 5. Once its finished activating Autoboot Mode, let it restart the machine, if it installed correctly it will reboot back into PCUAAE.

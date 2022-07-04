@@ -184,9 +184,13 @@ THEC64 Joystick Button Combinations
 Menu, Fire and the Triangle buttons – Press and Hold the Menu Button and then press the Left Fire, Right Fire or the Left, Right Triangle buttons you want to use for 2 seconds in PCUAE Mode, this makes it easier for you use PCUAE mode on THEC64 Mini, THEC64 Joystick now works in the menus on THEC64 Mini too now.
 
 Menu+Left Triangle Button – Carousel Version Changer – Change to a different Carousel versions - THE64 1.0.5, 1.6.1.
+
 Menu+Right Triangle Button – Mode Changer – Change to a different Mode(Amiga, Atari, Linux, Retroarch and VICE Modes).
+
 Menu+Left Fire 1 Button – TheCarousel Gamelist Changer – Change to a different Carousel Gamelist thats been added with the PCUAE Manager.
+
 Menu+Right Fire 2 Button – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
+
 
 
 THEGAMEPAD Button Combinations
@@ -195,7 +199,9 @@ THEGAMEPAD Button Combinations
 Press and Hold the Menu Button and then press the A, X, Y or B buttons you want to use and hold both down for 2 seconds.
 
 Menu+Y Button – Carousel Version Changer – Change to a different Carousel versions - Manhattan - 1.0.0, 1.1.1.
+
 Menu+X Button – Mode Changer – Change to a different Mode(Amiga, Atari, Linux, Retroarch and VICE Modes).
+
 Menu+A Button  – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
 
 

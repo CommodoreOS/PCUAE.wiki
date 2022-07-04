@@ -33,11 +33,11 @@ Main Modes
 ===========
 
 1. (PCUAE)PCUAE Mode – Enhanced with multiple 254 Game Slots per Carousel and 1 Info Game Slot for info on what Carousel your on, and a Favorites Carousel for the games you like the most, Add games using PCUAEManager.
-(PCUAAE)PCUAE Mode – Load TheCarousel Manhattan v1.0.0 or 1.1.1.
+   (PCUAAE)PCUAE Mode – Load TheCarousel Manhattan v1.0.0 or 1.1.1.
 
 
 2.(PCUAE)Amiga Mode – Run it as A1200 with Classic Workbench 1.3 or load games with Tiny Launcher using WHDLoad from HDF(Amiga Hard Drive File).
-(PCUAAE)Amiga Mode – You can use AMiNImiga, Classic Workbench 1.3 or Classic Workbench Advanced using The AMIGA Mode Menu in The Mode Changer.
+  (PCUAAE)Amiga Mode – You can use AMiNImiga, Classic Workbench 1.3 or Classic Workbench Advanced using The AMIGA Mode Menu in The Mode Changer.
 
 
 3. Linux Mode –  Turn the machine in to a Linux system, you can edit CJM files or edit D64 files in PCUAE with this so do not need to use a PC to do it, Eg: Enable Accurate Disk by editing the D64 File with _AD and change it name to Game_AD.d64 to load in it in USB Media Access in THEC64.
@@ -62,7 +62,7 @@ Optional Modes - PCUAE ONLY
 
 
 
-Gadget Mode has 2 sub modes - PCUAEONLY
+Gadget Mode has 2 sub modes - PCUAE ONLY
 ========================================
 
 
@@ -114,7 +114,7 @@ Make sure the carousel from the firmware has loaded and PCUAE USB stick is in on
 
 2. Activate Autoboot Mode, it will ask you if you want to when you start PCUAAE from PCUAAE Startup LHA.
 
-3. Once its finished activating Autoboot Mode, it will then load into PCUAAE.
+3. Once its finished activating Autoboot Mode, it will then continue to load into PCUAAE.
 
 4. Turn off A500 and install Pandory to the root of the USB Stick.
 
@@ -168,7 +168,7 @@ PCUAE Key Combinations
 
 PCUAE Mode
 ==============
-For more info on the Modes in PCUAE, go to... `How to Use the Modes`, its at section 13 of this WIKI.
+For more info on the Modes in PCUAE, go to... `How to Use the Modes`, its at section 12 of this WIKI.
 CTRL and the F Keys – Press and Hold Down the CTRL key and then press the F key you want to use for 2 seconds in PCUAE Mode below.
 
 CTRL+F1 – Carousel Gamelist Changer – Select one of the gamelist on the screen to load in the Carousel(in next version of PCUAE) - Not Available in PCUAAE
@@ -176,7 +176,11 @@ CTRL+F3 – Carousel Version Changer – Change to a different carousel version(
 CTRL+F5 – Mode Changer – Change to a different Mode(Amiga, Atari, Linux, Retroarch, VICE Modes).
 CTRL+F7 – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
 
-CTRL+RESTORE – Reboot the Machine(CTRL+TAB on a USB PC Keyboard) – This makes the machine reboot, not the emulator – Just reboots, nothing special, you never know when you need a reboot/reset button… 🙂 and it saves on you pressing the power button all the time and wearing the power button out, thats why I added it.
+CTRL+RESTORE – Reboot the Machine(CTRL+TAB on PCUAAE or on a USB Keyboard) – This makes the machine reboot, not the emulator – Just reboots, nothing special, you never know when you need a reboot/reset button… 🙂 and it saves on you pressing the power button all the time and wearing the power button out, thats why I added it.
+
+ESC - Shutdown, this will power off the machine, I added it cause I was sick of pulling the power cable out all the time.
+
+
 
 THEC64 Joystick Button Combinations
 =======================================

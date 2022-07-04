@@ -32,23 +32,26 @@ Everything in PCUAE runs from the USB Drive not from the firmware so once you tu
 Main Modes
 ===========
 
-1. PCUAE Mode – Enhanced with multiple 254 Game Slots per Carousel(PCUAE ONLY) and 1 Info Game Slot for info on what Carousel your on, and a Favorites Carousel for the games you like the most, Add games using PCUAEManager(PCUAE ONLY).
-Load TheCarousel Manhattan v1.0.0 or 1.1.1(PCUAAE).
+1. (PCUAE)PCUAE Mode – Enhanced with multiple 254 Game Slots per Carousel and 1 Info Game Slot for info on what Carousel your on, and a Favorites Carousel for the games you like the most, Add games using PCUAEManager.
+(PCUAAE)PCUAE Mode – Load TheCarousel Manhattan v1.0.0 or 1.1.1.
 
 
-2. Amiga Mode – Run it as A1200 with Classic Workbench 1.3 or load games with Tiny Launcher using WHDLoad from HDF(Amiga Hard Drive File), in PCUAAE you can use AMiNImiga, Classic Workbench 1.3 or Classic Workbench Advanced.
+2.(PCUAE)Amiga Mode – Run it as A1200 with Classic Workbench 1.3 or load games with Tiny Launcher using WHDLoad from HDF(Amiga Hard Drive File).
+(PCUAAE)Amiga Mode – You can use AMiNImiga, Classic Workbench 1.3 or Classic Workbench Advanced using The AMIGA Mode Menu in The Mode Changer.
 
 
 3. Linux Mode –  Turn the machine in to a Linux system, you can edit CJM files or edit D64 files in PCUAE with this so do not need to use a PC to do it, Eg: Enable Accurate Disk by editing the D64 File with _AD and change it name to Game_AD.d64 to load in it in USB Media Access in THEC64.
 
 
-4. Firmware Mode - Run standard Carousel, upgrade your firmware in PCUAE.
+4. (PCUAE)Firmware Mode - Run standard Carousel, upgrade your firmware in PCUAE.
 
 
-5. RA Mode – Run Retroarch or Pandory on THEA500 and most of its Emulators.
+5. (PCUAE)RA Mode – Run Retroarch and most of its Emulators.
+   (PCUAAE) Run Pandory(Customised version of Retroarch) on THEA500 and most of its Emulators.
 
 
 6. VICE Mode - 7 Classic Machines(PET, VIC20, C64, PLUS/4, C128, C64 DTV and Super C64) with VICE Menu options.
+
 
 
 Optional Modes - PCUAE ONLY
@@ -57,11 +60,14 @@ Optional Modes - PCUAE ONLY
 2. Restore Toolkit – Backup or Flash the Full NAND CHIP(Where the firmware is stored) on the machines. This now works on both THEC64 Mini and Maxi FEL Modes, it needs PCUAE Firmware Mode enabled to work though.
 3. PCUAE Network Mode – Connect to the internet to load BBS boards in VICE Mode(PCUAE1.9.0+).
 
-Gadget Mode has 2 sub modes - PCUAE:
-=====================================
+
+
+Gadget Mode has 2 sub modes - PCUAEONLY
+========================================
 
 
 **USB Mode** to Import and Export Games from/to PCUAE Manager to the **PCUAE USB Stick** and **NAND Mode** for Backing up NANDB only as a image that the firmware is on.
+
 
 
 Quick Start Guide
@@ -85,8 +91,11 @@ If you plan on using PCUAE and PCUAAE on 2 USB Drives, PCUAE for THEC64 and PCUA
 
 To update... You can install the PCUAE Setup to a folder on the PC as temporary then copy the PCUAE folder to the root of the PCUAEUSB Drive and then copy PCUAAE Folder to the root of the PCUAAEUSB Drive.
 
+
+
 Running PCUAE/PCUAE for the first Time
 =======================================
+
 
 Make sure the carousel from the firmware has loaded and PCUAE USB stick is in one of the USB ports on the machine and you can see the USB Icon on the screen.
 
@@ -117,8 +126,10 @@ Mode(Pandory) you installed and wait for it to load RA Mode(Pandory).
 7. Your done... :) if you want to run another Mode just do the same but install and pick a different Mode, the modes are on GitHub too, download them from PCUAE Release 2.0.0, link https://github.com/CommodoreOS/PCUAE/releases.
 
 
+
 How to Install a Mode Pack in PCUAE/PCUAAE
 ==========================================
+
 
 To install a Mode Pack, its very easy, you download them from PCUAE Manager and then install them to the PCUAE USB drive.
 
@@ -131,8 +142,11 @@ Now click on install button to copy the Mode to PCUAEUSB/PCUAAEUSB Drive, now wa
 
 Now EJECT the PCUAEUSB/PCUAAEUSB Drive first before you remove it for your PC, now take out the PCUAEUSB/PCUAAEUSB from the PC and plug it into your machine and turn it on, and wait for PCUAE/PCUAAE to boot up, ones it does then you should be able to press CTRL+F5 or Menu+RT/Menu+X Buttons to load the Mode Changer and then see the Mode you just installed and then pick it from the list in the menu.
 
+
+
 Activate Autoboot Mode to enable other Modes
 ==============================================
+
 
 **Once you have activated Autoboot then ALL Modes will work and be activated(enabled).**
 
@@ -146,8 +160,11 @@ Only run this again to remove the script from firmware if needed.
 DO NOT disable or enable this over and over, cause you could mess-up your firmware, use the Autoboot Mode Button after you have used Add/Remove Script Button to disable/enable it, if you need too, more info on Autoboot Mode is at 7. How to use Autoboot Mode.
 
 
+
 PCUAE Key Combinations
 =======================
+
+
 
 PCUAE Mode
 ==============
@@ -162,25 +179,43 @@ CTRL+F7 – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
 CTRL+RESTORE – Reboot the Machine(CTRL+TAB on a USB PC Keyboard) – This makes the machine reboot, not the emulator – Just reboots, nothing special, you never know when you need a reboot/reset button… 🙂 and it saves on you pressing the power button all the time and wearing the power button out, thats why I added it.
 
 THEC64 Joystick Button Combinations
+=======================================
+
 Menu, Fire and the Triangle buttons – Press and Hold the Menu Button and then press the Left Fire, Right Fire or the Left, Right Triangle buttons you want to use for 2 seconds in PCUAE Mode, this makes it easier for you use PCUAE mode on THEC64 Mini, THEC64 Joystick now works in the menus on THEC64 Mini too now.
 
-Menu+Left Triangle Button(PCUAAE - Menu+Y) – Carousel Version Changer – Change to a different Carousel versions(1.0.5,1.6.1)(PCUAAE - 1.0.0, 1.1.1.
-Menu+Right Triangle Button(PCUAAE - Menu+X) – Mode Changer – Change to a different Mode(Amiga, Atari, Linux, Retroarch, VICE Modes).
+Menu+Left Triangle Button – Carousel Version Changer – Change to a different Carousel versions - THE64 1.0.5, 1.6.1.
+Menu+Right Triangle Button – Mode Changer – Change to a different Mode(Amiga, Atari, Linux, Retroarch and VICE Modes).
 Menu+Left Fire 1 Button – TheCarousel Gamelist Changer – Change to a different Carousel Gamelist thats been added with the PCUAE Manager.
-Menu+Right Fire 2 Button – PCUAE Options Menu(PCUAAE - Menu+A) – A menu with options in it for PCUAE Mode.
+Menu+Right Fire 2 Button – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
 
-2.How To Start A Mode Not Available in PCUAAE
-=====================
+
+THEGAMEPAD Button Combinations
+===============================
+
+Press and Hold the Menu Button and then press the A, X, Y or B buttons you want to use and hold both down for 2 seconds.
+
+Menu+Y Button – Carousel Version Changer – Change to a different Carousel versions - Manhattan - 1.0.0, 1.1.1.
+Menu+X Button – Mode Changer – Change to a different Mode(Amiga, Atari, Linux, Retroarch and VICE Modes).
+Menu+A Button  – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
+
+
+
+2.How To Start A Mode 
+======================
+
 Make sure you install the Mode you want to use first from the PCUAE Manager if its not installed already, the Mode Changer will show you what Modes are installed before running the Mode Changer Menu.
 
-RT = Right Triangle button, Menu = The Menu button on THEC64 Joystick.
+RT = Right Triangle button, Menu = The Menu button on THEC64 Joystick/THEGamepad.
+X = X button, A = A Button, B = B Button, Y = Y Button on THEGamepad.
 
-1. How to Start Mode Changer – Press and hold down CTRL(Menu)key and then press F5(RT Button)key and hold down both keys(buttons) for about 2 seconds.
-2. Wait for it to load, it will check to see what Modes are installed first and show it on the screen so you know what Modes are available, then it will load the Mode Changer Menu, now use CRSR keys and SHIFT to navigate the Mode Changer Menu or use THEC64 Joystick and highlight a Mode then press RETURN(Left Fire button)
+1. How to Start Mode Changer – Press and hold down CTRL(Menu)key and then press F5(RT Button)(X Button)key and hold down both keys(buttons) for about 2 seconds.
+
+2. Wait for it to load, it will check to see what Modes are installed first and show it on the screen so you know what Modes are available, then it will load the Mode Changer Menu, now use CRSR keys and SHIFT to navigate the Mode Changer Menu or use THEC64 Joystick and highlight a Mode then press RETURN(Left Fire button)(A Button)
+
 3. The Mode will start to load and you notice the machine doing a reboot, maybe take 30 seconds to boot the Mode, you should then see the Modes screen on your screen.
-There are mode detail below about the Modes in section 13 of this WIKI.
+There are mode detail below about the Modes in section 12 of this WIKI.
 
-PCUAE Mode TheCarousel v1.3.2/1.5.2/1.6.1 C64 Joystick Swap/Soft/Hard Reset/Freeze Keys/Buttons.
+PCUAE Mode(PCUAE ONLY) TheCarousel v1.3.2/1.5.2/1.6.1 C64 Joystick Swap/Soft/Hard Reset/Freeze Keys/Buttons.
 =============================================================================================================
 These Shortcut Keys/Buttons ONLY work on TheCarousel v1.6.1 and on the C64 Mode Only, they are not available for the VIC20 Mode.
 Press these Shortcut Keys/Buttons below only on the C64 Screen or in a C64 Game that is running from the Carousel.

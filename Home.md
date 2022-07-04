@@ -238,7 +238,7 @@ To perform a soft or hard reset, or cartridge freeze on THEC64 Mini/Maxi or THEV
 Soft Reset
 ===========
 
-TheCarousel /1.6.1
+TheCarousel 1.6.1
 A soft reset may be performed by holding the Left SHIFT key and pressing F12 on the Mini or on the Maxi The Power Button when in classic mode. This will usually leave most of the C64 memory *intact
 
 Hard Reset
@@ -263,8 +263,8 @@ You can use the CRSR Keys and SHIFT too, to navigate or on a USB Keyboard use th
 If using Classic Mode C64/VIC20 BASIC Screen, use CTRL+F7 to load the PCUAE Option Menu, its so the save screen does not pop up as your loading the PCUAE Option Menu.
 There are more options in this menu for you to try out, more info about that in a other section of this wiki.
 
-The Carousel Gamelist Changer(CGC)Not Available in PCUAAE
-======================================
+The Carousel Gamelist Changer(CGC)in PCUAE
+===========================================
 Press and Hold CTRL(Menu) and then hold down F1(Left Fire) for 3 or 4 seconds to launch the Carousel Gamelist Changer screen.
 Select one of the gamelist on the screen to load in the Carousel.
 Make your own carousels on the PC with PCUAE Manager.
@@ -273,14 +273,14 @@ Look below for more info on How to Load Gamelists in CGC.
 
 You can load games that do not work on the carousel in Media Access. 
 
-How To Load Media Access Not Available in PCUAAE
-=========================
+How To Load Media Access in PCUAE From TheCarousel
+===================================================
 If you click on the Gamelist Slot that on the carousel game covers, that tells you what gamelist your on(like for Favorites Gamelist: Games Favorites 1) that is highlighted when you load a Carousel Gamelist in the CGC, and then press fire, it will load Basic(Classic Mode) for you, then all you do is press Menu button on THEC64 Joystick and then select Media Access, then its File browser with pop up on the screen and you can see the files on the USB Drive.
 The File Loader dose not work it can not read the files from the USB Stick, I have tried to fix it but it just will not see the file on the USB, you can not load 2,3 and 4 disk games in it anyway, you can only do that in Media Access.
 You do not need 2 file browsers on THEC64 anyway so just ignore the old File Loader now.
 
-3.PCUAE Restore Toolkit Not Available in PCUAAE
-=========================
+3.PCUAE Restore Toolkit in PCUAE
+=================================
 PCUAE Restore Toolkit in a Recovery tool, you can flash or backup the whole of the NAND on your machine.
 It can be run it in FEL Mode by having the PCUAE USB Drive in the machine when you run THEC64 Mini FEL Mode, it will automatically boot up on the screen when you run FEL Mode, It will only work on THEC64 Mini FEL Mode at the moment.
 Hopefully sometime in the future it will work on THEC64 Maxi FEL Mode too.
@@ -292,8 +292,8 @@ You will need the NAND backups that are on here to flash your NAND with, the onl
 
 More info here on How to Start RT in FEL Mode and Flashing THEC64 Mini/Maxi… https://projectcarouselusb.online/how-to-start-rt-in-thec64-maxi-fel-mode
 
-4.How to Load Gamelists in CGC(Carousel Gamelist Changer)Not Available in PCUAAE
-========================================================================================
+4.How to Load Gamelists in CGC(Carousel Gamelist Changer)in PCUAE
+==================================================================
 Press and hold the CTRL key then the F1 key or Press the Menu button and left fire button(THEC64 Joystick) then the screen will come up use THEC64 Joystick to select a new gamelist in the Carousel Gamelist Changer Screen.
 Select a new gamelist and press RETURN or Fire and the Carousel will load with up with 254 game slots from that folder, 1 Game Slot of the Info Games Slots so you know what Gamelist your on when the carousel loads up.
 To make your own gamelists see PCU Manager WIKI.
@@ -305,21 +305,20 @@ You can use them in VICE Mode too and export them as cjm files to extragames fol
 you be able to load them in VICE Mode and in the File Loader in Carousel/Classic Modes too.
 Vice Mode can not load the games from the carousel cause they are compressed in gz files.
 
-5.How to use the Firmware Carousel and update the Firmware
-=================================================================
+5.How to use the Firmware Carousel and update the Firmware in PCUAE
+====================================================================
 You can switch to the Firmware Carousel, it will disable PCUAE so you can safely upgrade firmware
 while using PCUAE USB stick, to start it use CTRL+F3 to bring up the Carousel Changer Menu and then select TheCarousel Firmware.
 Boot into the Firmware Carousel to upgrade the machine then once the firmware is upgraded (check settings menu) use CTRL+F3 to bring up Carousel Changer Menu again to select one of TheCarousel’s(1.0.5, 1.3.2, 1.5.2 or 1.6.1) to exit out of it.
 
 **WARNING**
-If you try to upgrade the firmware using the PCUAE USB Drive without going into TheCarousel Firmware, it will overwrite PCUAE and corrupt it, In this case
-you will need to format the PCUAE USB Drive and reinstall PCUAE again so PLEASE BE CARFUL
+If you try to upgrade the firmware using the PCUAE USB Drive without going into TheCarousel Firmware, it will overwrite PCUAE and corrupt it, In this case you will need to format the PCUAE USB Drive and reinstall PCUAE again so PLEASE BE CARFUL
 
 Alternatively you can power down the machine, remove PCUAE USB Drive and update the firmware using a clean USB Stick or SD Card.
 Reinsert PCUAE USB Drive, restart the machine to Start PCUAE again or Start PCUAE by using the fake update in settings if it does not autoboot.
 
-6.How to use Gadget Mode
-============================
+6.How to use Gadget Mode in PCUAE
+==================================
 Gadget Mode only works on THEC64 Maxi and THEVIC20 and not on THEC64 Mini.
 If you are fed up swapping USB from TheC64 to PC and back try this, you will need a USB A to USB A Cable.
 

@@ -1,6 +1,6 @@
 PCUAE WIKI
 ============
-PCUAE WIKI – UPDATED – 19 – 06 – 2022 – Added Update to PCUAE Network Mode Section.
+PCUAE WIKI – UPDATED – 04 – 07 – 2022 – Updated the Wiki so it has stuff about PCUAAE now in the right places.
 
 PCUAAE will be added to this at the end of the Wiki, it starts at Option [16.PCUAAE Info](https://github.com/CommodoreOS/PCUAE/wiki#16pcuaae-info).
 

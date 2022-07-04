@@ -32,36 +32,58 @@ Everything in PCUAE runs from the USB Drive not from the firmware so once you tu
 Main Modes
 ===========
 
-1. PCUAE Mode – Enhanced with multiple 254 Game Slots per Carousel and 1 Info Game Slot for info on what Carousel your on, and a Favorites Carousel for the games you like the most, Add games using PCUAEManager.
+1. PCUAE Mode – Enhanced with multiple 254 Game Slots per Carousel(PCUAE ONLY) and 1 Info Game Slot for info on what Carousel your on, and a Favorites Carousel for the games you like the most, Add games using PCUAEManager(PCUAE ONLY).
+Load TheCarousel Manhattan v1.0.0 or 1.1.1(PCUAAE).
+
+
 2. Amiga Mode – Run it as A1200 with Classic Workbench 1.3 or load games with Tiny Launcher using WHDLoad from HDF(Amiga Hard Drive File), in PCUAAE you can use AMiNImiga, Classic Workbench 1.3 or Classic Workbench Advanced.
+
+
 3. Linux Mode –  Turn the machine in to a Linux system, you can edit CJM files or edit D64 files in PCUAE with this so do not need to use a PC to do it, Eg: Enable Accurate Disk by editing the D64 File with _AD and change it name to Game_AD.d64 to load in it in USB Media Access in THEC64.
+
+
 4. Firmware Mode - Run standard Carousel, upgrade your firmware in PCUAE.
+
+
 5. RA Mode – Run Retroarch or Pandory on THEA500 and most of its Emulators.
+
+
 6. VICE Mode - 7 Classic Machines(PET, VIC20, C64, PLUS/4, C128, C64 DTV and Super C64) with VICE Menu options.
 
-Optional Modes - PCUAE
+
+Optional Modes - PCUAE ONLY
+============================
 1. Gadget Mode - Connect to a PC and access the PCUAE USB stick and Export games from PCUAE Manager to PCUAE USB stick.
 2. Restore Toolkit – Backup or Flash the Full NAND CHIP(Where the firmware is stored) on the machines. This now works on both THEC64 Mini and Maxi FEL Modes, it needs PCUAE Firmware Mode enabled to work though.
 3. PCUAE Network Mode – Connect to the internet to load BBS boards in VICE Mode(PCUAE1.9.0+).
 
-N.B. Gadget Mode has 2 sub modes - PCUAE:
+Gadget Mode has 2 sub modes - PCUAE:
+=====================================
 
-USB Mode to Import and Export Games from/to PCUAE Manager to the PCUAE USB Stick and NAND Mode for Backing up NANDB only as a image that the firmware is on.
+
+**USB Mode** to Import and Export Games from/to PCUAE Manager to the **PCUAE USB Stick** and **NAND Mode** for Backing up NANDB only as a image that the firmware is on.
 
 
 Quick Start Guide
 ===================
 How to install PCUAE/PCUAAE
 ============================
+PCUAE and PCUAAE and now as one so are now downloadable as one setup.
 
 First, download PCUAE Manager from [here](https://1drv.ms/u/s!AsiWKsjhQ2jek94vKS00-7aWA1BVcQ?e=ighOmn).
 You install PCUAE Manager the same way you do with PCUAE, but pick a location on your PC not on the PCUAE USB Drive, it will install to the C: drive under C:\Games\Project Carousel USB\PCUAE Manager folder if you do not change it, once its installed click on its icon on the desktop to load PCUAE Manager.
 Once PCUAE Manager has opened then click on the PCUAE Tab and you will see **PCUAE Install to a USB drive**, click on that item.
 PCUAE Manager will then ask if you want to download PCUAE, click on **Yes Button** and it will start downloading the latest version, it will not take long, then it will ask do you want to install PCUAE, click on **Yes button** again to start the setup so you can install PCUAE.
 
+PCUAE releases are downloadable from GitHub [here](https://github.com/CommodoreOS/PCUAE/releases).
 
-PCUAE releases are downloadable from Github [here](https://github.com/CommodoreOS/PCUAE/releases).
 
+PCUAE Manager notifies you if there is a new version of PCUAE/PCUAAE when it becomes available on GitHub so thats kind of handy too... :).
+
+If you plan on using PCUAE and PCUAAE on 2 USB Drives, PCUAE for THEC64 and PCUAAE for THEA500 then you can split them if you want, install PCUAE on one USB drive so it becomes PCUAEUSB Drive and delete the folder you will not use so on THEC64 you would delete the PCUAAE folder cause you will only use PCUAE on THEC64, and then do the same for THEA500 and PCUAAE, delete the PCUAE Folder on its PCUAAEUSB Drive and now they are split, you could name each USB Drive, PCUAEUSB Drive and PCUAAEUSB Drive so you know which is which.
+
+
+To update... You can install the PCUAE Setup to a folder on the PC as temporary then copy the PCUAE folder to the root of the PCUAEUSB Drive and then copy PCUAAE Folder to the root of the PCUAAEUSB Drive.
 
 Running PCUAE/PCUAE for the first Time
 =======================================
@@ -70,20 +92,29 @@ Make sure the carousel from the firmware has loaded and PCUAE USB stick is in on
 
 
 **In PCUAE(THE64 Mini/THEC64 Maxi/THEVIC20):**
-1. Highlight Spanner Icon(Device Settings) then press LFire then Highlight System Information then press LFire again, you will see a Fake Update in there called theC64-9_9_90.bin, 
+1. Highlight Spanner Icon(Device Settings) then press LFire then Highlight System Information then press LFire again, you will see a Fake Update in there called theC64-9_9_90.bin.
+
 2. Now Highlight Apply Button and then press LFire for the last time, PCUAE will start and you will see a black screen for about 5 or 10 seconds and you should see the Autoboot Mode Screen appear so you can activate Autoboot Mode, if you want to activate it then press LFire on Yes or No buttons on the screen, if Yes then it will Activate Autoboot and copy the Autoboot Start-up Script to the firmware so PCUAE can Autoboot, if No then it will continue to load PCUAE, this screen will only show once, once its closes the screen you should see Two Boot Screens, RGL Boot Screen, the machines boot screen and then PCUAE Boot Screen then a black screen again for 10 seconds, maybe a little longer, then it will boot into TheCarousel Firmware if you have not exported Favorites 1 with PCUAE Manager.
 
-3. It should take about 40 seconds for PCUAE to boot up and show the first carousel, it will boot into the same carousel your machine uses but in PCUAE Mode but only if you have exported Favorites 1, it only needs Favorites 1 Gamelist View to load into PCUAE Mode if its not included then TheCarousel Firmware will load.
+
+3. It should take about 40 seconds for PCUAE to boot up and show the first carousel, it will boot into the same carousel your machine uses but in PCUAE Mode but only if you have exported Favorites 1(PCUAE ONLY), it only needs Favorites 1 Gamelist View to load into PCUAE Mode if its not included then TheCarousel Firmware will load.
 
 
 **In PCUAAE(THEA500 Mini):**
 1. Run PCUAAE Startup LHA file thats in the THEA500-Games Folder in the USB Media Access Menu.
+
 2. Activate Autoboot Mode, it will ask you if you want to when you start PCUAAE from PCUAAE Startup LHA.
+
 3. Once its finished activating Autoboot Mode, it will then load into PCUAAE.
+
 4. Turn off A500 and install Pandory to the root of the USB Stick.
+
 5. Plug USB Stick back in THEA500 Mini and turn it on and wait for PCUAAE to boot up, it will take about 40 seconds to load up.
-6. Start The Mode Changer, hold down Menu button and X button together for 2 seconds or until screen goes black, when the menu comes up pick RA Mode(Pandory) you installed and wait for it to load RA Mode(Pandory).
-7. Your done... :) if you want to run another Mode just do the same but install and pick a different Mode, the modes are on Github too, download them from PCUAE Release 2.0.0, link https://github.com/CommodoreOS/PCUAE/releases.
+
+6. Start The Mode Changer, hold down Menu button and X button together for 2 seconds or until screen goes black, when the menu comes up pick RA 
+Mode(Pandory) you installed and wait for it to load RA Mode(Pandory).
+
+7. Your done... :) if you want to run another Mode just do the same but install and pick a different Mode, the modes are on GitHub too, download them from PCUAE Release 2.0.0, link https://github.com/CommodoreOS/PCUAE/releases.
 
 
 How to Install a Mode Pack in PCUAE/PCUAAE
@@ -92,13 +123,13 @@ How to Install a Mode Pack in PCUAE/PCUAAE
 To install a Mode Pack, its very easy, you download them from PCUAE Manager and then install them to the PCUAE USB drive.
 
 If you want to add the Modes Packs then install them the same way as How to install PCUAE, Click on `PCUAE Tab` then click on `Mode Packs` then click on `Install Amiga Mode`, `Install Atari Mode`, `Install Linux Mode`, `Install Retroarch Mode` or `Install Vice Mode`.
-It will ask if you want to download them, Click on Yes Button and PCUAE Manager will download them, and then click on Yes Button again to start the Install to install them to the PCUAE USB Stick.
+It will ask if you want to download them, Click on Yes Button and PCUAE Manager will download them, and then click on Yes Button again to start the Install to install them to the PCUAEUSB/PCUAAEUSB Drive.
 
-Change drive letter to the PCUAE USB Drive now click on Browse button to find it.
+Change drive letter to the PCUAEUSB/PCUAAEUSB Drive or click on Browse button to find it.
 
-Now click on install button to copy the Mode to PCUAE USB Drive, now wait for it to complete the install and copy over, once it closes the setup file its finished.
+Now click on install button to copy the Mode to PCUAEUSB/PCUAAEUSB Drive, now wait for it to complete the install and copy over, once it closes the setup file its finished.
 
-Now EJECT the PCUAE USB drive first before you remove it for your PC, now take out the PCUAE USB Drive from the PC and plug it into your machine and turn it on, and wait for PCUAE/PCUAAE to boot up, ones it does then you should be able to press CTRL+F5 or Menu+RT/Menu+X Buttons to load the Mode Changer and then see the Mode you just installed and then pick it from the list in the menu.
+Now EJECT the PCUAEUSB/PCUAAEUSB Drive first before you remove it for your PC, now take out the PCUAEUSB/PCUAAEUSB from the PC and plug it into your machine and turn it on, and wait for PCUAE/PCUAAE to boot up, ones it does then you should be able to press CTRL+F5 or Menu+RT/Menu+X Buttons to load the Mode Changer and then see the Mode you just installed and then pick it from the list in the menu.
 
 Activate Autoboot Mode to enable other Modes
 ==============================================

@@ -348,6 +348,7 @@ to disable/Enable it, if you need too.
 
 8.How to use Jiffy DOS
 =========================
+
 Jiffy DOS is a C64 Kernel replacement that speeds up disk access.
 It loads a file up to 50% faster but while this mode is enabled you will not be able to load Tap Cassette files.
 If you do a lot of disk and file access this is for you.
@@ -361,7 +362,6 @@ The command Keys F1, F3, F5, F7 contain shortcuts to Disk commands.
 
 About JiffyDos
 ===============
-
 JiffyDOS is an enhanced DOS for the C64, SX-64, and C128 computers.
 The software is programmed onto ROM chip that replace the Kernel
 ROM chip on the VIC-20 or C64 motherboard and the DOS ROM chip in the 1541 disk drive.
@@ -404,16 +404,19 @@ Write one 154-byte REL records————-.350 .125 .350 .120 .325 .110
 Read/Write 16K on command channel——-47 9 47 9 47 9
 
 9.How to Change to PAL/NTSC & 50/60Hz – THEC64 Maxi/THEVIC20 only
+=============================================================
+
 This switch between 50Hz and 60hz and back, this option does the same thing the Video Output Screen does when you switch on THEC64 Maxi machine on for the first time and it allows you to pick what region your in, 50Hz Outside North America or 60Hz North America.
 I made this because there is no option in the settings to change it again, you can only use the Video Output Screen once.
 
-This menu is useful if your monitor or TV cannot cope or if you want to experiment with PAL or NTSC speed on your monitor.
+This menu is useful if you want to experiment with PAL or NTSC speed on your monitor or have different games that work on PAL or NTSC only.
 
 Now you can play any game on EU or USA machine without resetting the machine and the right speed.
 This saves you from losing all your saved game files which happens because you have to reset the machine first so this wipes the saves files, then pull the HDMI cable out and as it rebooting put it back in again and hope it brings up the Video Output screen(sometimes it dose not, its hit or miss), it does not always work and it can wear out your HDMI connector by pulling the cable in and out all the time, and you will start to have problems seeing the screen on the TV cause of a worn out HDMI Connector, this is the safest way to do it.
 
 10.How to Hide Splash Screens
 ==============================
+
 Select Toggle Hide Splash screens to enable or disable the display of RGL and PCUAE Logos and the start-up jingle at boot up.”
 It displays a black screen instead of Retro Games LTD & PCUAE logos It looks cool in VICE Mode, it starts up like the original machine… :-).
 

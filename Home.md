@@ -54,10 +54,12 @@ Quick Start Guide
 How to install PCUAE/PCUAAE
 ============================
 
-To install PCUAE download PCUAE Manager from [here](https://1drv.ms/u/s!AsiWKsjhQ2jek94vKS00-7aWA1BVcQ?e=ighOmn).
-You install PCUAE Manager the same way you do with PCUAE, but pick a location on your PC not on the PCUAE USB Drive, it will install to the C: drive under C:\Games\Project Carousel USB/PCUAE Manager folder if you do not change it, once its installed click on its icon on the desktop to load PCUAE Manager.
-Open PCUAE Manager and click on the PCUAE Tab and you will see PCUAE Install to a USB drive, click on that item.
-PCUAE Manager will then ask if you want to download PCUAE, click on Yes Button and it will start downloading the latest version, it will not take long, then it will ask do you want to install PCUAE, click on Yes button again to start the setup so you can install PCUAE.
+First, download PCUAE Manager from [here](https://1drv.ms/u/s!AsiWKsjhQ2jek94vKS00-7aWA1BVcQ?e=ighOmn).
+You install PCUAE Manager the same way you do with PCUAE, but pick a location on your PC not on the PCUAE USB Drive, it will install to the C: drive under C:\Games\Project Carousel USB\PCUAE Manager folder if you do not change it, once its installed click on its icon on the desktop to load PCUAE Manager.
+Once PCUAE Manager has opened then click on the PCUAE Tab and you will see **PCUAE Install to a USB drive**, click on that item.
+PCUAE Manager will then ask if you want to download PCUAE, click on **Yes Button** and it will start downloading the latest version, it will not take long, then it will ask do you want to install PCUAE, click on **Yes button** again to start the setup so you can install PCUAE.
+
+
 PCUAE releases are downloadable from Github [here](https://github.com/CommodoreOS/PCUAE/releases).
 
 
@@ -67,19 +69,19 @@ Running PCUAE/PCUAE for the first Time
 Make sure the carousel from the firmware has loaded and PCUAE USB stick is in one of the USB ports on the machine and you can see the USB Icon on the screen.
 
 
-**In PCUAE:**
+**In PCUAE(THE64 Mini/THEC64 Maxi/THEVIC20):**
 1. Highlight Spanner Icon(Device Settings) then press LFire then Highlight System Information then press LFire again, you will see a Fake Update in there called theC64-9_9_90.bin, 
 2. Now Highlight Apply Button and then press LFire for the last time, PCUAE will start and you will see a black screen for about 5 or 10 seconds and you should see the Autoboot Mode Screen appear so you can activate Autoboot Mode, if you want to activate it then press LFire on Yes or No buttons on the screen, if Yes then it will Activate Autoboot and copy the Autoboot Start-up Script to the firmware so PCUAE can Autoboot, if No then it will continue to load PCUAE, this screen will only show once, once its closes the screen you should see Two Boot Screens, RGL Boot Screen, the machines boot screen and then PCUAE Boot Screen then a black screen again for 10 seconds, maybe a little longer, then it will boot into TheCarousel Firmware if you have not exported Favorites 1 with PCUAE Manager.
 
 3. It should take about 40 seconds for PCUAE to boot up and show the first carousel, it will boot into the same carousel your machine uses but in PCUAE Mode but only if you have exported Favorites 1, it only needs Favorites 1 Gamelist View to load into PCUAE Mode if its not included then TheCarousel Firmware will load.
 
 
-**In PCUAE:**
-1. Run PCUAAE Startup LHA file in A500-Games Folder in the USB Menu.
+**In PCUAAE(THEA500 Mini):**
+1. Run PCUAAE Startup LHA file thats in the THEA500-Games Folder in the USB Media Access Menu.
 2. Activate Autoboot Mode, it will ask you if you want to when you start PCUAAE from PCUAAE Startup LHA.
-3. Once its finished activating Autoboot Mode, let it restart the machine, if it installed correctly it will reboot back into PCUAAE.
+3. Once its finished activating Autoboot Mode, it will then load into PCUAAE.
 4. Turn off A500 and install Pandory to the root of the USB Stick.
-5. Plug USB Stick back in THEA500 Mini and turn it on and wait for PCUAAE to boot up.
+5. Plug USB Stick back in THEA500 Mini and turn it on and wait for PCUAAE to boot up, it will take about 40 seconds to load up.
 6. Start The Mode Changer, hold down Menu button and X button together for 2 seconds or until screen goes black, when the menu comes up pick RA Mode(Pandory) you installed and wait for it to load RA Mode(Pandory).
 7. Your done... :) if you want to run another Mode just do the same but install and pick a different Mode, the modes are on Github too, download them from PCUAE Release 2.0.0, link https://github.com/CommodoreOS/PCUAE/releases.
 

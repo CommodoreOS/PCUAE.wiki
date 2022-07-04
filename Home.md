@@ -16,7 +16,7 @@ TIP: Now that both PCUAE and PCUAAE are together, if you want to just use one of
 
 PCUAE Overview – Quick Start Guide, Modes, Options, Shortcut Keys.
 
-PCUAE is a series of scripts and modifications, it allows you to run games from USB on the Carousel and different versions of the Carousels and different Modes on the machines, For THEC64 Mini, THEC64 Maxi and THEVIC20. It is been developed by Spannernick.
+PCUAE is a series of scripts and modifications, it allows you to run games from USB on the Carousel(PCUAE) and different versions of the Carousels and different Modes on the machines, For THEC64 Mini, THEC64 Maxi, THEVIC20 plus now for THEA500 Mini too. It is been developed by Spannernick(RetroNuts).
 
 “PCUAE is made as a Modular program – Modular programming is a software design technique that emphasizes separating the functionality of a program into independent, interchangeable modules, such that each contains everything necessary to execute only one aspect of the desired functionality.
 Thats why each Emulator or Function thats added is called a Mode, it stands for MODulE. like PCUAE MODulE.

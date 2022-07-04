@@ -1,6 +1,6 @@
 PCUAE WIKI
 ============
-PCUAE WIKI – UPDATED – 04 – 07 – 2022 – Updated the Wiki so it has stuff about PCUAAE now in the right places.
+**PCUAE WIKI – UPDATED – 04 – 07 – 2022 – Updated the Wiki so it has stuff about PCUAAE now in the right places.**
 
 PCUAAE will be added to this at the end of the Wiki, it starts at Option [16.PCUAAE Info](https://github.com/CommodoreOS/PCUAE/wiki#16pcuaae-info).
 

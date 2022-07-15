@@ -5,6 +5,7 @@ PCUAE WIKI
 PCUAAE info is in here too now.
 
 **PCUAE Only**
+
 REMEMBER to export Favorites 1 gamelist from PCUAEManager onto the PCUAE USB Stick otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do.
 
 

@@ -82,7 +82,7 @@ How to install PCUAE/PCUAAE
 ============================
 PCUAE and PCUAAE and now as one so are now downloadable as one setup.
 
-First, download PCUAE Manager from [here](https://1drv.ms/u/s!AsiWKsjhQ2jek94vKS00-7aWA1BVcQ?e=ighOmn).
+First, download PCUAE Manager from [here](https://1drv.ms/u/s!AsiWKsjhQ2jelNJtFoF1RSaRBwx5Iw?e=3s5Ja5).
 You install PCUAE Manager the same way you do with PCUAE, but pick a location on your PC not on the PCUAE USB Drive, it will install to the C: drive under C:\Games\Project Carousel USB\PCUAE Manager folder if you do not change it, once its installed click on its icon on the desktop to load PCUAE Manager.
 Once PCUAE Manager has opened then click on the PCUAE Tab and you will see **PCUAE Install to a USB drive**, click on that item.
 PCUAE Manager will then ask if you want to download PCUAE, click on **Yes Button** and it will start downloading the latest version, it will not take long, then it will ask do you want to install PCUAE, click on **Yes button** again to start the setup so you can install PCUAE.

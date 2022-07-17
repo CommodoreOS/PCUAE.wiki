@@ -29,7 +29,9 @@ _Thats why each Emulator or Function thats added is called a Mode, it stands for
 
 _“I made this for me originally and thought I would share it and hoped someone might find it useful. Spannernick“_
 
-You do not have to use a USB Stick with PCUAE, you can use a SD Card with a USB SD Card reader or a USB SSD Drive, PCUAE works with both, just check that the carousel can see it OK and you can see the USB Icon on the Carousel’s dock on the screen, it still needs to be on MBR and partitioned with FAT32.
+You do not have to use a USB Stick with PCUAE, you can use a SD Card with a USB SD Card reader or a USB SSD Drive, PCUAE works with both, just check that the carousel can see it OK and on PCUAE you can see the USB Icon on the Carousel’s dock on the screen or in PCUAAE, see its USB Icon on its carousel, you see it like its one of its games, but make sure its on MBR and partitioned with FAT32, it will not see it if its on NTFS or Ext2, 3 or 4.
+
+You can use whatever size USB Drive you like so from 32GB upwards, the bigger the better, you will need over 10GB space for just AMIGA Mode, I use a San Disk Extreme 64GB SD Card (THEA500)with Atolla USB HUB with SD Card reader and (THEC64)ANKER 8in1 USB Card Reader, I olny use one SD Card.
 
 We now have 6 main modes in PCUAE and 4 optional Modes.
 

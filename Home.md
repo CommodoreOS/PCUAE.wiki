@@ -6,12 +6,12 @@ Donate here, if you want to give me a Monster Energy ... :) https://www.paypal.c
 
 PCUAAE info is in here too now.
 
-# **(PCUAE Only)REMEMBER to export Favorites_1 gamelist from PCUAE Manager into the PCUAE USB Drive otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do, Favorites_1 folder enables PCUAE Mode.**
+### **(PCUAE Only)REMEMBER to export Favorites_1 gamelist from PCUAE Manager into the PCUAE USB Drive otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do, Favorites_1 folder enables PCUAE Mode.**
 
 
-# **The Games folder has now moved to the root of the USB Drive, the same place where the Modes are kept, the Game folder is linked to PCUAE-USB-Drive:/Carousel_Games/Games folder so its still there but will not read the games from that folder, it gets overmounted, so that Games folder points the Games folder on the root, I have included a PCUAE Mode Games Pack too so you can now install the games without having to import them from PCUAE Manager, just install them to the root of the USB Drive, if you do not want a Gameslist then just delete it from the Games folder, just make sure you keep Carousel Gamelist Favorites_1, you will need it to enable PCUAE Mode, if its not there then it will enable Firmware Mode instead.**
+### **The Games folder has now moved to the root of the USB Drive, the same place where the Modes are kept, the Game folder is linked to PCUAE-USB-Drive:/Carousel_Games/Games folder so its still there but will not read the games from that folder, it gets overmounted, so that Games folder points the Games folder on the root, I have included a PCUAE Mode Games Pack too so you can now install the games without having to import them from PCUAE Manager, just install them to the root of the USB Drive, if you do not want a Gameslist then just delete it from the Games folder, just make sure you keep Carousel Gamelist Favorites_1, you will need it to enable PCUAE Mode, if its not there then it will enable Firmware Mode instead.**
 
-# **The Games Pack is 285 MB and it includes the default gamelist set plus OneLoad set, you can download the games pack on here in the latest PCUAE release.**
+### **The Games Pack is 285 MB and it includes the default gamelist set plus OneLoad set, you can download the games pack on here in the latest PCUAE release.**
 
 
 TIP: Now that both PCUAE and PCUAAE are together, if you want to just use one of them, you can delete the other folder so say you want to just use PCUAE then you can delete PCUAAE folder, if you only plan on just using PCUAE so can do it vice versa too.

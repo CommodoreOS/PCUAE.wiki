@@ -184,7 +184,7 @@ CTRL+F7 – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
 
 CTRL+RESTORE – Reboot the Machine(CTRL+TAB on PCUAAE or on a USB Keyboard) – This makes the machine reboot, not the emulator – Just reboots, nothing special, you never know when you need a reboot/reset button… 🙂 and it saves on you pressing the power button all the time and wearing the power button out, thats why I added it.
 
-(PCUAAE)CTRL+LEFT ALT+RIGHT ALT, (PCUAE)CTRL+LEFT SHIFT+F1 - Shutdown, this will power off the machine, I added it cause I was sick of pulling the power cable out all the time.
+(PCUAAE)CTRL+LEFT ALT+DEL, (PCUAE)CTRL+LEFT SHIFT+F1 - Shutdown, this will power off the machine, I added it cause I was sick of pulling the power cable out all the time.
 
 
 

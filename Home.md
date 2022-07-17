@@ -4,7 +4,7 @@ PCUAE WIKI
 
 Donate here, if you want to give me a Monster Energy ... :) https://www.paypal.com/paypalme/PCUAE
 
-PCUAAE info is in here too now.
+**PCUAAE info is in here too now.**
 
 ### **(PCUAE Only)REMEMBER to export Favorites_1 gamelist from PCUAE Manager into the PCUAE USB Drive otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do, Favorites_1 folder enables PCUAE Mode.**
 
@@ -14,7 +14,7 @@ PCUAAE info is in here too now.
 ### **The Games Pack is 285 MB and it includes the default gamelist set plus OneLoad set, you can download the games pack on here in the latest PCUAE release.**
 
 
-TIP: Now that both PCUAE and PCUAAE are together, if you want to just use one of them, you can delete the other folder so say you want to just use PCUAE then you can delete PCUAAE folder, if you only plan on just using PCUAE so can do it vice versa too.
+TIP: _Now that both PCUAE and PCUAAE are together, if you want to just use one of them, you can delete the other folder so say you want to just use PCUAE then you can delete PCUAAE folder, if you only plan on just using PCUAE so can do it vice versa too._
 
 
 1.About PCUAE and Overview
@@ -24,10 +24,10 @@ PCUAE Overview – Quick Start Guide, Modes, Options, Shortcut Keys.
 
 PCUAE is a series of scripts and modifications, it allows you to run games from USB on the Carousel(PCUAE) and different versions of the Carousels and different Modes on the machines, For THEC64 Mini, THEC64 Maxi, THEVIC20 plus now for THEA500 Mini too. It is been developed by Spannernick(RetroNuts).
 
-“PCUAE is made as a Modular program – Modular programming is a software design technique that emphasizes separating the functionality of a program into independent, interchangeable modules, such that each contains everything necessary to execute only one aspect of the desired functionality.
-Thats why each Emulator or Function thats added is called a Mode, it stands for MODulE. like PCUAE MODulE.
+_“PCUAE is made as a Modular program – Modular programming is a software design technique that emphasizes separating the functionality of a program into independent, interchangeable modules, such that each contains everything necessary to execute only one aspect of the desired functionality._
+_Thats why each Emulator or Function thats added is called a Mode, it stands for MODulE. like PCUAE MODulE._
 
-“I made this for me originally and thought I would share it and hoped someone might find it useful. Spannernick“
+_“I made this for me originally and thought I would share it and hoped someone might find it useful. Spannernick“_
 
 You do not have to use a USB Stick with PCUAE, you can use a SD Card with a USB SD Card reader or a USB SSD Drive, PCUAE works with both, just check that the carousel can see it OK and you can see the USB Icon on the Carousel’s dock on the screen, it still needs to be on MBR and partitioned with FAT32.
 

@@ -2,6 +2,8 @@ PCUAE WIKI
 ============
 **PCUAE WIKI – UPDATED – 15 – 07 – 2022 – Updated the Wiki, About the Games folder in PCUAE below.**
 
+Donate here, if you want to give me a Monster Energy ... :) https://www.paypal.com/paypalme/PCUAE
+
 PCUAAE info is in here too now.
 
 (PCUAE Only)REMEMBER to export Favorites_1 gamelist from PCUAEManager into the PCUAE USB Drive otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do, Favorites_1 folder enables PCUAE Mode.

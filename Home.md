@@ -184,7 +184,7 @@ CTRL+F7 – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
 
 CTRL+RESTORE – Reboot the Machine(CTRL+TAB on PCUAAE or on a USB Keyboard) – This makes the machine reboot, not the emulator – Just reboots, nothing special, you never know when you need a reboot/reset button… 🙂 and it saves on you pressing the power button all the time and wearing the power button out, thats why I added it.
 
-ESC - Shutdown, this will power off the machine, I added it cause I was sick of pulling the power cable out all the time.
+(PCUAAE)CTRL+LEFT ALT+RIGHT ALT, (PCUAE)CTRL+LEFT SHIFT+F1 - Shutdown, this will power off the machine, I added it cause I was sick of pulling the power cable out all the time.
 
 
 
@@ -231,7 +231,7 @@ X = X button, A = A Button, B = B Button, Y = Y Button on THEGamepad.
 3. The Mode will start to load and you notice the machine doing a reboot, maybe take 30 seconds to boot the Mode, you should then see the Modes screen on your screen.
 There are mode detail below about the Modes in section 12 of this WIKI.
 
-PCUAE Mode(PCUAE ONLY) TheCarousel v1.3.2/1.5.2/1.6.1 C64 Joystick Swap/Soft/Hard Reset/Freeze Keys/Buttons.
+PCUAE Mode(PCUAE ONLY) TheCarousel v1.6.1 C64 Joystick Swap/Soft/Hard Reset/Freeze Buttons.
 =============================================================================================================
 These Shortcut Keys/Buttons ONLY work on TheCarousel v1.6.1 and on the C64 Mode Only, they are not available for the VIC20 Mode.
 Press these Shortcut Keys/Buttons below only on the C64 Screen or in a C64 Game that is running from the Carousel.
@@ -272,6 +272,9 @@ You can use the CRSR Keys and SHIFT too, to navigate or on a USB Keyboard use th
 
 If using Classic Mode C64/VIC20 BASIC Screen, use CTRL+F7 to load the PCUAE Option Menu, its so the save screen does not pop up as your loading the PCUAE Option Menu.
 There are more options in this menu for you to try out, more info about that in a other section of this wiki.
+
+
+(PCUAAE ONLY) Toggle Enable/Disable Amiberry Host-Run in V1.1.1, you can now enable it or disable it in this menu, it copies ab to the firmware and overmounts amiberry binary now only so does not delete it like before, alot safer and you can disable it easier, it overmounts it in the Autoboot Start-Up Script so you need to activate that first.
 
 The Carousel Gamelist Changer(CGC)in PCUAE
 ===========================================

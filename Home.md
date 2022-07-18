@@ -2,7 +2,7 @@ PCUAE WIKI
 ============
 **PCUAE WIKI – UPDATED – 15 – 07 – 2022 – Updated the Wiki, About the Games folder in PCUAE below.**
 
-Donate Here, if you want to give me a Monster Energy ... :)(Sam Bridges, Death Stranding, PS4, love that game... :) ) https://www.paypal.com/paypalme/PCUAE
+**Donate Here, if you want to give me a Monster Energy ... :)(Sam Bridges, Death Stranding, PS4, love that game... :) ) https://www.paypal.com/paypalme/PCUAE**
 
 **PCUAAE info is in here too now.**
 
@@ -11,12 +11,13 @@ Donate Here, if you want to give me a Monster Energy ... :)(Sam Bridges, Death S
 
 ### **The Games folder has now moved to the root of the USB Drive, the same place where the Modes are kept, the Game folder is linked to PCUAE-USB-Drive:/Carousel_Games/Games folder so its still there but will not read the games from that folder, it gets overmounted, so that Games folder points the Games folder on the root, I have included a PCUAE Mode Games Pack too so you can now install the games without having to import them from PCUAE Manager, just install them to the root of the USB Drive, if you do not want a Gameslist then just delete it from the Games folder, just make sure you keep Carousel Gamelist Favorites_1, you will need it to enable PCUAE Mode, if its not there then it will enable Firmware Mode instead.**
 
-### **The Games Pack is 285 MB and it includes the default gamelist set plus OneLoad set, you can download the games pack on here in the latest PCUAE release.**
+### **The Games Pack is 285 MB and it includes the default Gamelist Set plus OneLoad Gamelist Set, you can download the games pack on here in the latest PCUAE release.**
 
 
 ### **TIP: Now that both PCUAE and PCUAAE are together, if you want to just use one of them, you can delete the other folder so say you want to just use PCUAE then you can delete PCUAAE folder, if you only plan on just using PCUAE so can do it vice versa too.**
 
-### On PCUAAE you might get a warning on the PC when you unplug it from THEA500 Mini and plug it in the PC, it will say:
+
+### (PCUAAE Only)You might get a warning on the PC when you unplug it from THEA500 Mini and plug it in the PC(on Windows), it will say:
 ### _There is a problem with this drive, scan the drive now to fix it_
 
 ### then a box pops up:

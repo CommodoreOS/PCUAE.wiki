@@ -19,12 +19,12 @@ PCUAE WIKI
 
 
 
-**(PCUAAE Only)You might get a warning on the PC when you unplug it from THEA500 Mini and plug it in the PC(on Windows), a notification will pop up on the bottom right above the clock, it will say:**
+**(PCUAAE Only)You might get a warning on the PC when you unplug the USB Drive from THEA500 Mini and plug it in the PC(on Windows), a notification will pop up on the bottom right above the clock, it will say:**
 
 
 _There is a problem with this drive, scan the drive now to fix it_
 
-**then a box pops up:**
+**If you click on it then a box pops up and says:**
 
 _Do you want to scan and fix USB Drive(G:)?_
 _There might be a problem with this drive or disc. This can happen if you remove this device or disc before all files have been written to it_

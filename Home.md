@@ -16,7 +16,7 @@ Donate Here, if you want to give me a Monster Energy ... :)(Sam Bridges, Death S
 
 TIP: _Now that both PCUAE and PCUAAE are together, if you want to just use one of them, you can delete the other folder so say you want to just use PCUAE then you can delete PCUAAE folder, if you only plan on just using PCUAE so can do it vice versa too._
 
-On PCUAAE you might get a warning on the PC saying your USB Drive needs scanning for errors, thats not PCUAAE doing it, it THEA500 Mini, I have not got a clue why, when you scan it for errors it will say then it has not found any error so its false, it must be marking the USB Drive when you take it out of the machine, very weird.
+On PCUAAE you might get a warning on the PC saying your USB Drive needs scanning for errors, thats not PCUAAE doing it, it THEA500 Mini, I have not got a clue why, when you scan it for errors it will say then it has not found any error so its false, it must be marking the USB Drive when you put it in the machine, very weird.
 
 1.About PCUAE and Overview
 ===========================

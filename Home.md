@@ -27,7 +27,7 @@ PCUAE is a series of scripts and modifications, it allows you to run games from 
 _“PCUAE is made as a Modular program – Modular programming is a software design technique that emphasizes separating the functionality of a program into independent, interchangeable modules, such that each contains everything necessary to execute only one aspect of the desired functionality._
 _Thats why each Emulator or Function thats added is called a Mode, it stands for MODulE. like PCUAE MODulE._
 
-_“I made this for me originally and thought I would share it and hoped someone might find it useful. Spannernick“_
+_“"I made this for me originally and thought it would be good to share, this was the first thing I made like this, never really played around with Linux before, accept CommodoreOS32bit 1.3 but that was more of a theme customision then changing how Linux works, first time for everything, as they say... :)". Spannernick“_
 
 You do not have to use a USB Stick with PCUAE, you can use a SD Card with a USB SD Card reader or a USB SSD Drive, PCUAE works with both, just check that the carousel can see it OK and on PCUAE you can see the USB Icon on the Carousel’s dock on the screen or in PCUAAE, see its USB Icon on its carousel, you see it like its one of its games, but make sure its on MBR and partitioned with FAT32, it will not see it if its on NTFS or Ext2, 3 or 4.
 

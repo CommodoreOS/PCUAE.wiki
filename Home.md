@@ -14,8 +14,9 @@ PCUAE WIKI
 **The Games Pack is 285 MB and it includes the default Gamelist Set plus OneLoad Gamelist Set, you can download the games pack on here in the latest PCUAE release.**
 
 
-
 **TIP: Now that both PCUAE and PCUAAE are together, if you want to just use one of them, you can delete the other folder so say you want to just use PCUAE then you can delete PCUAAE folder, if you only plan on just using PCUAE so can do it vice versa too.**
+
+
 
 
 **(PCUAAE Only)You might get a warning on the PC when you unplug it from THEA500 Mini and plug it in the PC(on Windows), it will say:**

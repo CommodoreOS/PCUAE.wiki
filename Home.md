@@ -20,6 +20,8 @@ PCUAE WIKI
 
 
 **(PCUAAE Only)You might get a warning on the PC when you unplug it from THEA500 Mini and plug it in the PC(on Windows), it will say:**
+
+
 _There is a problem with this drive, scan the drive now to fix it_
 
 **then a box pops up:**

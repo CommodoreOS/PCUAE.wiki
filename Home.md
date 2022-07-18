@@ -6,26 +6,26 @@ PCUAE WIKI
 
 **PCUAAE info is in here too now.**
 
-### **(PCUAE Only)REMEMBER to export Favorites_1 gamelist from PCUAE Manager into the PCUAE USB Drive otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do, Favorites_1 folder enables PCUAE Mode.**
+**(PCUAE Only)REMEMBER to export Favorites_1 gamelist from PCUAE Manager into the PCUAE USB Drive otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do, Favorites_1 folder enables PCUAE Mode.**
 
 
-### **The Games folder has now moved to the root of the USB Drive, the same place where the Modes are kept, the Game folder is linked to PCUAE-USB-Drive:/Carousel_Games/Games folder so its still there but will not read the games from that folder, it gets overmounted, so that Games folder points the Games folder on the root, I have included a PCUAE Mode Games Pack too so you can now install the games without having to import them from PCUAE Manager, just install them to the root of the USB Drive, if you do not want a Gameslist then just delete it from the Games folder, just make sure you keep Carousel Gamelist Favorites_1, you will need it to enable PCUAE Mode, if its not there then it will enable Firmware Mode instead.**
+**The Games folder has now moved to the root of the USB Drive, the same place where the Modes are kept, the Game folder is linked to PCUAE-USB-Drive:/Carousel_Games/Games folder so its still there but will not read the games from that folder, it gets overmounted, so that Games folder points the Games folder on the root, I have included a PCUAE Mode Games Pack too so you can now install the games without having to import them from PCUAE Manager, just install them to the root of the USB Drive, if you do not want a Gameslist then just delete it from the Games folder, just make sure you keep Carousel Gamelist Favorites_1, you will need it to enable PCUAE Mode, if its not there then it will enable Firmware Mode instead.**
 
-### **The Games Pack is 285 MB and it includes the default Gamelist Set plus OneLoad Gamelist Set, you can download the games pack on here in the latest PCUAE release.**
-
-
-### **TIP: Now that both PCUAE and PCUAAE are together, if you want to just use one of them, you can delete the other folder so say you want to just use PCUAE then you can delete PCUAAE folder, if you only plan on just using PCUAE so can do it vice versa too.**
+**The Games Pack is 285 MB and it includes the default Gamelist Set plus OneLoad Gamelist Set, you can download the games pack on here in the latest PCUAE release.**
 
 
-### (PCUAAE Only)You might get a warning on the PC when you unplug it from THEA500 Mini and plug it in the PC(on Windows), it will say:
-### _There is a problem with this drive, scan the drive now to fix it_
+**TIP: Now that both PCUAE and PCUAAE are together, if you want to just use one of them, you can delete the other folder so say you want to just use PCUAE then you can delete PCUAAE folder, if you only plan on just using PCUAE so can do it vice versa too.**
 
-### then a box pops up:
 
-### _Do you want to scan and fix USB Drive(G:)?_
-### _There might be a problem with this drive or disc. This can happen if you remove this device or disc before all files have been written to it_
+**(PCUAAE Only)You might get a warning on the PC when you unplug it from THEA500 Mini and plug it in the PC(on Windows), it will say:
+_There is a problem with this drive, scan the drive now to fix it_
 
-### Its not PCUAAE doing it, its THEA500 Mini marking the drive, I have not got a clue why, when you scan it for errors it will say it has not found any, so its false, it must be marking the USB Drive when you put it in the machine, it could be cause I am using a 64GB SD Card, cause you meant to be using a 32GB or less but I don't think so, it does not do it when its in THEC64 and it running PCUAE on the same drive, very weird.
+**then a box pops up:
+
+_Do you want to scan and fix USB Drive(G:)?_
+_There might be a problem with this drive or disc. This can happen if you remove this device or disc before all files have been written to it_
+
+**Its not PCUAAE doing it, its THEA500 Mini marking the drive, I have not got a clue why, when you scan it for errors it will say it has not found any, so its false, it must be marking the USB Drive when you put it in the machine, it could be cause I am using a 64GB SD Card, cause you meant to be using a 32GB or less but I don't think so, it does not do it when its in THEC64 and it running PCUAE on the same drive, very weird.
 
 1.About PCUAE and Overview
 ===========================

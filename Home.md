@@ -16,7 +16,12 @@ Donate Here, if you want to give me a Monster Energy ... :)(Sam Bridges, Death S
 
 ### **TIP: Now that both PCUAE and PCUAAE are together, if you want to just use one of them, you can delete the other folder so say you want to just use PCUAE then you can delete PCUAAE folder, if you only plan on just using PCUAE so can do it vice versa too.**
 
-### **On PCUAAE you might get a warning on the PC saying your USB Drive needs scanning for errors, thats not PCUAAE doing it, it THEA500 Mini, I have not got a clue why, when you scan it for errors it will say then it has not found any error so its false, it must be marking the USB Drive when you put it in the machine, very weird, it could be cause I am using a 64GB SD Card, cause you meant to be using a 32GB or less but it does not do it when its in THEC64 and it running PCUAE.**
+### **On PCUAAE you might get a warning on the PC when you unplug it from THEA500 Mini and plug it in the PC, it will say:
+"**There is a problem with this drive, scan the drive now to fix it**" 
+then a box pops up:
+_**"Do you want to scan and fix USB Drive(G:)?**_
+_**"There might be a problem with this drive or disc. This can happen if you remove this device or disc before all files have been written to it"**_
+Its not PCUAAE doing it, its THEA500 Mini marking it, I have not got a clue why, when you scan it for errors it will say it has not found any error, so its false, it must be marking the USB Drive when you put it in the machine, it could be cause I am using a 64GB SD Card, cause you meant to be using a 32GB or less but it does not do it when its in THEC64 and it running PCUAE, very weird.**
 
 1.About PCUAE and Overview
 ===========================

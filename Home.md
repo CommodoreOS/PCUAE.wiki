@@ -14,8 +14,15 @@ PCUAE WIKI
 **The Games Pack is 285 MB and it includes the default Gamelist Set plus OneLoad Gamelist Set, you can download the games pack on here in the latest PCUAE release.**
 
 
-**TIP: Now that both PCUAE and PCUAAE are together, if you want to just use one of them, you can delete the other folder so say you want to just use PCUAE then you can delete PCUAAE folder, if you only plan on just using PCUAE so can do it vice versa too.**
+**TIP: Now that both PCUAE and PCUAAE are together, if you want to just use one of them on the USB Drive, you can delete the other folder, so say you want to just use PCUAE then you can delete the PCUAAE folder, if you only plan on just using PCUAE on that drive, you can do it vice versa too, delete PCUAE if your only going to use PCUAAE, thats why I did this way, and it saves space on the drive too.
 
+You can as well split them too if you want, PCUAE on one USB Drive and PCUAAE on another USB Drive, you will have to duplicate the files on the root of the PCUAE USB Drive for it to work cause it automatically check to see what machine PCUAE is running on then mounts the right folder(PCUAE or PCUAAE) as root, then runs it. 
+
+Its very easy to split: For PCUAE, Copy everything on the root of the PCUAE Drive and only the PCU folder you want so copy PCUAE Folder for PCUAE or PCUAAE folder for PCUAAE to the root of another USB Drive, once completed and copying has finish delete the PCU folder you do not need and the one you kept so the PCU that will run on the USB Drives only, now rename the drives PCUAE Drive and PCUAAE USB Drive so you know which it which, All Done... :)
+
+If you now put the PCUAE USB Drives in THEC64, make sure it the right one for that machine, and when you turn it on(if you have activated Autoboot Mode) then PCUAE will load in that machine and the same for THEA500, put the PCUAAE USB Drives in THEA500 and when you turn it on it will load up PCUAAE.
+
+Simples... :) Its simple when you know how... :)**
 
 
 

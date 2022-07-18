@@ -27,6 +27,7 @@ _There is a problem with this drive, scan the drive now to fix it_
 **If you click on it then a box pops up and says:**
 
 _Do you want to scan and fix USB Drive(G:)?_
+
 _There might be a problem with this drive or disc. This can happen if you remove this device or disc before all files have been written to it_
 
 **Its not PCUAAE doing it, its THEA500 Mini marking the drive, I have not got a clue why, when you scan it for errors it will say it has not found any, so its false, it must be marking the USB Drive when you put it in the machine, it could be cause I am using a 64GB SD Card, cause you meant to be using a 32GB or less but I don't think so, it does not do it when its in THEC64 and it running PCUAE on the same drive, very weird.**

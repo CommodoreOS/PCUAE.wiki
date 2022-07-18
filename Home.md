@@ -1,6 +1,5 @@
 PCUAE WIKI
 ============
-**PCUAE WIKI – UPDATED – 15 – 07 – 2022 – Updated the Wiki, About the Games folder in PCUAE below.**
 
 **Donate Here, if you want to give me a Monster Energy ... :)(Sam Bridges, Death Stranding, PS4, love that game... :) ) https://www.paypal.com/paypalme/PCUAE**
 

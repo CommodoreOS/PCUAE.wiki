@@ -18,10 +18,13 @@ Donate Here, if you want to give me a Monster Energy ... :)(Sam Bridges, Death S
 
 ### On PCUAAE you might get a warning on the PC when you unplug it from THEA500 Mini and plug it in the PC, it will say:
 ### _There is a problem with this drive, scan the drive now to fix it_
+
 ### then a box pops up:
+
 ### _Do you want to scan and fix USB Drive(G:)?_
 ### _There might be a problem with this drive or disc. This can happen if you remove this device or disc before all files have been written to it_
-### Its not PCUAAE doing it, its THEA500 Mini marking it, I have not got a clue why, when you scan it for errors it will say it has not found any error, so its false, it must be marking the USB Drive when you put it in the machine, it could be cause I am using a 64GB SD Card, cause you meant to be using a 32GB or less but it does not do it when its in THEC64 and it running PCUAE, very weird.
+
+### Its not PCUAAE doing it, its THEA500 Mini marking the drive, I have not got a clue why, when you scan it for errors it will say it has not found any, so its false, it must be marking the USB Drive when you put it in the machine, it could be cause I am using a 64GB SD Card, cause you meant to be using a 32GB or less but I don't think so, it does not do it when its in THEC64 and it running PCUAE on the same drive, very weird.
 
 1.About PCUAE and Overview
 ===========================

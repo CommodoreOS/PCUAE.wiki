@@ -2,13 +2,17 @@ PCUAE WIKI
 ============
 
 **Donate Here, if you want to give me a Monster Energy ... :)(Sam Bridges, Death Stranding, PS4, love that game... :) ) If you Donate £5($5 or 5 Euros) or more, you will become a PCUAE Supporter on the PCUAE website. 
+
 Donate on PayPal:
 https://www.paypal.com/paypalme/PCUAE**
+
 
 Main Website - To download from the PCUAE Main Website you need to be a PCUAE Supporter, loads of goodies on there):
 https://projectcarouselusb.eu
 
+
 **PCUAAE info is in here too now.**
+
 
 **(PCUAE Only)REMEMBER to export Favorites_1 gamelist from PCUAE Manager into the PCUAE USB Drive otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do, Favorites_1 folder enables PCUAE Mode.**
 

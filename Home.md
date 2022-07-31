@@ -7,7 +7,7 @@ PCUAE WIKI
 https://www.paypal.com/paypalme/PCUAE**
 
 
-Main Website - To download from the PCUAE Main Website you need to be a PCUAE Supporter, loads of goodies on there):
+Main Website - To download from the PCUAE Main Website, you need to be a PCUAE Supporter, loads of goodies on there):
 https://projectcarouselusb.eu
 
 

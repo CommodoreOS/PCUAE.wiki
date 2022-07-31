@@ -1,9 +1,9 @@
 PCUAE WIKI
 ============
 
-**Donate Here, if you want to give me a Monster Energy ... :)(Sam Bridges, Death Stranding, PS4, love that game... :) ) If you Donate £5($5 or 5 Euros) or more, you will become a PCUAE Supporter on the PCUAE website. 
+**Donate Here, if you want to give me a Monster Energy ... :)(Sam Bridges, Death Stranding, PS4, love that game... :) ) If you Donate £5($5 or 5 Euros) or more, you will become a PCUAE Supporter on the PCUAE website.** 
 
-Donate on PayPal:
+**Donate on PayPal:
 https://www.paypal.com/paypalme/PCUAE**
 
 

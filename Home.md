@@ -27,7 +27,7 @@ https://projectcarouselusb.eu
 
 You can as well split them too if you want, **PCUAE on one USB Drive** and **PCUAAE on another USB Drive**, you will have to duplicate the files on the **PCUAE Drive to another drive** for it to work cause it automatically checks to see what machine **PCUAE is running on** then mounts the right folder **PCUAE or PCUAAE folder as root**, then runs it.
 
-**Its very easy to split:** Copy everything on the **PCUAE USB Drive** to another **USB Drive** so you have **two copies of PCUAE**, then rename each drive to **PCUAE Drive** and **PCUAAE Drive** so you know which is which, then remove the **PCUAE/PCUAAE folder** on each drive so if the drive is for **PCUAE** then remove **PCUAAE folder** and if its the **PCUAE Drive** remove **PCUAE folder**, and thats it... All Done... :)
+**Its very easy to split:** Copy everything on the **PCUAE USB Drive** to another **USB Drive** so you have **two copies of PCUAE**, then rename each drive to **PCUAE Drive** and **PCUAAE Drive** so you know which is which, then remove the **PCUAE/PCUAAE folder** on each drive so if the drive is for **PCUAE** then remove **PCUAAE folder** and if its the **PCUAAE Drive** remove **PCUAE folder**, and thats it... All Done... :)
 
 If you now put the **PCUAE Drives** in **THEC64**, make sure it the right one for that machine, and when you turn it on(if you have activated Autoboot Mode) then **PCUAE** will load in that machine and the same for **THEA500**, put the **PCUAAE Drive** in **THEA500** and when you turn it on it will load up **PCUAAE**.
 

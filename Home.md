@@ -24,7 +24,7 @@ https://projectcarouselusb.eu
 They take about 30 seconds to load too, I will be changing the way Modes boot up so they all load up in about 30 seconds, including PCUAE(TheCarousel) Mode.**
 
 
-**AGS Mode - Load up THEA500 Games Selector by Paul Vince, you can enable it in The Carousel Version Changer.""
+**AGS Mode - Load up THEA500 Games Selector by Paul Vince, you can enable it in The Carousel Version Changer.**
 
 
 **You will be able to back up your NAND in your THEA500 in LINUX Mode soon and be able to write it back too but as long as your THEA500 is working correctly and can boot up PCUAE.**

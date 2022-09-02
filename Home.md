@@ -10,7 +10,10 @@ https://www.paypal.com/paypalme/PCUAE**
 Main Website - To download from the PCUAE Main Website, you need to be a PCUAE Supporter, loads of goodies on there... :):
 https://projectcarouselusb.eu
 
-**What's New:
+
+
+**What's New:**
+
 
 **Soon PCUAE will not work without PCUAE Autoboot Mode been activated, Why?... cause all of its main features use it, like Modes and that so do not see the point of users not using it now, you will still have a Yes/No choice but if you pick No then _THEC64/A500 will turn off/shut down_ and it will not go any further until you activate it, some might not be happy with this decision but its the best way forward.**
 
@@ -20,6 +23,9 @@ They take about 30 seconds to load too, I will be changing the way Modes boot up
 
 
 **You will be able to back up your NAND in your THEA500 in LINUX Mode soon and be able to write it back too but as long as your THEA500 is working correctly and can boot up PCUAE.**
+
+
+**-----------------------------------------------------------------------------------------------------------------------------------------------------**
 
 
 **PCUAAE info is in here too now but it will be called THEA500 now, PCUAAE is now internal only, its called PCUAE now, PCUAAE Boot Screen will be removed in the next version.**

@@ -25,7 +25,7 @@ They take about 30 seconds to load too, I will be changing the way Modes boot up
 **You will be able to back up your NAND in your THEA500 in LINUX Mode soon and be able to write it back too but as long as your THEA500 is working correctly and can boot up PCUAE.**
 
 
-**-----------------------------------------------------------------------------------------------------------------------------------------------------**
+**-----------------------------------------------------------------------------------------------------------------------------------------------**
 
 
 **PCUAAE info is in here too now but it will be called THEA500 now, PCUAAE is now internal only, its called PCUAE now, PCUAAE Boot Screen will be removed in the next version.**

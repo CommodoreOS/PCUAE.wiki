@@ -15,6 +15,7 @@ https://projectcarouselusb.eu
 
 
 **What's New:**
+===========================
 
 
 **Soon PCUAE will not work without PCUAE Autoboot Mode been activated, Why?... cause all of its main features use it, like Modes and that, you really can't do anything in PCUAE without it anyway so do not see the point of users not using it now(I use it all the time but I am not you... :) and yes I do use PCUAE... :) on THEVIC20 and THEA500 Mini), you will still have a Yes/No choice but if you pick No then _THEC64/A500 will turn off/shut down_ and it will not go any further until you activate it, I could easily do it so it does by itself(activates Autoboot Mode automatically, I know how to do that from when I added it but I didn't add it) but no, thats the wrong choice, some might not be happy with this decision but its the best way forward, I think.**
@@ -33,30 +34,30 @@ They take about 30 seconds to load too, I will be changing the way Modes boot up
 **------------------------------------------------------------------------------------------------------------------------------------------**
 
 
-**PCUAAE info is in here too now but it will be called THEA500 now, PCUAAE is now internal only, its called PCUAE now, PCUAAE Boot Screen will be removed in the next version.**
+PCUAAE info is in here too now but it will be called THEA500 now, PCUAAE is now internal only, its called PCUAE now, PCUAAE Boot Screen will be removed in the next version.
 
 
-**(THEC64 Only)REMEMBER to export Favorites_1 gamelist from PCUAE Manager into the PCUAE USB Drive otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do, Favorites_1 folder enables PCUAE Mode.**
+(THEC64 Only)REMEMBER to export Favorites_1 gamelist from PCUAE Manager into the PCUAE USB Drive otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do, Favorites_1 folder enables PCUAE Mode.
 
 
-**The Games folder has now moved to the root of the USB Drive, the same place where the Modes are kept, the Game folder is linked to PCUAE-USB-Drive:/Carousel_Games/Games folder so its still there but will not read the games from that folder, it gets overmounted, so that Games folder points the Games folder on the root, I have included a PCUAE Mode Games Pack too so you can now install the games without having to import them from PCUAE Manager, just install them to the root of the USB Drive, if you do not want a Gameslist then just delete it from the Games folder, just make sure you keep Carousel Gamelist Favorites_1, you will need it to enable PCUAE Mode, if its not there then it will enable Firmware Mode instead.**
+The Games folder has now moved to the root of the USB Drive, the same place where the Modes are kept, the Game folder is linked to PCUAE-USB-Drive:/Carousel_Games/Games folder so its still there but will not read the games from that folder, it gets overmounted, so that Games folder points the Games folder on the root, I have included a PCUAE Mode Games Pack too so you can now install the games without having to import them from PCUAE Manager, just install them to the root of the USB Drive, if you do not want a Gameslist then just delete it from the Games folder, just make sure you keep Carousel Gamelist Favorites_1, you will need it to enable PCUAE Mode, if its not there then it will enable Firmware Mode instead.
 
 
-**The Games Pack is 285 MB and it includes the default Gamelist Set plus OneLoad Gamelist Set, you can download the games pack on here in the latest PCUAE release.**
+The Games Pack is 285 MB and it includes the default Gamelist Set plus OneLoad Gamelist Set, you can download the games pack on here in the latest PCUAE release.
 
 
-**(THEA500 Only)You might get a warning on the PC when you unplug the USB Drive from THEA500 Mini and plug it in the PC(on Windows), a notification will pop up on the bottom right above the clock, it will say:**
+(THEA500 Only)You might get a warning on the PC when you unplug the USB Drive from THEA500 Mini and plug it in the PC(on Windows), a notification will pop up on the bottom right above the clock, it will say:
 
 
 _There is a problem with this drive, scan the drive now to fix it_
 
-**If you click on it then a box pops up and says:**
+If you click on it then a box pops up and says:
 
 _Do you want to scan and fix USB Drive(G:)?_
 
 _There might be a problem with this drive or disc. This can happen if you remove this device or disc before all files have been written to it_
 
-**Its not PCUAE doing it, its THEA500 Mini marking the drive, I have not got a clue why, when you scan it for errors it will say it has not found any, so its false, it must be marking the USB Drive when you put it in the machine, it could be cause I am using a 64GB SD Card, cause you meant to be using a 32GB or less but I don't think so, it does not do it when its in THEC64 and it running PCUAE on the same drive, very weird.**
+Its not PCUAE doing it, its THEA500 Mini marking the drive, I have not got a clue why, when you scan it for errors it will say it has not found any, so its false, it must be marking the USB Drive when you put it in the machine, it could be cause I am using a 64GB SD Card, cause you meant to be using a 32GB or less but I don't think so, it does not do it when its in THEC64 and it running PCUAE on the same drive, very weird.
 
 
 

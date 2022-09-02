@@ -18,7 +18,7 @@ Soon PCUAE will not work without PCUAE Autoboot Mode been activated, Why?... cau
 ADF and CD32 Modes added to THEA500, so you can now get PCUAE to boot into ADF or CD32 Modes to load ADF or CD image files from bootup.**
 
 
-**PCUAAE info is in here too now, PCUAAE is now internal only, its now all called PCUAE, PCUAAE Boot Screen will be removed in the next version.**
+**PCUAAE info is in here too now, PCUAAE is now internal only, its now all called PCUAE, PCUAAE Boot Screen will be removed in the next version, they take about q30 seconds to load too, I will be changing the way Modes boot up so they all load up in about 30 seconds, including PCUAE(TheCarousel) Mode.**
 
 
 **(THEC64 Only)REMEMBER to export Favorites_1 gamelist from PCUAE Manager into the PCUAE USB Drive otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do, Favorites_1 folder enables PCUAE Mode.**

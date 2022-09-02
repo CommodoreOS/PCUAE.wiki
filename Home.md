@@ -11,7 +11,7 @@ Main Website - To download from the PCUAE Main Website, you need to be a PCUAE S
 https://projectcarouselusb.eu
 
 
-**PCUAAE info is in here too now, PCUAAE is now internal only, its now all called PCUAE.**
+**PCUAAE info is in here too now, PCUAAE is now internal only, its now all called PCUAE, PCUAAE Boot Screen will be removed in the next version.**
 
 
 **(PCUAE Only)REMEMBER to export Favorites_1 gamelist from PCUAE Manager into the PCUAE USB Drive otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do, Favorites_1 folder enables PCUAE Mode.**

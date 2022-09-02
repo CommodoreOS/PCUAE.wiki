@@ -14,28 +14,16 @@ https://projectcarouselusb.eu
 **PCUAAE info is in here too now, PCUAAE is now internal only, its now all called PCUAE, PCUAAE Boot Screen will be removed in the next version.**
 
 
-**(PCUAE Only)REMEMBER to export Favorites_1 gamelist from PCUAE Manager into the PCUAE USB Drive otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do, Favorites_1 folder enables PCUAE Mode.**
+**(THEC64 Only)REMEMBER to export Favorites_1 gamelist from PCUAE Manager into the PCUAE USB Drive otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do, Favorites_1 folder enables PCUAE Mode.**
 
 
 **The Games folder has now moved to the root of the USB Drive, the same place where the Modes are kept, the Game folder is linked to PCUAE-USB-Drive:/Carousel_Games/Games folder so its still there but will not read the games from that folder, it gets overmounted, so that Games folder points the Games folder on the root, I have included a PCUAE Mode Games Pack too so you can now install the games without having to import them from PCUAE Manager, just install them to the root of the USB Drive, if you do not want a Gameslist then just delete it from the Games folder, just make sure you keep Carousel Gamelist Favorites_1, you will need it to enable PCUAE Mode, if its not there then it will enable Firmware Mode instead.**
 
+
 **The Games Pack is 285 MB and it includes the default Gamelist Set plus OneLoad Gamelist Set, you can download the games pack on here in the latest PCUAE release.**
 
 
-**TIP:** Now that both **PCUAE and PCUAAE are together**, if you want to just use one of them on the USB Drive, you can delete(remove) the other folder, so say you want to just use **PCUAE** then you can delete the **PCUAAE folder**, if you only plan on just using **PCUAE on that drive only**, you can do it vice versa too, delete(remove) **PCUAE folder** if your only going to use **PCUAAE on thats drive**, thats why I did this way, and it saves space on the drive too... :)
-
-
-You can as well split them too if you want, **PCUAE on one USB Drive** and **PCUAAE on another USB Drive**, you will have to duplicate the files on the **PCUAE Drive to another drive** for it to work cause it automatically checks to see what machine **PCUAE is running on** then mounts the right folder **PCUAE or PCUAAE folder as root**, then runs it.
-
-**Its very easy to split:** Copy everything on the **PCUAE USB Drive** to another **USB Drive** so you have **two copies of PCUAE**, then rename each drive to **PCUAE Drive** and **PCUAAE Drive** so you know which is which, then remove the **PCUAE/PCUAAE folder** on each drive so if the drive is for **PCUAE** then remove **PCUAAE folder** and if its the **PCUAAE Drive** remove **PCUAE folder**, and thats it... All Done... :)
-
-If you now put the **PCUAE Drives** in **THEC64**, make sure it the right one for that machine, and when you turn it on(if you have activated Autoboot Mode) then **PCUAE** will load in that machine and the same for **THEA500**, put the **PCUAAE Drive** in **THEA500** and when you turn it on it will load up **PCUAAE**.
-
-**Simples... :) Its simple when you know how... :)**
-
-
-
-**(PCUAAE Only)You might get a warning on the PC when you unplug the USB Drive from THEA500 Mini and plug it in the PC(on Windows), a notification will pop up on the bottom right above the clock, it will say:**
+**(THEA500 Only)You might get a warning on the PC when you unplug the USB Drive from THEA500 Mini and plug it in the PC(on Windows), a notification will pop up on the bottom right above the clock, it will say:**
 
 
 _There is a problem with this drive, scan the drive now to fix it_
@@ -46,7 +34,7 @@ _Do you want to scan and fix USB Drive(G:)?_
 
 _There might be a problem with this drive or disc. This can happen if you remove this device or disc before all files have been written to it_
 
-**Its not PCUAAE doing it, its THEA500 Mini marking the drive, I have not got a clue why, when you scan it for errors it will say it has not found any, so its false, it must be marking the USB Drive when you put it in the machine, it could be cause I am using a 64GB SD Card, cause you meant to be using a 32GB or less but I don't think so, it does not do it when its in THEC64 and it running PCUAE on the same drive, very weird.**
+**Its not PCUAE doing it, its THEA500 Mini marking the drive, I have not got a clue why, when you scan it for errors it will say it has not found any, so its false, it must be marking the USB Drive when you put it in the machine, it could be cause I am using a 64GB SD Card, cause you meant to be using a 32GB or less but I don't think so, it does not do it when its in THEC64 and it running PCUAE on the same drive, very weird.**
 
 
 
@@ -71,7 +59,7 @@ We now have 6 main modes in PCUAE and 4 optional Modes.
 Everything in PCUAE runs from the USB Drive not from the firmware so once you turn the machine off and take out PCUAE then turn the machine back on then it will boot up the firmware again.
 
 
-Adding Amiberry Host-Run Firmware v1.1.1 in PCUAAE
+Adding Amiberry Host-Run Firmware v1.1.1 in PCUAE
 ==========================================
 
 To enable it you will need Autoboot Mode activated cause it runs it in the Autoboot Start-Up Script, you can enable it inside The Mode Changer now, once its enabled it will copy a version of Amiberry to the firmware so it can enable it and so it works without the USB Drive plugged in, it does not copy over the original firmware.
@@ -81,29 +69,29 @@ You do not need to update your machine to Firmware v1.1.1, it overmounts the fil
 Main Modes
 ===========
 
-1. (PCUAE)PCUAE Mode – Enhanced with multiple 254 Game Slots per Carousel and 1 Info Game Slot for info on what Carousel your on, and a Favorites Carousel for the games you like the most, Add games using PCUAEManager.
+1. (THEC64)PCUAE Mode – Enhanced with multiple 254 Game Slots per Carousel and 1 Info Game Slot for info on what Carousel your on, and a Favorites Carousel for the games you like the most, Add games using PCUAEManager.
    (PCUAAE)PCUAE Mode – Load TheCarousel Manhattan v1.0.0 or 1.1.1.
 
 
-2.(PCUAE)Amiga Mode – Run it as A1200 with Classic Workbench 1.3 or load games with Tiny Launcher using WHDLoad from HDF(Amiga Hard Drive File).
-  (PCUAAE)Amiga Mode – You can use AMiNImiga, Classic Workbench 1.3 or Classic Workbench Advanced using The AMIGA Mode Menu in The Mode Changer.
+2.(THEC64)Amiga Mode – Run it as A1200 with Classic Workbench 1.3 or load games with Tiny Launcher using WHDLoad from HDF(Amiga Hard Drive File).
+  (THEA500)Amiga Mode – You can use AMiNImiga, Classic Workbench 1.3 or Classic Workbench Advanced using The AMIGA Mode Menu in The Mode Changer.
 
 
 3. Linux Mode –  Turn the machine in to a Linux system, you can edit CJM files or edit D64 files in PCUAE with this so do not need to use a PC to do it, Eg: Enable Accurate Disk by editing the D64 File with _AD and change it name to Game_AD.d64 to load in it in USB Media Access in THEC64.
 
 
-4. (PCUAE)Firmware Mode - Run standard Carousel, upgrade your firmware in PCUAE.
+4. (THEC64)Firmware Mode - Run standard Carousel, upgrade your firmware in PCUAE.
 
 
-5. (PCUAE)RA Mode – Run Retroarch and most of its Emulators.
-   (PCUAAE) Run Pandory(Customised version of Retroarch) on THEA500 and most of its Emulators.
+5. (THEC64)RA Mode – Run Retroarch and most of its Emulators.
+   (THEA500) Run Pandory(Customised version of Retroarch) on THEA500 and most of its Emulators.
 
 
 6. VICE Mode - 7 Classic Machines(PET, VIC20, C64, PLUS/4, C128, C64 DTV and Super C64) with VICE Menu options.
 
 
 
-Optional Modes - PCUAE ONLY
+Optional Modes - THEC64 ONLY
 ============================
 1. Gadget Mode - Connect to a PC and access the PCUAE USB stick and Export games from PCUAE Manager to PCUAE USB stick.
 2. Restore Toolkit – Backup or Flash the Full NAND CHIP(Where the firmware is stored) on the machines. This now works on both THEC64 Mini and Maxi FEL Modes, it needs PCUAE Firmware Mode enabled to work though.
@@ -149,7 +137,7 @@ Running PCUAE/PCUAE for the first Time
 Make sure the carousel from the firmware has loaded and PCUAE USB stick is in one of the USB ports on the machine and you can see the USB Icon on the screen.
 
 
-**In PCUAE(THE64 Mini/THEC64 Maxi/THEVIC20):**
+**On THE64 Mini/THEC64 Maxi/THEVIC20:**
 1. Highlight Spanner Icon(Device Settings) then press LFire then Highlight System Information then press LFire again, you will see a Fake Update in there called theC64-9_9_90.bin.
 
 2. Now Highlight Apply Button and then press LFire for the last time, PCUAE will start and you will see a black screen for about 5 or 10 seconds and you should see the Autoboot Mode Screen appear so you can activate Autoboot Mode, if you want to activate it then press LFire on Yes or No buttons on the screen, if Yes then it will Activate Autoboot and copy the Autoboot Start-up Script to the firmware so PCUAE can Autoboot, if No then it will continue to load PCUAE, this screen will only show once, once its closes the screen you should see Two Boot Screens, RGL Boot Screen, the machines boot screen and then PCUAE Boot Screen then a black screen again for 10 seconds, maybe a little longer, then it will boot into TheCarousel Firmware if you have not exported Favorites 1 with PCUAE Manager.
@@ -158,7 +146,7 @@ Make sure the carousel from the firmware has loaded and PCUAE USB stick is in on
 3. It should take about 40 seconds for PCUAE to boot up and show the first carousel, it will boot into the same carousel your machine uses but in PCUAE Mode but only if you have exported Favorites 1(PCUAE ONLY), it only needs Favorites 1 Gamelist View to load into PCUAE Mode if its not included then TheCarousel Firmware will load.
 
 
-**In PCUAAE(THEA500 Mini):**
+**On THEA500 Mini:**
 1. Run PCUAAE Startup LHA file thats in the THEA500-Games Folder in the USB Media Access Menu.
 
 2. Activate Autoboot Mode, it will ask you if you want to when you start PCUAAE from PCUAAE Startup LHA.

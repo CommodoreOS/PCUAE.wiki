@@ -12,7 +12,7 @@ https://projectcarouselusb.eu
 
 **What's New:
 
-**Soon PCUAE will not work without PCUAE Autoboot Mode been activated, Why?... cause all of its main features use it, like Modes and that so do not see the point of users not using it now, you will still have a Yes/No choice but if you pick No then THEC64/A500 Will turn off and it will not go any further until you activate it, some might not be happy with this decision but its the best way forward.**
+**Soon PCUAE will not work without PCUAE Autoboot Mode been activated, Why?... cause all of its main features use it, like Modes and that so do not see the point of users not using it now, you will still have a Yes/No choice but if you pick No then _THEC64/A500 will turn off/shut down_ and it will not go any further until you activate it, some might not be happy with this decision but its the best way forward.**
 
 
 **ADF and CD32 Modes added to THEA500, so you can now get PCUAE to boot into ADF or CD32 Modes to load ADF or CD image files from bootup.

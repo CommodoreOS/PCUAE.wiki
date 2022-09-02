@@ -10,6 +10,11 @@ https://www.paypal.com/paypalme/PCUAE**
 Main Website - To download from the PCUAE Main Website, you need to be a PCUAE Supporter, loads of goodies on there... :):
 https://projectcarouselusb.eu
 
+**What's New:
+Soon PCUAE will not work without PCUAE Autoboot Mode been activated, Why cause all of its features work from it like Modes and that so do not see the point of not using now, you will still have a Yes/No choice but if you pick No then THEC64/A500 Will turn off and it will not go any further.
+
+ADF and CD32 Modes added to THEA500, so you can now get PCUAE to boot into ADF or CD32 Modes to load ADF or CD image files from Bootup.**
+
 
 **PCUAAE info is in here too now, PCUAAE is now internal only, its now all called PCUAE, PCUAAE Boot Screen will be removed in the next version.**
 

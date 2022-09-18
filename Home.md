@@ -18,7 +18,7 @@ https://projectcarouselusb.eu
 ===========================
 
 
-**Soon PCUAE will not work without PCUAE Autoboot Mode been activated, Why?... cause all of its main features use it, like Modes and that, you really can't do anything in PCUAE without it anyway so do not see the point of users not using it now(I use it all the time but I am not you... :) and yes I do use PCUAE... :) on THEVIC20 and THEA500 Mini), you will still have a Yes/No choice but if you pick No then _THEC64/A500 will turn off/shut down_ and it will not go any further until you activate it, I could easily do it so it does by itself(activates Autoboot Mode automatically, I know how to do that from when I added it but I didn't add it) but no, thats the wrong choice, some might not be happy with this decision but its the best way forward, I think.**
+**Soon PCUAE will not work without PCUAE Autoboot Mode been activated, Why?... cause all of its main features use it, like Modes and that, you really can't do anything in PCUAE without it anyway so do not see the point of users not using it now(I use it all the time but I am not you... :) and yes I do use PCUAE... :) on THEVIC20 and THEA500 Mini), you will still have a Yes/No choice but if you pick No then _THEC64/A500 will turn off/shut down and it will not go any further until you activate it, I could easily do it so it does by itself(activates Autoboot Mode automatically, I know how to do that from when I added it but I didn't add it) but no, thats the wrong choice, some might not be happy with this decision but its the best way forward, I think.**
 
 
 **ADF and CD32 Modes added to THEA500, so you can now get PCUAE to boot into ADF or CD32 Modes to load ADF or CD image files from bootup, you can enable them in The Carousel Version Changer.
@@ -29,6 +29,14 @@ They take about 30 seconds to load too, I will be changing the way Modes boot up
 
 
 **You will be able to back up your NAND in your THEA500 in LINUX Mode soon and be able to write it back too but as long as your THEA500 is working correctly and can boot up PCUAE.**
+
+**Amiberry 5.3 is now included and works with the carousel(THEA500 Only), Thanks goes to Pandory Team(dajoho) for compiling it... :)
+You can now load games in Amiberry 5.3 via the carousels USB Media Menu where you can load ahl and adf files, if you load the Carousel(PCUAE Mode) then you can now do a quick switch to switch between Amiberry 3.3 and 5.3 by pressing down and holding the Menu button and then pressing the RSB(Right Shoulder Button) and holding them down together on THEGamepad and it will reload the Carousel with Amiberry 5.3 and press them again to go back to Amiberry 3.3... :)
+I added this so you can still load the 25 games on the carousel.
+
+You can switch between Amiberry 3.3 and Amiberry 5.3 using the keys CTRL+F2 too, the GUI Menu can by loaded up by CTRL+F1 or F12 so you can make save states if you want to save a uae file or change the settings in a game or want to make a uae file for Amiberry 5.3.
+
+It should take about 5 or 10 seconds to switch Amiberry versions.**
 
 
 **------------------------------------------------------------------------------------------------------------------------------------------**
@@ -231,14 +239,14 @@ PCUAE Mode
 For more info on the Modes in PCUAE, go to... `How to Use the Modes`, its at section 12 of this WIKI.
 CTRL and the F Keys – Press and Hold Down the CTRL key and then press the F key you want to use for 2 seconds in PCUAE Mode below.
 
-CTRL+F1 – Carousel Gamelist Changer – Select one of the gamelist on the screen to load in the Carousel(in next version of PCUAE) - Not Available in PCUAAE
-CTRL+F3 – Carousel Version Changer – Change to a different carousel version(1.0.5,1.3.2,1.5.2).
+CTRL+F1 – Carousel Gamelist Changer – Select one of the gamelist on the screen to load in the Carousel(in next version of PCUAE) - Not Available in on THEA500
+CTRL+F3 – Carousel Version Changer – Change to a different carousel version(1.0.5,1.6.1) or 1.0.0,1.1.1 and CD32(Pro Only) and ADF Modes on THEA500.
 CTRL+F5 – Mode Changer – Change to a different Mode(Amiga, Atari, Linux, Retroarch, VICE Modes).
 CTRL+F7 – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
 
-CTRL+RESTORE – Reboot the Machine(CTRL+TAB on PCUAAE or on a USB Keyboard) – This makes the machine reboot, not the emulator – Just reboots, nothing special, you never know when you need a reboot/reset button… 🙂 and it saves on you pressing the power button all the time and wearing the power button out, thats why I added it.
+CTRL+RESTORE – Reboot the Machine(CTRL+END on THEA500 Mini on a USB Keyboard) – This makes the machine reboot, not the emulator – Just reboots, nothing special, you never know when you need a reboot/reset button… 🙂 and it saves on you pressing the power button all the time and wearing the power button out, thats why I added it.
 
-(PCUAAE)CTRL+LEFT ALT+DEL, (PCUAE)CTRL+LEFT SHIFT+F1 - Shutdown, this will power off the machine, I added it cause I was sick of pulling the power cable out all the time.
+(THEA500)CTRL+LEFT ALT+DEL, (PCUAE)CTRL+LEFT SHIFT+F1 - Shutdown, this will power off the machine, I added it cause I was sick of pulling the power cable out all the time.
 
 
 
@@ -262,12 +270,17 @@ THEGAMEPAD Button Combinations
 
 Press and Hold the Menu Button and then press the A, X, Y or B buttons you want to use and hold both down for 2 seconds.
 
-Menu+Y Button – Carousel Version Changer – Change to a different Carousel versions - Manhattan - 1.0.0, 1.1.1.
+Menu+Y Button – Carousel Version Changer – Change to a different Carousel versions - Manhattan - 1.0.0, 1.1.1 and CD32(Pro Only) and ADF Modes on THEA500.
 
-Menu+X Button – Mode Changer – Change to a different Mode(Amiga, Atari, Linux, Retroarch and VICE Modes).
+Menu+X Button – Mode Changer – Change to a different Mode(ADF, Amiga, Atari, Linux, Retroarch(Pandory) and VICE Modes).
+
+Menu+B Button  – Quick Switch  – Back to PCUAE Mode.
 
 Menu+A Button  – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
 
+Menu+Home - Restart - Reset the Mode its on.
+
+Menu+RSB - Quick Switch - Switch between Amiberry 3.3 and 5.3 and back in the carousel.
 
 
 2.How To Start A Mode 
@@ -283,7 +296,7 @@ X = X button, A = A Button, B = B Button, Y = Y Button on THEGamepad.
 2. Wait for it to load, it will check to see what Modes are installed first and show it on the screen so you know what Modes are available, then it will load the Mode Changer Menu, now use CRSR keys and SHIFT to navigate the Mode Changer Menu or use THEC64 Joystick and highlight a Mode then press RETURN(Left Fire button)(A Button)
 
 3. The Mode will start to load and you notice the machine doing a reboot, maybe take 30 seconds to boot the Mode, you should then see the Modes screen on your screen.
-There are mode detail below about the Modes in section 12 of this WIKI.
+There are more detail below about the Modes in section 12 of this WIKI.
 
 PCUAE Mode(PCUAE ONLY) TheCarousel v1.6.1 C64 Joystick Swap/Soft/Hard Reset/Freeze Buttons.
 =============================================================================================================
@@ -328,7 +341,7 @@ If using Classic Mode C64/VIC20 BASIC Screen, use CTRL+F7 to load the PCUAE Opti
 There are more options in this menu for you to try out, more info about that in a other section of this wiki.
 
 
-(PCUAAE ONLY) Toggle Enable/Disable Amiberry Host-Run in V1.1.1, you can now enable it or disable it in this menu, it copies ab to the firmware and overmounts amiberry binary now only so does not delete it like before, alot safer and you can disable it easier, it overmounts it in the Autoboot Start-Up Script so you need to activate that first.
+(THEA500 ONLY) Toggle Enable/Disable Amiberry Host-Run in V1.1.1, you can now enable it or disable it in this menu, it copies ab to the firmware and overmounts amiberry binary now only so does not delete it like before, alot safer and you can disable it easier, it overmounts it in the Autoboot Start-Up Script so you need to activate that first.
 
 The Carousel Gamelist Changer(CGC)in PCUAE
 ===========================================
@@ -346,7 +359,7 @@ If you click on the Gamelist Slot that on the carousel game covers, that tells y
 The File Loader dose not work it can not read the files from the USB Stick, I have tried to fix it but it just will not see the file on the USB, you can not load 2,3 and 4 disk games in it anyway, you can only do that in Media Access.
 You do not need 2 file browsers on THEC64 anyway so just ignore the old File Loader now.
 
-3.PCUAE Restore Toolkit in PCUAE
+3.PCUAE Restore Toolkit in PCUAE on THEC64
 =================================
 PCUAE Restore Toolkit in a Recovery tool, you can flash or backup the whole of the NAND on your machine.
 It can be run it in FEL Mode by having the PCUAE USB Drive in the machine when you run THEC64 Mini FEL Mode, it will automatically boot up on the screen when you run FEL Mode, It will only work on THEC64 Mini FEL Mode at the moment.
@@ -359,7 +372,7 @@ You will need the NAND backups that are on here to flash your NAND with, the onl
 
 More info here on How to Start RT in FEL Mode and Flashing THEC64 Mini/Maxi… https://projectcarouselusb.online/how-to-start-rt-in-thec64-maxi-fel-mode
 
-4.How to Load Gamelists in CGC(Carousel Gamelist Changer)in PCUAE
+4.How to Load Gamelists in CGC(Carousel Gamelist Changer)in PCUAE on THEC64
 ==================================================================
 Press and hold the CTRL key then the F1 key or Press the Menu button and left fire button(THEC64 Joystick) then the screen will come up use THEC64 Joystick to select a new gamelist in the Carousel Gamelist Changer Screen.
 Select a new gamelist and press RETURN or Fire and the Carousel will load with up with 254 game slots from that folder, 1 Game Slot of the Info Games Slots so you know what Gamelist your on when the carousel loads up.
@@ -447,7 +460,8 @@ Windows 7/10 using Win32 Disk Imager.
 
 7.How to use Autoboot Mode
 ===============================
-You can now activate Autoboot Mode by using the Autoboot Mode Screen that comes up automatically when you run the fake update/PCUAAE Startup LHA  for the first time so all you do is press the YES button on the screen to activate Autoboot and thats it.
+You now need to activate this to use PCUAE now.
+You can now activate Autoboot Mode by using the Autoboot Mode Screen that comes up automatically when you run the fake update/PCUAE Startup LHA  for the first time so all you do is press the YES button on the screen to activate Autoboot and thats it.
 
 You will want this if you want to start directly into Other Modes, they do not work without it.
 Let me put it simply, you want this and then forget about it 😉
@@ -464,20 +478,9 @@ to the firmware, do this first before anything else,
 look at Add/Remove Autoboot Start-Up Script Button below if you have not
 activated Autoboot Mode yet.
 
-Autoboot Mode Button
-=======================
-To Enable/Disable Autoboot Mode select Autoboot Mode Button.
-Its the safest option to turn it on and off cause it writes only to the USB Stick.
 
-Autoboot Mode is Enabled (On) but you need to install the Start Up Script
-first to activate Autoboot Mode, Autoboot Mode is disabled until you do.
-
-You should see the screen say Autoboot Disabled or Autoboot Enabled
-when you turn it Off or On using the Autoboot Mode Button.
-
-Add/Remove Autoboot Start-Up Script Button
 If you want to Add/Remove Autoboot Start-Up Script to/from Firmware
-then select Add/Remove Script Button and then just press Yes or No buttons.
+then just press Yes or No buttons.
 This needs copying to the firmware (only once) to enable Autoboot Mode.
 Modes will not work until you Add Autoboot Start-Up Script to the firmware.
 Only run this again to remove the script from firmware if needed.

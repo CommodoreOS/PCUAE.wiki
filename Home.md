@@ -195,7 +195,7 @@ Mode(Pandory) you installed and wait for it to load RA Mode(Pandory).
 
 
 
-How to Install a Mode Pack in PCUAE/PCUAAE
+How to Install a Mode Pack in PCUAE
 ==========================================
 
 
@@ -218,7 +218,7 @@ Activate Autoboot Mode to enable other Modes
 
 **Once you have activated Autoboot then ALL Modes will work and be activated(enabled).**
 
-PCUAE now has a Autoboot Mode Screen when you run PCUAE/PCUAAE for the first time from the Fake Update/USB Media Access(PCUAAE_Startup.ahl) so you can Activate Autoboot Mode straight away, it will only show this screen once, more info about it is in **Running PCUAE/PCUAE for the first Time** above.
+PCUAE now has a Autoboot Mode Screen when you run PCUAE in THEC64 or THEA500 for the first time from the Fake Update/USB Media Access(PCUAAE_Startup.ahl) so you can Activate Autoboot Mode straight away, it will only show this screen once, more info about it is in **Running PCUAE/PCUAE for the first Time** above.
 
 You can still activate/deactivate Autoboot Mode in the Mode Changer/PCUAE Options Menu and Add/Remove Autoboot Start-Up Script to/from the Firmware.
 Select Add/Remove Script Button and then just press Yes button to add the start-up script that activates Autoboot Mode or Yes to remove it, it depends on what the Yes button shows, if its Activated or not.
@@ -234,7 +234,7 @@ PCUAE Key Combinations
 
 
 
-PCUAE Mode
+Key Combinations
 ==============
 For more info on the Modes in PCUAE, go to... `How to Use the Modes`, its at section 12 of this WIKI.
 CTRL and the F Keys – Press and Hold Down the CTRL key and then press the F key you want to use for 2 seconds in PCUAE Mode below.
@@ -251,8 +251,7 @@ CTRL+RESTORE – Reboot the Machine(CTRL+END on THEA500 Mini on a USB Keyboard) 
 
 
 THEC64 Joystick Button Combinations
-=======================================
-
+-------------------------------------
 Menu, Fire and the Triangle buttons – Press and Hold the Menu Button and then press the Left Fire, Right Fire or the Left, Right Triangle buttons you want to use for 2 seconds in PCUAE Mode, this makes it easier for you use PCUAE mode on THEC64 Mini, THEC64 Joystick now works in the menus on THEC64 Mini too now.
 
 Menu+Left Triangle Button – Carousel Version Changer – Change to a different Carousel versions - THE64 1.0.5, 1.6.1.
@@ -266,7 +265,7 @@ Menu+Right Fire 2 Button – PCUAE Options Menu – A menu with options in it fo
 
 
 THEGAMEPAD Button Combinations
-===============================
+-------------------------------
 
 Press and Hold the Menu Button and then press the A, X, Y or B buttons you want to use and hold both down for 2 seconds.
 

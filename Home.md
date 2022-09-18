@@ -161,14 +161,14 @@ To update... You can install the PCUAE Setup to a folder on the PC as temporary 
 
 
 
-Running PCUAE/PCUAE for the first Time
+Running PCUAE for the first Time
 =======================================
 
 
 Make sure the carousel from the firmware has loaded and PCUAE USB stick is in one of the USB ports on the machine and you can see the USB Icon on the screen.
 
 
-**On THE64 Mini/THEC64 Maxi/THEVIC20:**
+**On THE64 Mini/THEC64/THEVIC20:**
 1. Highlight Spanner Icon(Device Settings) then press LFire then Highlight System Information then press LFire again, you will see a Fake Update in there called theC64-9_9_90.bin.
 
 2. Now Highlight Apply Button and then press LFire for the last time, PCUAE will start and you will see a black screen for about 5 or 10 seconds and you should see the Autoboot Mode Screen appear so you can activate Autoboot Mode, if you want to activate it then press LFire on Yes or No buttons on the screen, if Yes then it will Activate Autoboot and copy the Autoboot Start-up Script to the firmware so PCUAE can Autoboot, if No then it will continue to load PCUAE, this screen will only show once, once its closes the screen you should see Two Boot Screens, RGL Boot Screen, the machines boot screen and then PCUAE Boot Screen then a black screen again for 10 seconds, maybe a little longer, then it will boot into TheCarousel Firmware if you have not exported Favorites 1 with PCUAE Manager.
@@ -178,15 +178,15 @@ Make sure the carousel from the firmware has loaded and PCUAE USB stick is in on
 
 
 **On THEA500 Mini:**
-1. Run PCUAAE Startup LHA file thats in the THEA500-Games Folder in the USB Media Access Menu.
+1. Run `PCUAAE_StartUp(Firmware_v1.0.0).LHA` if your on Firmware v1.0.0 or `PCUAE_StartUp(Firmware_v1.1.1).LHA` if your on Firmware v 1.1.1 thats in the PCUAE_Startup Folder in the USB Media Access Menu.
 
-2. Activate Autoboot Mode, it will ask you if you want to when you start PCUAAE from PCUAAE Startup LHA.
+2. Activate Autoboot Mode, it will ask you if you want to when you start PCUAE from PCUAAE Startup LHA.
 
-3. Once its finished activating Autoboot Mode, it will then continue to load into PCUAAE.
+3. Once its finished activating Autoboot Mode, it will then continue to reboot THEA500 but you might need to unplug the power cable out and plug it back in cause it can get stuck(its to do with built-in Amiberry).
 
-4. Turn off A500 and install Pandory to the root of the USB Stick.
+4. Turn off THEA500 and install Pandory to the root of the USB Stick.
 
-5. Plug USB Stick back in THEA500 Mini and turn it on and wait for PCUAAE to boot up, it will take about 40 seconds to load up.
+5. Plug USB Stick back in THEA500 Mini and turn it on and wait for PCUAE to boot up, it will take about 40 seconds to load up.
 
 6. Start The Mode Changer, hold down Menu button and X button together for 2 seconds or until screen goes black, when the menu comes up pick RA 
 Mode(Pandory) you installed and wait for it to load RA Mode(Pandory).
@@ -199,7 +199,7 @@ How to Install a Mode Pack in PCUAE
 ==========================================
 
 
-To install a Mode Pack, its very easy, you download them from PCUAE Manager and then install them to the PCUAE USB drive.
+To install a Mode Pack, its very easy, you download them from PCUAE Manager and then install them to the PCUAE USB drive or download them from the PCUAE Website
 
 If you want to add the Modes Packs then install them the same way as How to install PCUAE, Click on `PCUAE Tab` then click on `Mode Packs` then click on `Install Amiga Mode`, `Install Atari Mode`, `Install Linux Mode`, `Install Retroarch Mode` or `Install Vice Mode`.
 It will ask if you want to download them, Click on Yes Button and PCUAE Manager will download them, and then click on Yes Button again to start the Install to install them to the PCUAEUSB/PCUAAEUSB Drive.

@@ -140,7 +140,7 @@ Gadget Mode has 2 sub modes - PCUAE ONLY
 
 Quick Start Guide
 ===================
-How to install PCUAE/PCUAAE
+How to install PCUAE
 ============================
 PCUAE and PCUAAE and now as one so are now downloadable as one setup.
 
@@ -157,8 +157,8 @@ PCUAE Manager notifies you if there is a new version of PCUAE/PCUAAE when it bec
 If you plan on using PCUAE and PCUAAE on 2 USB Drives, PCUAE for THEC64 and PCUAAE for THEA500 then you can split them if you want, install PCUAE on one USB drive so it becomes PCUAEUSB Drive and delete the folder you will not use so on THEC64 you would delete the PCUAAE folder cause you will only use PCUAE on THEC64, and then do the same for THEA500 and PCUAAE, delete the PCUAE Folder on its PCUAAEUSB Drive and now they are split, you could name each USB Drive, PCUAEUSB Drive and PCUAAEUSB Drive so you know which is which.
 
 
-To update... You can install the PCUAE Setup to a folder on the PC as temporary then copy the PCUAE folder to the root of the PCUAEUSB Drive and then copy PCUAAE Folder to the root of the PCUAAEUSB Drive.
-
+You can download the Pro Edition from the main PCUAE website, there will be info on there how to download it and install it to you USB Drive.
+https://projectcarouselusb.eu
 
 
 Running PCUAE for the first Time

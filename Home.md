@@ -184,14 +184,14 @@ Make sure the carousel from the firmware has loaded and PCUAE USB stick is in on
 
 3. Once its finished activating Autoboot Mode, it will then continue to reboot THEA500 but you might need to unplug the power cable out and plug it back in cause it can get stuck(its to do with built-in Amiberry).
 
-4. Turn off THEA500 and install Pandory to the root of the USB Stick.
+4. Turn off THEA500 and install Pandory Mode using its .exe setup file.
 
 5. Plug USB Stick back in THEA500 Mini and turn it on and wait for PCUAE to boot up, it will take about 40 seconds to load up.
 
 6. Start The Mode Changer, hold down Menu button and X button together for 2 seconds or until screen goes black, when the menu comes up pick RA 
-Mode(Pandory) you installed and wait for it to load RA Mode(Pandory).
+Mode(Pandory Mode) you installed and wait for it to load it.
 
-7. Your done... :) if you want to run another Mode just do the same but install and pick a different Mode, the modes are on GitHub too, download them from PCUAE Release 2.0.0, link https://github.com/CommodoreOS/PCUAE/releases.
+7. Your done... :) if you want to run another Mode just do the same but install and pick a different Mode, the modes are on GitHub too, download them from PCUAE Release, link https://github.com/CommodoreOS/PCUAE/releases.
 
 
 

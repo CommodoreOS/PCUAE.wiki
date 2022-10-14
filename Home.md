@@ -708,34 +708,41 @@ AMIGA Mode
 Make sure Autoboot is activated or this mode will not load.
 These keys work on AMIGA Mode.
 
-Amiga Mode Frame Rate Menu – CTRL+F1
-To Go Back to PCUAE Mode – CTRL+F3
-Mode Changer – CTRL+F5
+## Amiga Mode Frame Rate Menu – CTRL+F1
+
+## To Go Back to PCUAE Mode – CTRL+F3
+
+## Mode Changer – CTRL+F5
 
 Keys that can be used while you’re in Amiga Mode.
 
-Amiga Frame Rate Menu – CTRL-F1 – Change the speed of the emulator, its on Frame Rate 3 by default, you can pick between 1 and 5.
-GL Display – CTRL+1 Virtual Keyboard and Mouse Mode – OpenGL Driver, you can use the RA Menu to load games from a UAE file but keyboard and mouse is not working.
-SDL Display – CTRL+3 Keyboard and Mouse Mode – Simple DirectMedia Layer Driver, this has no RA Menu but keyboard and mouse is working, the menu not showing is a bug in Retroarch.
-Reset Amiga – CTRL+F7, SDL Display might takes 10 to 30 seconds to reset.
+## Amiga Frame Rate Menu – CTRL-F1 – Change the speed of the emulator, its on Frame Rate 3 by default, you can pick between 1 and 5.
 
-You can now use Workbeach1.3, Tiny Launcher, AGS2 Menu, and XbEnCH, Tiny Launcher has most of the WHDLoad games included now, AGS2 Menu is not completed yet but it dose load games.
+## GL Display – CTRL+1 Virtual Keyboard and Mouse Mode – OpenGL Driver, you can use the RA Menu to load games from a UAE file but keyboard and mouse is not working.
+
+## SDL Display – CTRL+3 Keyboard and Mouse Mode – Simple DirectMedia Layer Driver, this has no RA Menu but keyboard and mouse is working, the menu not showing is a bug in Retroarch.
+
+## Reset Amiga – CTRL+F7, SDL Display might takes 10 to 30 seconds to reset.
+
+You can now use Classic Workbench GAAE 1.3, Classic Workbench Advanced(THEC64) SP(THEA500 Mini), AMiNImga Tiny Launcher, AGS2 Menu(THEA500 Menu), Tiny Launcher.
+
 You can select one them to run from startup, you just select one of them in Amiga Boot Selector and it will remember what one you just ran for next time.
 
 If you use Gadget Mode and if you Start Amiga Mode after and Workbench does not startup and shows on the screen, you might see…
 
-Volume Workbench1.3 is not validated then all you do is look to see if you can see if the USB Sticks light is flashing, if it is then wait for it to stop and then press retry button and it should then load, if it still doing it after you try that then turn off the machine for 1 minute and turn back on and press the retry button again and it should load then fine.
+If you get a Volume Workbench1.3 is not validated then all you do is look to see if you can see if the USB Sticks light is flashing, if it is then wait for it to stop and then press retry button and it should then load, if it still doing it after you try that then turn off the machine for 1 minute and turn back on and press the retry button again and it should load then fine.
 
 How To Add Your Own Controller/Joystick to AIMGA Mode
+=====================================================
+
 This is the same as RA Mode, Amiga Mode uses Retroarch.
 The controller/joystick .cfg files need to be put into the autoconfig folder in Amiga Mode emulator\retroarch folder under the autoconfig\sdl folder.
 USB:\Carousel_Games\Options\AMIGA_Mode\amiga\emulator\retroarch\autoconfig\sdl
 
-You can do this by looking in the autoconfig folder and look in the folders sdl2, udev and then editing the cfg files in there for your joystick/controller, you need to look at the first line in the .cfg file that says input_driver = “sdl2”, input_driver = “udev” and change it to input_driver = “sdl” and then save the file and puting it into the sdl folder in the autoconfig folder, this is how Retroarch reads its controllers/joysticks
-
-Then Amiga Mode should see your joystick/controller.
+You can do this by looking in the autoconfig folder and look in the folders sdl2, udev and then editing the cfg files in there for your joystick/controller, you need to look at the first line in the .cfg file that says input_driver = “sdl2”, input_driver = “udev” and change it to input_driver = “sdl” and then save the file and puting it into the sdl folder in the autoconfig folder, this is how Retroarch reads its controllers/joysticks then Amiga Mode should see your joystick/controller.
 
 RA Mode uses sdl and Retroarch uses sdl2 so there are no contorllers/joysticks.cfgs files for sdl so you have to make them using the sdl2 or udev folders in autoconfig folder, RA Mode does not support sdl2 or udev, only sdl thats because thats what the carousel/firmware uses.
+
 
 ATARI Mode
 ===========

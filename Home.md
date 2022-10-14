@@ -353,7 +353,7 @@ Look below for more info on How to Load Gamelists in CGC.
 You can load games that do not work on the carousel in Media Access. 
 
 How To Load Media Access in PCUAE From TheCarousel
-===================================================
+-------------------------------------
 If you click on the Gamelist Slot that on the carousel game covers, that tells you what gamelist your on(like for Favorites Gamelist: Games Favorites 1) that is highlighted when you load a Carousel Gamelist in the CGC, and then press fire, it will load Basic(Classic Mode) for you, then all you do is press Menu button on THEC64 Joystick and then select Media Access, then its File browser with pop up on the screen and you can see the files on the USB Drive.
 The File Loader dose not work it can not read the files from the USB Stick, I have tried to fix it but it just will not see the file on the USB, you can not load 2,3 and 4 disk games in it anyway, you can only do that in Media Access.
 You do not need 2 file browsers on THEC64 anyway so just ignore the old File Loader now.
@@ -410,7 +410,7 @@ More details about the different Gadget Mode capabilities on the next couple of 
 The USB stick will be mounted as a drive on the PC
 
 USB Mode(USBOTG)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------
 
 For this to work you will need a USB A to USB A Cable and connect one end to the USB Port on the back of the machine(THEC64 Maxi/THEVIC20 Only) and the other end plugged into a USB port of your PC running Windows 7/10 or Linux.
 
@@ -433,7 +433,7 @@ You do not need to close PCUAE Manager, you might want to add more games after r
 Gadget Mode doses not work with THEC64 Mini at the moment, USBOTG(USB On The Go) is not enabled in its kernel so it can be enabled in PCUAE but the USB stick will not pop up on the PC desktop.
 
 NAND Mode
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------
 
 **WARNING** If Windows says THEY NEED FORMATTING. DO NOT FORMAT THEM.
 CLICK ON THE CANCEL BUTTON ONLY, IF YOU FORMAT THE NAND YOU WILL KILL
@@ -503,7 +503,7 @@ The command Keys F1, F3, F5, F7 contain shortcuts to Disk commands.
 ***IMPORTANT*** You can not use Jiffy DOS without Accurate Disk flag (_AD) added to your disk image, it does not work without it so make sure its added to the disk name you want to load by putting ‘_AD’ in the disks name, Example: mygame_AD.d64 or add it to its cjm file.
 
 About JiffyDos
-===============
+-------------------------------------
 JiffyDOS is an enhanced DOS for the C64, SX-64, and C128 computers.
 The software is programmed onto ROM chip that replace the Kernel
 ROM chip on the VIC-20 or C64 motherboard and the DOS ROM chip in the 1541 disk drive.
@@ -582,6 +582,7 @@ How To Get GUID from a Controller or Joystick
 The SDL2 Game Tool is in ‘\Carousel_Games\Options\Controllers\’ if you need to install it on Linux, you can run its exe file from its folder on the USB Stick on Windows, no need to install it.
 
 The GUID Discovery
+-------------------------------------
 When you select this option it will read the GUID String from the second controller or joystick that is plugged into the machine.
 The first joystick, your main joystick is needed to work with the option menu in PCUAE so do NOT unplug it.
 It will take the data from any USB device that was the last one discovered/plugged in, it doesn’t check whether it’s a joystick/gamepad or not so if you run The GUID Discovery and do not have a second joystick or game controller plugged in, it will read the USB Stick instead cause it was the last device thats plugged in that it’s reading, it see the main joystick as the first device.
@@ -657,14 +658,14 @@ Here is a PCUAENM USB Network Adapters compatibility List, you can add the USB E
 [docs.google.com/spreadsheets/d/19VruLK59SFVOeYtsTnog4mWo_EKTlwrTQm-_-o4u3Qk/edit?usp=sharing](http://docs.google.com/spreadsheets/d/19VruLK59SFVOeYtsTnog4mWo_EKTlwrTQm-_-o4u3Qk/edit?usp=sharing)
 
 Starting PCUAE Network Mode
-=============================
+-------------------------------------
 You need to first plug in the Ethernet Adapter into one of the USB Ports on the Machine before starting PCUAE, in the right side on THEC64 Mini, you can use a 4 Port Hub with the DM9601 USB2Ethernet Adapter, I do and it works ok, and does not need power plugged into the USB Hub for it to work or plug it into the back USB Port on THEC64 Maxi/THEVIC20, unless your using that for Gadget Mode.
 PCUAE Network Mode is now enable automatically and runs in the background but do not do anything until you plug in a USB Ethernet Adapter/USB WIFI Dongle.
 PCUAE Network Mode Settings are in PCUAE Options Menu(CTRL+F7) Option 1 or in Mode Changer(CTRL+F5) Option 10, if you want to check if it has a IP Address the select Option 2 in its Settings menu, press RETURN to Scan for its IP Address, it does not have one go and check if its installed its drive ok, use Option 3, options 2 and 3 in the PCUAE Network Mode Settings it will tell you what to do in them, If your using a USB WIFI Dongle then you will need to go to Option 4 to put in your routers SSID and Password so it can connect to the WIFI Network, Once you have and saved it and the USB Ethernet Adapter/USB WIFI Dongle working then load up VICE Mode, Make sure you have install VICE Mode first.
 Once VICE Mode has loaded then press CTRL+0 to load into Strike Term 2014 Final, you should see it loading up now and are now in the program.
 
 Troubleshooting
-===================
+-------------------------------------
 
 If your having problems not working with your USB Ethernet Adapter/USB Dongle.
 Step 1
@@ -678,10 +679,10 @@ Make sure you have used Option 3 if your using a USB WIFI Dongle cause it need t
 If none worked then A: it could be the adapter might not work with the machine, not everyone will its trial and error, or B: it could be it need a driver for your device and it not in there, post about it on the PCUAE Network Mode thread on the forum and your PID and VID of the device and we see what we can do.
 
 Strike Term 2014 Final Help
-===========================
+-------------------------------------
 
 Dialling a BBS from the Phonebook
-=================================
+-------------------------------------
 Now Press F5 for the Dialler and Phonebook Page then pick a BBS board from the Phonebook by pressing its letter(a, b, c, d and so on, on the keyboard), you will see it name in the box below and then press Return key to load the BBS Board, if you press B key and RETURN then you should see it say…
 EX:
 Dialling: borderlinebbs.dyndns.org:6400
@@ -690,7 +691,7 @@ it will then connect to the BBS and the screen will change and start to load the
 You are now connected to the BBS board.
 
 Add a BBS to the Phonebook
-=========================
+-------------------------------------
 You can if you want add your own BBS Boards into ST2014, pick a letter that is not used, like S, now press the S key, now to edit the S cell just press 3 key on the keyboard for Edit Current Cell and then put in the name of the BBS board then its IP address then its port number, its like 6400, it will now ask for the screen thats used, pick Commodore(if that do not look right when you connect to it then try another screen by editing it after you have added the BBS), then it will ask for the users ID name and password, you can just press RETURN to leave them blank, if you do not have that at the moment, it can be edited later the same way, finished.
 You have added a BBS Board now to the S Cell in the Phonebook… :), just remember to save the list after you added a BBS, otherwise you have to put it in again when you close ST2014, to save the Phonebook press 4 Key on the keyboard to save it, it will say Are you sure Y/N –> now press Y key to save the Phonebook to ST2014 disk.
 
@@ -708,22 +709,25 @@ AMIGA Mode
 Make sure Autoboot is activated or this mode will not load.
 These keys work on AMIGA Mode.
 
-## Amiga Mode Frame Rate Menu – CTRL+F1
+Amiga Mode Frame Rate Menu – CTRL+F1
+-------------------------------------
 
-## To Go Back to PCUAE Mode – CTRL+F3
+To Go Back to PCUAE Mode – CTRL+F3
+-------------------------------------
 
-## Mode Changer – CTRL+F5
+Mode Changer – CTRL+F5
+-------------------------------------
 
 Keys that can be used while you’re in Amiga Mode.
 
-## Amiga Frame Rate Menu – CTRL-F1 – Change the speed of the emulator, its on Frame Rate 3 by default, you can pick between 1 and 5.
-
-## GL Display – CTRL+1 Virtual Keyboard and Mouse Mode – OpenGL Driver, you can use the RA Menu to load games from a UAE file but keyboard and mouse is not working.
-
-## SDL Display – CTRL+3 Keyboard and Mouse Mode – Simple DirectMedia Layer Driver, this has no RA Menu but keyboard and mouse is working, the menu not showing is a bug in Retroarch.
-
-## Reset Amiga – CTRL+F7, SDL Display might takes 10 to 30 seconds to reset.
-
+Amiga Frame Rate Menu – CTRL-F1 – Change the speed of the emulator, its on Frame Rate 3 by default, you can pick between 1 and 5.
+-------------------------------------
+GL Display – CTRL+1 Virtual Keyboard and Mouse Mode – OpenGL Driver, you can use the RA Menu to load games from a UAE file but keyboard and mouse is not working.
+-------------------------------------
+SDL Display – CTRL+3 Keyboard and Mouse Mode – Simple DirectMedia Layer Driver, this has no RA Menu but keyboard and mouse is working, the menu not showing is a bug in Retroarch.
+-------------------------------------
+Reset Amiga – CTRL+F7, SDL Display might takes 10 to 30 seconds to reset.
+-------------------------------------
 You can now use Classic Workbench GAAE 1.3, Classic Workbench Advanced(THEC64) SP(THEA500 Mini), AMiNImga Tiny Launcher, AGS2 Menu(THEA500 Menu), Tiny Launcher.
 
 You can select one them to run from startup, you just select one of them in Amiga Boot Selector and it will remember what one you just ran for next time.

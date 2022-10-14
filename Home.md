@@ -705,17 +705,17 @@ AMIGA Mode
 Make sure Autoboot is activated or this mode will not load.
 These keys work on AMIGA Mode.
 
-# Amiga Mode Frame Rate Menu – CTRL+F1
+Amiga Mode Frame Rate Menu – CTRL+F1
 
-# To Go Back to PCUAE Mode – CTRL+F3
+To Go Back to PCUAE Mode – CTRL+F3
 
-# Mode Changer – CTRL+F5
+Mode Changer – CTRL+F5
 
-# Amiga Frame Rate Menu – CTRL-F1 – Change the speed of the emulator, its on Frame Rate 3 by default, you can pick between 1 and 5.
+Amiga Frame Rate Menu – CTRL-F1 – Change the speed of the emulator, its on Frame Rate 3 by default, you can pick between 1 and 5.
 
-# SDL/GL Display Menu Mode – CTRL+1 Virtual or USB Keyboard and Mouse Mode, you can use the RA Menu to load games.
+SDL/GL Display Menu Mode – CTRL+1 Virtual or USB Keyboard and Mouse Mode, you can use the RA Menu to load games.
 
-# Reset Amiga – CTRL+F7, SDL Display might takes 10 to 30 seconds to reset.
+Reset Amiga – CTRL+F7, SDL Display might takes 10 to 30 seconds to reset.
 
 You can now use Classic Workbench GAAE 1.3, Classic Workbench Advanced(THEC64) SP(THEA500 Mini), AMiNImiga, Tiny Launcher, AGS2 Menu(THEA500 Menu), Tiny Launcher, you can load than in the Mode Changer under AMIGA Mode.
 

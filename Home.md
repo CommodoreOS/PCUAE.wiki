@@ -8,7 +8,7 @@ PCUAE WIKI
 **What's New:**
 ===========================
 
-You will need Firmware v1.0.0 to install PCUAE on THEA500 Mini now.
+You will need Firmware v1.0.0 to install PCUAE on THEA500 Mini now, I might remove support for it completely soon, do not know if or when.
 
 **Soon PCUAE will not work without PCUAE Autoboot Mode been activated, Why?... cause all of its main features use it, like Modes and that, you really can't do anything in PCUAE without it anyway so do not see the point of users not using it now(I use it all the time but I am not you... :) and yes I do use PCUAE... :) on THEVIC20 and THEA500 Mini), you will still have a Yes/No choice but if you pick No then _THEC64/A500 will turn off/shut down and it will not go any further until you activate it, I could easily do it so it does by itself(activates Autoboot Mode automatically, I know how to do that from when I added it but I didn't add it) but no, thats the wrong choice, some might not be happy with this decision but its the best way forward, I think.**
 
@@ -17,10 +17,8 @@ You will need Firmware v1.0.0 to install PCUAE on THEA500 Mini now.
 They take about 30 seconds to load too, I will be changing the way Modes boot up so they all load up in about 30 seconds, including PCUAE(TheCarousel) Mode.**
 
 
-**AGS Mode - Load up THEA500 Games Selector by Paul Vince, you can enable it in The Carousel Version Changer.(you can add the HDD files for it if you want to use it still)**
+**AGS 500 Mode - Load up THEA500 Games Selector by Paul Vince, you can enable it in The Carousel Version Changer so it loads it up every startup, you will have to add the HDD files for it, if you want to use it, info in its mode folder in modes on how too, its files are not included.**
 
-
-**You will be able to back up your NAND in your THEA500 in LINUX Mode soon and be able to write it back too but as long as your THEA500 is working correctly and can boot up PCUAE.**
 
 **Amiberry 5.3 is now included and works with the carousel(THEA500 Only), Thanks goes to Pandory Team(dajoho) for compiling it... :)
 You can now load games in Amiberry 5.3 via the carousels USB Media Menu where you can load ahl and adf files, if you load the Carousel(PCUAE Mode) then you can now do a quick switch to switch between Amiberry 3.3 and 5.3 by pressing down and holding the Menu button and then pressing the RSB(Right Shoulder Button) and holding them down together on THEGamepad and it will reload the Carousel with Amiberry 5.3 and press them again to go back to Amiberry 3.3... :)

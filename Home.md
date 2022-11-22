@@ -32,9 +32,6 @@ I added this so you can still load the 25 games on the carousel.**
 **------------------------------------------------------------------------------------------------------------------------------------------**
 
 
-PCUAAE info is in here too now but it will be called THEA500 now, PCUAAE is now internal only, its called PCUAE now, PCUAAE Boot Screen will be removed in the next version.
-
-
 (THEC64 Only)REMEMBER to export Favorites_1 gamelist from PCUAE Manager into the PCUAE USB Drive otherwise PCUAE Mode will not load and you will just see the games on the firmware, even if you have added other carousel gamelists, you will not see them until you do, Favorites_1 folder enables PCUAE Mode.
 
 

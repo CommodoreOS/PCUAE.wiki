@@ -1,14 +1,5 @@
 PCUAE WIKI
-============
-
-**Donate Here, if you want to give me a Monster Energy ... :)(Sam Bridges, Death Stranding, PS4, love that game... :) ) If you Donate £5($5 or 5 Euros) or more, you will become a PCUAE Supporter on the PCUAE website and access to more content like the Pro version of PCUAE** 
-
-**Donate on PayPal:
-https://www.paypal.com/paypalme/PCUAE**
-
-
-Main Website - To download from the PCUAE Main Website, you need to be a PCUAE Supporter, loads of goodies on there... :):
-https://projectcarouselusb.eu
+===========
 
 
 **------------------------------------------------------------------------------------------------------------------------------------------**
@@ -25,7 +16,7 @@ https://projectcarouselusb.eu
 They take about 30 seconds to load too, I will be changing the way Modes boot up so they all load up in about 30 seconds, including PCUAE(TheCarousel) Mode.**
 
 
-**AGS Mode - Load up THEA500 Games Selector by Paul Vince, you can enable it in The Carousel Version Changer.**
+**AGS Mode - Load up THEA500 Games Selector by Paul Vince, you can enable it in The Carousel Version Changer.(you can add the HDD files for it if you want to use it still)**
 
 
 **You will be able to back up your NAND in your THEA500 in LINUX Mode soon and be able to write it back too but as long as your THEA500 is working correctly and can boot up PCUAE.**
@@ -105,20 +96,17 @@ Main Modes
 
 
 2.(THEC64)Amiga Mode – Run it as A1200 with Classic Workbench 1.3 or load games with Tiny Launcher using WHDLoad from HDF(Amiga Hard Drive File).
-  (THEA500)Amiga Mode – You can use AMiNImiga, Classic Workbench 1.3 or Classic Workbench Advanced using The AMIGA Mode Menu in The Mode Changer.
+  (THEA500)Amiga Mode – You can use Classic Workbench 1.3 or Classic Workbench Advanced using The AMIGA Mode Menu in The Mode Changer.
 
 
 3. Linux Mode –  Turn the machine in to a Linux system, you can edit CJM files or edit D64 files in PCUAE with this so do not need to use a PC to do it, Eg: Enable Accurate Disk by editing the D64 File with _AD and change it name to Game_AD.d64 to load in it in USB Media Access in THEC64.
 
 
-4. (THEC64)Firmware Mode - Run standard Carousel, upgrade your firmware in PCUAE.
-
-
-5. (THEC64)RA Mode – Run Retroarch and most of its Emulators.
+4. (THEC64)RA Mode – Run Retroarch and most of its Emulators.
    (THEA500) Run Pandory(Customised version of Retroarch) on THEA500 and most of its Emulators.
 
 
-6. VICE Mode - 7 Classic Machines(PET, VIC20, C64, PLUS/4, C128, C64 DTV and Super C64) with VICE Menu options.
+5. VICE Mode - 7 Classic Machines(PET, VIC20, C64, PLUS/4, C128, C64 DTV and Super C64) with VICE Menu options.
 
 
 
@@ -178,18 +166,18 @@ Make sure the carousel from the firmware has loaded and PCUAE USB stick is in on
 
 
 **On THEA500 Mini:**
-1. Run `PCUAAE_StartUp(Firmware_v1.0.0).LHA` if your on Firmware v1.0.0 or `PCUAE_StartUp(Firmware_v1.1.1).LHA` if your on Firmware v 1.1.1 thats in the PCUAE_Startup Folder in the USB Media Access Menu.
+1. Run `PCUAAE_StartUp(Firmware_v1.0.0).LHA` if your on Firmware v1.0.0 thats in the PCUAE_Startup Folder in the USB Media Access Menu.
 
 2. Activate Autoboot Mode, it will ask you if you want to when you start PCUAE from PCUAAE Startup LHA.
 
 3. Once its finished activating Autoboot Mode, it will then continue to reboot THEA500 but you might need to unplug the power cable out and plug it back in cause it can get stuck(its to do with built-in Amiberry).
 
-4. Turn off THEA500 and install Pandory Mode using its .exe setup file.
+4. Turn off THEA500 and install Pandory Mode by copying its files to Modes/Pandory_Mode folder.
 
 5. Plug USB Stick back in THEA500 Mini and turn it on and wait for PCUAE to boot up, it will take about 40 seconds to load up.
 
 6. Start The Mode Changer, hold down Menu button and X button together for 2 seconds or until screen goes black, when the menu comes up pick RA 
-Mode(Pandory Mode) you installed and wait for it to load it.
+Mode(Pandory Mode) you installed and wait for it to load it and it will load ever time you run THEA500 Mini until you change the mode if you have the PCUAEUSB plunged in.
 
 7. Your done... :) if you want to run another Mode just do the same but install and pick a different Mode, the modes are on GitHub too, download them from PCUAE Release, link https://github.com/CommodoreOS/PCUAE/releases.
 
@@ -199,16 +187,16 @@ How to Install a Mode Pack in PCUAE
 ==========================================
 
 
-To install a Mode Pack, its very easy, you download them from PCUAE Manager and then install them to the PCUAE USB drive or download them from the PCUAE Website
+To install a Mode Pack, its very easy, you download them from PCUAE Manager and then install them to the PCUAE USB drive or from here(GitHub)
 
 If you want to add the Modes Packs then install them the same way as How to install PCUAE, Click on `PCUAE Tab` then click on `Mode Packs` then click on `Install Amiga Mode`, `Install Atari Mode`, `Install Linux Mode`, `Install Retroarch Mode` or `Install Vice Mode`.
 It will ask if you want to download them, Click on Yes Button and PCUAE Manager will download them, and then click on Yes Button again to start the Install to install them to the PCUAEUSB/PCUAAEUSB Drive.
 
-Change drive letter to the PCUAEUSB/PCUAAEUSB Drive or click on Browse button to find it.
+Change drive letter to the PCUAEUSB Drive or click on Browse button to find it so like G:/.
 
-Now click on install button to copy the Mode to PCUAEUSB/PCUAAEUSB Drive, now wait for it to complete the install and copy over, once it closes the setup file its finished.
+Now click on install button to copy the Mode to PCUAEUSB Drive, now wait for it to complete the install and copy over, once it closes the install setup its finished.
 
-Now EJECT the PCUAEUSB/PCUAAEUSB Drive first before you remove it for your PC, now take out the PCUAEUSB/PCUAAEUSB from the PC and plug it into your machine and turn it on, and wait for PCUAE/PCUAAE to boot up, ones it does then you should be able to press CTRL+F5 or Menu+RT/Menu+X Buttons to load the Mode Changer and then see the Mode you just installed and then pick it from the list in the menu.
+Now EJECT the PCUAEUSB Drive first before you remove it from your PC, now take out the PCUAEUSB from the PC and plug it into your machine and turn it on, and wait for PCUAE to boot up, ones it does then you should be able to press CTRL+F5 or Menu+RT/Menu+X Buttons to load the Mode Changer and then see the Mode you just installed and then pick it from the list in the menu.
 
 
 

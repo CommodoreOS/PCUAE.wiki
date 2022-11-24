@@ -137,12 +137,6 @@ PCUAE releases are downloadable from GitHub ([here](https://github.com/Commodore
 
 PCUAE Manager notifies you if there is a new version of PCUAE when it becomes available on GitHub so thats kind of handy too... :).
 
-If you plan on using PCUAE and PCUAAE on 2 USB Drives, PCUAE for THEC64 and PCUAAE for THEA500 then you can split them if you want, install PCUAE on one USB drive so it becomes PCUAEUSB Drive and delete the folder you will not use so on THEC64 you would delete the PCUAAE folder cause you will only use PCUAE on THEC64, and then do the same for THEA500 and PCUAAE, delete the PCUAE Folder on its PCUAAEUSB Drive and now they are split, you could name each USB Drive, PCUAEUSB Drive and PCUAAEUSB Drive so you know which is which.
-
-
-You can download the Pro Edition from the main PCUAE website, there will be info on there how to download it and install it to you USB Drive.
-https://projectcarouselusb.eu
-
 
 Running PCUAE for the first Time
 =======================================

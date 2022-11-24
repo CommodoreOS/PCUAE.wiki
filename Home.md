@@ -126,17 +126,16 @@ Quick Start Guide
 ===================
 How to install PCUAE
 ============================
-PCUAE and PCUAAE and now as one so are now downloadable as one setup.
 
 First, download PCUAE Manager from [here](https://1drv.ms/u/s!AsiWKsjhQ2jelNJtFoF1RSaRBwx5Iw?e=3s5Ja5).
-You install PCUAE Manager the same way you do with PCUAE, but pick a location on your PC not on the PCUAE USB Drive, it will install to the C: drive under C:\Games\Project Carousel USB\PCUAE Manager folder if you do not change it, once its installed click on its icon on the desktop to load PCUAE Manager.
-Once PCUAE Manager has opened then click on the PCUAE Tab and you will see **PCUAE Install to a USB drive**, click on that item.
-PCUAE Manager will then ask if you want to download PCUAE, click on **Yes Button** and it will start downloading the latest version, it will not take long, then it will ask do you want to install PCUAE, click on **Yes button** again to start the setup so you can install PCUAE.
+You install PCUAE Manager the same way you do with PCUAE, but pick a location on your PC not on the PCUAE USB Drive, it will install to the C: drive under `C:\Games\Project Carousel USB\PCUAE Manager` folder if you do not change it, once its installed click on its icon on the desktop to load PCUAE Manager.
+Once PCUAE Manager has opened then click on the PCUAE Tab and you will see `PCUAE Install to a USB drive`, click on that item.
+PCUAE Manager will then ask `if you want to download PCUAE`, click on `Yes Button` and it will start downloading the latest version, it will not take long, then it will ask `do you want to install PCUAE`, click on `Yes button` again to start the setup so you can install PCUAE.
 
-PCUAE releases are downloadable from GitHub [here](https://github.com/CommodoreOS/PCUAE/releases).
+PCUAE releases are downloadable from GitHub ([here](https://github.com/CommodoreOS/PCUAE/releases) ) too if you do not want to download PCUAE Manager and download PCUAE manually.
 
 
-PCUAE Manager notifies you if there is a new version of PCUAE/PCUAAE when it becomes available on GitHub so thats kind of handy too... :).
+PCUAE Manager notifies you if there is a new version of PCUAE when it becomes available on GitHub so thats kind of handy too... :).
 
 If you plan on using PCUAE and PCUAAE on 2 USB Drives, PCUAE for THEC64 and PCUAAE for THEA500 then you can split them if you want, install PCUAE on one USB drive so it becomes PCUAEUSB Drive and delete the folder you will not use so on THEC64 you would delete the PCUAAE folder cause you will only use PCUAE on THEC64, and then do the same for THEA500 and PCUAAE, delete the PCUAE Folder on its PCUAAEUSB Drive and now they are split, you could name each USB Drive, PCUAEUSB Drive and PCUAAEUSB Drive so you know which is which.
 

@@ -8,7 +8,7 @@ PCUAE WIKI
 **What's New:**
 ===========================
 
-**You can enable Autoboot Mode using PCUAE Startup in Firmware v1.0.0 or Firmware V1.1.1 now, all good... :).**
+**You can enable Autoboot Mode using PCUAE Startup in Firmware v1.0.0 or Firmware v1.1.1 now, all good... :).**
 
 **Soon PCUAE will not work without PCUAE Autoboot Mode been activated, Why?... cause all of its main features use it, like Modes and that, you really can't do anything in PCUAE without it anyway so do not see the point of users not using it now(I use it all the time but I am not you... :) and yes I do use PCUAE... :) on THEVIC20 and THEA500 Mini), you will still have a Yes/No choice but if you pick No then _THEC64/A500 will turn off/shut down and it will not go any further until you activate it, I could easily do it so it does by itself(activates Autoboot Mode automatically, I know how to do that from when I added it but I didn't add it) but no, thats the wrong choice, some might not be happy with this decision but its the best way forward, I think.**
 

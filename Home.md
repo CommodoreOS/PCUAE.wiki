@@ -77,12 +77,13 @@ We now have 6 main modes in PCUAE and 4 optional Modes.
 Everything in PCUAE runs from the USB Drive not from the firmware so once you turn the machine off and take out PCUAE then turn the machine back on then it will boot up the firmware again.
 
 
-Loading Amiberry Host-Run Firmware v1.1.1 in THEA500
-==========================================
+Updating Amiberry and Firmware v1.1.1 in THEA500 without the USB Drive Plugged In
+=========================================================================
 
-To enable it you will need Autoboot Mode activated cause it runs it in the Autoboot Start-Up Script, you can enable it inside The Mode Changer now, once its enabled it will copy a version of Amiberry to the firmware so it can enable it and so it works without the USB Drive plugged in, it does not copy over the original firmware.
+PCUAE can temporary update the firmware to v1.1.1 now for you if your on v1.0.0, its if you do not want to full update THEA500 Mini yourself yet.
+To enable it you will need Autoboot Mode activated cause it runs it in the Autoboot Start-Up Script, you can enable it inside The Mode Changer now, once its enabled it will copy a version of manhattan(The Carousel) and Amiberry to the firmware so it can mount it over them and so it works without the USB Drive plugged in, let it run once with the USB Drive in so it can copy over the files first then next time you boot it without the drive in it will boot up in Firmware v1.1.1, it does not copy over the original firmware only overmounts them so if you disable it, it will load Firmware v1.0.0 again.
 
-You do not need to update your machine to Firmware v1.1.1, it overmounts the files it needs to change it to v1.1.1.
+You do not need to update your machine to Firmware v1.1.1 if you do not want to, this can do it for you without any risks.
 
 Main Modes
 ===========

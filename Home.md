@@ -251,7 +251,7 @@ Menu+Right Fire 2 Button – PCUAE Options Menu – A menu with options in it fo
 
 Press and Hold the Home Button and then press the A, X, Y or B buttons you want to use and hold both down for 2 seconds.
 
-Home+Y Button – Carousel Version Changer – Change to a different Carousel versions - Manhattan - 1.0.0, 1.1.1 and CD32(Pro Only) and ADF Modes on THEA500.
+Home+Y Button – Carousel Version Changer – Change to a different Carousel versions - Manhattan - Firmware v1.0.0 or Firmware v1.1.1 and CD32/AGS A500  Modes on THEA500.
 
 Home+X Button – Mode Changer – Change to a different Mode(ADF, Amiga, Atari, Linux, Retroarch(Pandory) and VICE Modes).
 
@@ -261,9 +261,8 @@ Home+A Button  – PCUAE Options Menu – A menu with options in it for PCUAE Mo
 
 Home+Menu - Quick Reset Carousel or Amiberry to go back to the Carousel.
 
-Home+RSB - Quick Switch - Switch between Amiberry 3.3 and 5.3 and back in the carousel.
-
 Home+RSB - Quick Switch  - Amiberry v3/v5, Switch Between Versions in TheCarousel.
+
 
 2.How To Start A Mode 
 ======================

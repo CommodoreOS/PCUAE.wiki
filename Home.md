@@ -251,25 +251,26 @@ Menu+Right Fire 2 Button – PCUAE Options Menu – A menu with options in it fo
 
 Press and Hold the Menu Button and then press the A, X, Y or B buttons you want to use and hold both down for 2 seconds.
 
-Menu+Y Button – Carousel Version Changer – Change to a different Carousel versions - Manhattan - 1.0.0, 1.1.1 and CD32(Pro Only) and ADF Modes on THEA500.
+Home+Y Button – Carousel Version Changer – Change to a different Carousel versions - Manhattan - 1.0.0, 1.1.1 and CD32(Pro Only) and ADF Modes on THEA500.
 
-Menu+X Button – Mode Changer – Change to a different Mode(ADF, Amiga, Atari, Linux, Retroarch(Pandory) and VICE Modes).
+Home+X Button – Mode Changer – Change to a different Mode(ADF, Amiga, Atari, Linux, Retroarch(Pandory) and VICE Modes).
 
-Menu+B Button  – Quick Switch  – Back to PCUAE Mode.
+Home+B Button  – Quick Switch  – Back to PCUAE Mode.
 
-Menu+A Button  – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
+Home+A Button  – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
 
-Menu+Home - Restart - Reset the Mode its on.
+Home+Menu - Quick Reset Carousel or Amiberry to go back to the Carousel.
 
-Menu+RSB - Quick Switch - Switch between Amiberry 3.3 and 5.3 and back in the carousel.
+Home+RSB - Quick Switch - Switch between Amiberry 3.3 and 5.3 and back in the carousel.
 
+Home+RSB - Quick Switch  - Amiberry v3/v5, Switch Between Versions in TheCarousel.
 
 2.How To Start A Mode 
 ======================
 
 Make sure you install the Mode you want to use first from the PCUAE Manager if its not installed already, the Mode Changer will show you what Modes are installed before running the Mode Changer Menu.
 
-RT = Right Triangle button, Menu = The Menu button on THEC64 Joystick/THEGamepad.
+RT = Right Triangle button, Menu = The Menu/home button on THEC64 Joystick/THEGamepad.
 X = X button, A = A Button, B = B Button, Y = Y Button on THEGamepad.
 
 1. How to Start Mode Changer – Press and hold down CTRL(Menu)key and then press F5(RT Button)(X Button)key and hold down both keys(buttons) for about 2 seconds.

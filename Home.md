@@ -249,7 +249,7 @@ Menu+Right Fire 2 Button – PCUAE Options Menu – A menu with options in it fo
 
 # THEGAMEPAD Button Combinations
 
-Press and Hold the Menu Button and then press the A, X, Y or B buttons you want to use and hold both down for 2 seconds.
+Press and Hold the Home Button and then press the A, X, Y or B buttons you want to use and hold both down for 2 seconds.
 
 Home+Y Button – Carousel Version Changer – Change to a different Carousel versions - Manhattan - 1.0.0, 1.1.1 and CD32(Pro Only) and ADF Modes on THEA500.
 

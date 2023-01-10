@@ -11,6 +11,7 @@ How to install PCUAE
 
 First, download PCUAE Manager from [here](https://1drv.ms/u/s!AsiWKsjhQ2jelNJtFoF1RSaRBwx5Iw?e=3s5Ja5).
 You install PCUAE Manager the same way you do with PCUAE, but pick a location on your PC not on the PCUAE USB Drive, it will install to the C: drive under `C:\Games\Project Carousel USB\PCUAE Manager` folder if you do not change it, once its installed click on its icon on the desktop to load PCUAE Manager.
+
 Once PCUAE Manager has opened then click on the PCUAE Tab and you will see `PCUAE Install to a USB drive`, click on that item.
 PCUAE Manager will then ask `if you want to download PCUAE`, click on `Yes Button` and it will start downloading the latest version, it will not take long, then it will ask `do you want to install PCUAE`, click on `Yes button` again to start the setup so you can install PCUAE.
 
@@ -18,7 +19,6 @@ PCUAE releases are downloadable from GitHub ([here](https://github.com/Commodore
 
 PCUAE Manager notifies you if there is a new version of PCUAE when it becomes available on GitHub so thats kind of handy too... :).
 
-#TIP:# If at any time you need to update the Autoboot Startup Script then just run the Fake Update again or PCUAE Startup from Media Menu
 
 Running PCUAE for the first Time on THEC64 Models or THEA500
 =======================================
@@ -26,13 +26,11 @@ Running PCUAE for the first Time on THEC64 Models or THEA500
 
 Make sure the carousel from the firmware has loaded and PCUAE USB stick is in one of the USB ports on the machine and you can see the USB Icon on the screen.
 
-
 **On THE64 Mini/THEC64/THEVIC20:**
 1. Highlight `Spanner` Icon(Device Settings) then press Left Fire then Highlight `System Information` then press Left Fire again, you will see a `Fake Update` in there called `theC64-9_9_90.bin`.
 
 
 2. Now Highlight `Apply Button` and then press Left Fire again, PCUAE will start and you will see a black screen for about 5 or 10 seconds and you should see `Loading PCUAE, Please Read...` on the screen and it should checking if the autoboot startup script is installed and if it is, it will update it automatically, if its not installed then the Autoboot Mode Screen will appear so you can activate Autoboot Mode to install it.
-
 
 Now Highlight the `Yes or No buttons` on the screen by pressing the `Right Fire button` to `select Yes or No`, you can switch between them with the `Right Fire Button`, if you select `Yes` then select `yes` again after it to active Autoboot then it will activate Autoboot and copy the `Autoboot Start-up Script` to the firmware then PCUAE will be able to boot by itself, if you pick `No` then it will go back to the firmware carousel, if you install Autoboot Mode then it tell you its completed it and then should reboot the THEC64 and autoboot into PCUAE and thats it.
 
@@ -57,7 +55,7 @@ Mode(Pandory Mode) you installed and wait for it to load it and it will load eve
 
 8. Your done... :) if you want to run another Mode just do the same but install and pick a different Mode, the modes are on GitHub too, download them from PCUAE Release, link https://github.com/CommodoreOS/PCUAE/releases.
 
-
+TIP: If at any time you need to update the `Autoboot Startup Script` then just run the `Fake Update` again or `PCUAE Startup from Media Menu`.
 
 # How to Install a Mode Pack in PCUAE
 ==========================================

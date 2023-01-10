@@ -4,6 +4,136 @@ PCUAE WIKI
 
 **------------------------------------------------------------------------------------------------------------------------------------------**
 
+Quick Start Guide
+===================
+How to install PCUAE
+============================
+
+First, download PCUAE Manager from [here](https://1drv.ms/u/s!AsiWKsjhQ2jelNJtFoF1RSaRBwx5Iw?e=3s5Ja5).
+You install PCUAE Manager the same way you do with PCUAE, but pick a location on your PC not on the PCUAE USB Drive, it will install to the C: drive under `C:\Games\Project Carousel USB\PCUAE Manager` folder if you do not change it, once its installed click on its icon on the desktop to load PCUAE Manager.
+Once PCUAE Manager has opened then click on the PCUAE Tab and you will see `PCUAE Install to a USB drive`, click on that item.
+PCUAE Manager will then ask `if you want to download PCUAE`, click on `Yes Button` and it will start downloading the latest version, it will not take long, then it will ask `do you want to install PCUAE`, click on `Yes button` again to start the setup so you can install PCUAE.
+
+PCUAE releases are downloadable from GitHub ([here](https://github.com/CommodoreOS/PCUAE/releases) ) too if you do not want to download PCUAE Manager and download PCUAE manually.
+
+PCUAE Manager notifies you if there is a new version of PCUAE when it becomes available on GitHub so thats kind of handy too... :).
+
+
+Running PCUAE for the first Time on THEC64 Models or THEA500
+=======================================
+
+
+Make sure the carousel from the firmware has loaded and PCUAE USB stick is in one of the USB ports on the machine and you can see the USB Icon on the screen.
+
+
+**On THE64 Mini/THEC64/THEVIC20:**
+1. Highlight `Spanner` Icon(Device Settings) then press Left Fire then Highlight `System Information` then press Left Fire again, you will see a `Fake Update` in there called `theC64-9_9_90.bin`.
+
+
+2. Now Highlight `Apply Button` and then press Left Fire again, PCUAE will start and you will see a black screen for about 5 or 10 seconds and you should see `Loading PCUAE, Please Read...` on the screen and it should checking if the autoboot startup script is installed and if it is, it will update it automatically, if its not installed then the Autoboot Mode Screen will appear so you can activate Autoboot Mode to install it.
+
+
+Now Highlight the `Yes or No buttons` on the screen by pressing the `Right Fire button` to `select Yes or No`, you can switch between them with the `Right Fire Button`, if you select `Yes` then select `yes` again after it to active Autoboot then it will activate Autoboot and copy the `Autoboot Start-up Script` to the firmware then PCUAE will be able to boot by itself, if you pick `No` then it will go back to the firmware carousel, if you install Autoboot Mode then it tell you its completed it and then should reboot the THEC64 and autoboot into PCUAE and thats it.
+
+
+3. It should take about 40 seconds for PCUAE to boot up and show the first carousel, it will boot into 1.6.1 but in PCUAE Mode but only if you have exported Favorites 1(PCUAE ONLY), it only needs Favorites 1 Gamelist View to load into PCUAE Mode if its not included then TheCarousel Firmware will load.
+
+**On THEA500 Mini:**
+1. Run `PCUAAE_StartUp(Firmware_v1.0.0).LHA` if your on Firmware v1.0.0 thats in the PCUAE_Startup Folder in the USB Media Access Menu.
+
+2. Activate Autoboot Mode, it will ask you if you want to when you start PCUAE from PCUAAE Startup LHA.
+
+3. Once its finished activating Autoboot Mode, it will then continue to reboot THEA500 but you might need to unplug the power cable out and plug it back in cause it can get stuck(its to do with built-in Amiberry).
+
+4. Turn off THEA500 and install Pandory by copying its files to PCUAEUSB://THEC64-USB-MENU folder.
+
+5. Plug USB Stick back in THEA500 Mini and turn it on and wait for PCUAE to boot up, it will take about 40 seconds to load up.
+
+6. You can now run mods from `THEC64-USB-MENU folder`, so you can now copy Pandory there now and AMiNImga too, copy its files to the AMiNImga folder and then run them in the Carousel Media Menu. 
+
+7. You can still run them from start up too by The Mode Changer, hold down Menu button and X button together for 2 seconds or until screen goes black, when the menu comes up pick RA 
+Mode(Pandory Mode) you installed and wait for it to load it and it will load ever time you run THEA500 Mini until you change the mode if you have the PCUAEUSB plunged in.
+
+8. Your done... :) if you want to run another Mode just do the same but install and pick a different Mode, the modes are on GitHub too, download them from PCUAE Release, link https://github.com/CommodoreOS/PCUAE/releases.
+
+
+
+# How to Install a Mode Pack in PCUAE
+==========================================
+
+
+To install a Mode Pack, its very easy, you download them from PCUAE Manager or from GitHub and then install them to the PCUAE USB drive.
+
+If you want to add the Modes Packs then install them the same way as How to install PCUAE, Click on `PCUAE Tab` then click on `Mode Packs` then click on `Install Amiga Mode`, `Install Atari Mode`, `Install Linux Mode` or `Install Vice Mode`.
+It will ask if you want to download them, Click on Yes Button and PCUAE Manager will download them, and then click on Yes Button again to start the Install to install them to the PCUAEUSB/PCUAAEUSB Drive.
+
+Change drive letter to the PCUAEUSB Drive or click on Browse button to find it so like G:/.
+
+Now click on install button to copy the Mode to PCUAEUSB Drive, now wait for it to complete the install and copy over, once it closes the install setup its finished.
+
+Now EJECT the PCUAEUSB Drive first before you remove it from your PC, now take out the PCUAEUSB from the PC and plug it into your machine and turn it on, and wait for PCUAE to boot up, ones it does then you should be able to press CTRL+F5 or Menu+RT/Menu+X Buttons to load the Mode Changer and then see the Mode you just installed and then pick it from the list in the menu.
+
+
+# PCUAE Key Combinations
+=======================
+
+For more info on the Modes in PCUAE, go to... `How to Use the Modes`, its at section 12 of this WIKI.
+CTRL and the F Keys – Press and Hold Down the CTRL key and then press the F key you want to use for 2 seconds in PCUAE Mode below.
+
+CTRL+F1 – Carousel Gamelist Changer – Select one of the gamelist on the screen to load in the Carousel(in next version of PCUAE) - Not Available in on THEA500
+CTRL+F3 – Carousel Version Changer – Change to a different carousel version(1.0.5,1.6.1) or 1.0.0,1.1.1 and CD32(Pro Only) and ADF Modes on THEA500.
+CTRL+F5 – Mode Changer – Change to a different Mode(Amiga, Atari, Linux, Retroarch, VICE Modes).
+CTRL+F7 – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
+
+CTRL+RESTORE – Reboot the Machine(CTRL+END on THEA500 Mini on a USB Keyboard) – This makes the machine reboot, not the emulator – Just reboots, nothing special, you never know when you need a reboot/reset button… 🙂 and it saves on you pressing the power button all the time and wearing the power button out, thats why I added it.
+
+(THEA500)CTRL+LEFT ALT+DEL, (PCUAE)CTRL+LEFT SHIFT+F1 - Shutdown, this will power off the machine, I added it cause I was sick of pulling the power cable out all the time.
+
+# THEC64 Joystick Button Combinations
+-------------------------------------
+Menu, Fire and the Triangle buttons – Press and Hold the Menu Button and then press the Left Fire, Right Fire or the Left, Right Triangle buttons you want to use for 2 seconds in PCUAE Mode, this makes it easier for you use PCUAE mode on THEC64 Mini, THEC64 Joystick now works in the menus on THEC64 Mini too now.
+
+Menu+Left Triangle Button – Carousel Version Changer – Change to a different Carousel versions - THE64 1.0.5, 1.6.1.
+
+Menu+Right Triangle Button – Mode Changer – Change to a different Mode(Amiga, Atari, Linux, Retroarch and VICE Modes).
+
+Menu+Left Fire 1 Button – TheCarousel Gamelist Changer – Change to a different Carousel Gamelist thats been added with the PCUAE Manager.
+
+Menu+Right Fire 2 Button – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
+
+
+
+# THEGAMEPAD Button Combinations
+
+Press and Hold the Home Button and then press the A, X, Y or B buttons you want to use and hold both down for 2 seconds.
+
+Home+Y Button – Carousel Version Changer – Change to a different Carousel versions - Manhattan - Firmware v1.0.0 or Firmware v1.1.1 and CD32/AGS A500  Modes on THEA500.
+
+Home+X Button – Mode Changer – Change to a different Mode(ADF, Amiga, Atari, Linux, Retroarch(Pandory) and VICE Modes).
+
+Home+B Button  – Quick Switch  – Back to PCUAE Mode.
+
+Home+A Button  – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
+
+Home+Menu - Quick Reset Carousel or Amiberry to go back to the Carousel.
+
+Home+RSB - Quick Switch  - Amiberry v3/v5, Switch Between Versions in TheCarousel.
+
+
+2.How To Start A Mode 
+======================
+
+Make sure you install the Mode you want to use first from the PCUAE Manager if its not installed already, the Mode Changer will show you what Modes are installed before running the Mode Changer Menu.
+
+RT = Right Triangle button, Menu = The Menu/home button on THEC64 Joystick/THEGamepad.
+X = X button, A = A Button, B = B Button, Y = Y Button on THEGamepad.
+
+1. How to Start Mode Changer – Press and hold down CTRL(Menu)key and then press F5(RT Button)(X Button)key and hold down both keys(buttons) for about 2 seconds.
+
+2. Wait for it to load, it will check to see what Modes are installed first and show it on the screen so you know what Modes are available, then it will load the Mode Changer Menu, now use CRSR keys and SHIFT to navigate the Mode Changer Menu or use THEC64 Joystick and highlight a Mode then press RETURN(Left Fire button)(A Button)
+
+3. The Mode will start to load and you notice the machine doing a reboot, maybe take 30 seconds to boot the Mode, you should then see the Modes screen on your screen.
+There are more detail below about the Modes in section 12 of this WIKI.
 
 **What's New:**
 ===========================
@@ -69,7 +199,7 @@ PCUAE Overview – Quick Start Guide, Modes, Options, Shortcut Keys.
 PCUAE is a series of scripts and modifications, it allows you to run games from USB on the Carousel(PCUAE) and different versions of the Carousels and different Modes on the machines, For THEC64 Mini, THEC64 Maxi, THEVIC20 plus now for THEA500 Mini too. It is been developed by Spannernick(RetroNuts).
 
 _“PCUAE is made as a Modular program – Modular programming is a software design technique that emphasizes separating the functionality of a program into independent, interchangeable modules, such that each contains everything necessary to execute only one aspect of the desired functionality._
-_Thats why each Emulator or Function thats added is called a Mode, it stands for MODulE. like PCUAE MODulE._
+_Thats why each Emulator or Function thats added is called a Mode, it stands for MODulE. like VICE MODulE._
 
 _“"I made this for me originally and thought it would be good to share, this was the first thing I made like this, never really played around with Linux before, accept CommodoreOS32bit 1.3 but that was more of a theme customision then changing how Linux works, first time for everything, as they say... :)". Spannernick“_
 

@@ -18,6 +18,7 @@ PCUAE releases are downloadable from GitHub ([here](https://github.com/Commodore
 
 PCUAE Manager notifies you if there is a new version of PCUAE when it becomes available on GitHub so thats kind of handy too... :).
 
+#TIP:# If at any time you need to update the Autoboot Startup Script then just run the Fake Update again or PCUAE Startup from Media Menu
 
 Running PCUAE for the first Time on THEC64 Models or THEA500
 =======================================

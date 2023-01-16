@@ -105,19 +105,19 @@ Menu+Right Fire 2 Button – PCUAE Options Menu – A menu with options in it fo
 
 # THEGAMEPAD Button Combinations
 
-Press and Hold the Home Button and then press the A, X, Y or B buttons you want to use and hold both down for 2 seconds.
+Press and Hold the Menu Button and then press the A, X, Y or B buttons you want to use and hold both down for 2 seconds.
 
-Home+Y Button – Carousel Version Changer – Change to a different Carousel versions - Manhattan - Firmware v1.0.0 or Firmware v1.1.1 and CD32/AGS A500  Modes on THEA500.
+Menu+Y Button – Carousel Version Changer – Change to a different Carousel versions - Manhattan - Firmware v1.0.0 or Firmware v1.1.1 and CD32/AGS A500  Modes on THEA500.
 
-Home+X Button – Mode Changer – Change to a different Mode(ADF, Amiga, Atari, Linux, Retroarch(Pandory) and VICE Modes).
+Menu+X Button – Mode Changer – Change to a different Mode(ADF, Amiga, Atari, Linux, Retroarch(Pandory) and VICE Modes).
 
-Home+B Button  – Quick Switch  – Back to PCUAE Mode.
+Menu+B Button  – Quick Switch  – Back to PCUAE Mode.
 
-Home+A Button  – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
+Menu+A Button  – PCUAE Options Menu – A menu with options in it for PCUAE Mode.
 
-Home+Menu - Quick Reset Carousel or Amiberry to go back to the Carousel.
+Menu+Menu - Quick Reset Carousel or Amiberry to go back to the Carousel.
 
-Home+RSB - Quick Switch  - Amiberry v3/v5, Switch Between Versions in TheCarousel.
+Menu+RSB - Quick Switch  - Amiberry v3/v5, Switch Between Versions in TheCarousel.
 
 
 2.How To Start A Mode 

@@ -4,7 +4,7 @@ PCUAE WIKI
 
 **------------------------------------------------------------------------------------------------------------------------------------------**
 
-![PCUAE](https://thec64community.online/attachment/download/561)
+![PCUAE](https://thec64community.online/attachment/download/561.png)
 
 Quick Start Guide
 ===================

@@ -4,7 +4,7 @@ PCUAE WIKI
 
 **------------------------------------------------------------------------------------------------------------------------------------------**
 
-![PCUAE](https://thec64community.online/attachment/download/561.png)
+![PCUAE](https://ams03pap001files.storage.live.com/y4mmEYkLRRTzaTo3cdXtNJ4gsfVh5aX8VE1wvcOxzuma1h0guDqSIlRc7opldPtzKBl6e4od5Awmd62BbxqC3dO6gtmS3P1TGIw2iv1-oFgVkDSKd_bPM0xAqf_A21-nqKCnRZLu-ktDI833PXp8UoJQUVi3SWMv43xUmADG9AyquO0QjT7DjgHPTMdg1_awU7S?encodeFailures=1&width=700&height=112)
 
 Quick Start Guide
 ===================

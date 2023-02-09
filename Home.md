@@ -1,9 +1,10 @@
 PCUAE WIKI
 ===========
 
-![](https://thec64community.online/attachment/download/561)
 
 **------------------------------------------------------------------------------------------------------------------------------------------**
+
+![PCUAE](https://thec64community.online/attachment/download/561)
 
 Quick Start Guide
 ===================

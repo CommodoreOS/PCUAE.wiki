@@ -6,7 +6,7 @@ PCUAE WIKI
 
 ![PCUAE](https://ams03pap001files.storage.live.com/y4mmEYkLRRTzaTo3cdXtNJ4gsfVh5aX8VE1wvcOxzuma1h0guDqSIlRc7opldPtzKBl6e4od5Awmd62BbxqC3dO6gtmS3P1TGIw2iv1-oFgVkDSKd_bPM0xAqf_A21-nqKCnRZLu-ktDI833PXp8UoJQUVi3SWMv43xUmADG9AyquO0QjT7DjgHPTMdg1_awU7S?encodeFailures=1&width=700&height=112)
 
-Quick Start Guide
+1.Quick Start Guide
 ===================
 
 How to install PCUAE
@@ -77,7 +77,7 @@ Now click on install button to copy the Mode to PCUAEUSB Drive, now wait for it 
 Now EJECT the PCUAEUSB Drive first before you remove it from your PC, now take out the PCUAEUSB from the PC and plug it into your machine and turn it on, and wait for PCUAE to boot up, ones it does then you should be able to press CTRL+F5 or Menu+RT/Menu+X Buttons to load the Mode Changer and then see the Mode you just installed and then pick it from the list in the menu.
 
 
-# PCUAE Key Combinations
+PCUAE Key Combinations
 =========================
 
 For more info on the Modes in PCUAE, go to... `How to Use the Modes`, its at section 12 of this WIKI.
@@ -92,8 +92,9 @@ CTRL+RESTORE – Reboot the Machine(CTRL+END on THEA500 Mini on a USB Keyboard) 
 
 (THEA500)CTRL+LEFT ALT+DEL, (PCUAE)CTRL+LEFT SHIFT+F1 - Shutdown, this will power off the machine, I added it cause I was sick of pulling the power cable out all the time.
 
-# THEC64 Joystick Button Combinations
--------------------------------------
+THEC64 Joystick Button Combinations
+====================================
+
 Menu, Fire and the Triangle buttons – Press and Hold the Menu Button and then press the Left Fire, Right Fire or the Left, Right Triangle buttons you want to use for 2 seconds in PCUAE Mode, this makes it easier for you use PCUAE mode on THEC64 Mini, THEC64 Joystick now works in the menus on THEC64 Mini too now.
 
 Menu+Left Triangle Button – Carousel Version Changer – Change to a different Carousel versions - THE64 1.0.5, 1.6.1.
@@ -106,7 +107,8 @@ Menu+Right Fire 2 Button – PCUAE Options Menu – A menu with options in it fo
 
 
 
-# THEGAMEPAD Button Combinations
+THEGAMEPAD Button Combinations
+===============================
 
 Press and Hold the Menu Button and then press the A, X, Y or B buttons you want to use and hold both down for 2 seconds.
 

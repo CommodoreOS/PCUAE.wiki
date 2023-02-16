@@ -61,9 +61,9 @@ Mode(Pandory Mode) you installed and wait for it to load it and it will load eve
 
 TIP: If at any time you need to update the `Autoboot Startup Script` then just run the `Fake Update` again or `PCUAE Startup from Media Menu`.
 
-# How to Install a Mode Pack in PCUAE
-==========================================
 
+How to Install a Mode Pack in PCUAE
+======================================
 
 To install a Mode Pack, its very easy, you download them from PCUAE Manager or from GitHub and then install them to the PCUAE USB drive.
 

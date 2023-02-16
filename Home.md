@@ -8,6 +8,7 @@ PCUAE WIKI
 
 Quick Start Guide
 ===================
+
 How to install PCUAE
 ============================
 Make sure that the USB Drive you pick is formatted in Fat32 and in MBR(do not use GPT it will not work) , You can use a 8, 16, 32, 64 and 128GB USB Drive with THEC64 models and THEA500 and PCUAE should be OK to install on them too, I use a 64GB SD card with mine.
@@ -850,18 +851,32 @@ RA Mode uses sdl and Retroarch uses sdl2 so there are no contorllers/joysticks.c
 
 ATARI Mode
 ===========
+
+
+Workbench 1.3 not validated
+============================
+
+
+If you get on the screen `Workbench 1.3 not validated` and Classic Workbench 1.3 will not load if you press Retry button and is stuck on its gray Amiga screen then boot the `Boot-cwb1.3.hdf` image file in WinUAE and you will see the `HD` on the bottom bar in BOLD meaning its loading from the HDF image, Wait for it to change from BOLD to normal `HD`, once it has then click on Retry button and then it should load Classic Workbench 1.3, now close WinUAE and then put the USB Drive back into the machine and it should load it ok now.
+
+
 Make sure Autoboot is activated or this mode will not load.
+===========================================================
+
 
 From PCUAE Mode – To activate Atari Mode use the Mode Changer Menu (CTRL-F5) Once Donkey Kong (Atari800 emulator) is loaded, you can switch emulators by pressing CTRL+1 for Atari800 emulator, CTRL +2 for Atari ++ Emulator and CTRL +3 for Atari 5200 Emulator, it will load that Emulator.
 Atari800 Emulator to start automatically from PCUAE mode first and run the 1981 Donkey Kong game from the cartridge.
 When switching emulator it doesn’t turn off like Vice Mode it does because for some reason I haven’t yet figured out why, it would give a black screen and no emulator so to get around the problem i have to let the machine do it reboot and then the emulator circuit works fine and shows the emulator on screen, so that’s why it may seem longer take to switch emulator, it would not be more than 30 should take seconds to switch emulators from Atari800
 Emulator to Atari++ Emulator.
 
+
 Load a game into Atari800 Emulator
+====================================
 Open Menu – using F1 key then select Run Atari Program and press RETURN to load a game from extragames / Atari_Games folder on the USB stick open, go to one of the folders you want to load from (folders Cartridges, Disks or Tapes) to get out of a menu item press TAB or Restore key, after doing that you need to go to (use the CRSR Up and Down key) down currently only works becauseTHEC64 has only two cursor keys, Down and Right cursor keys on the CRSR keys but you can also use a USB keyboard) Cartridge Manager (to navigate to an item in the menu, you can press the first letter on the keyboard which it starts with, so if you press C on the keyboard, Cartridge Manager highlighted and just hit return to open that item) and remove the Donkey Kong cartridge by tapping highlight it and press the INST DEL key to delete it, use the Tab or Restore key to get out and open the menu close and now the game you selected will run.
 I managed to update the mapping on the F keys so that they are now… F1 = Menu key, F3 = Option key, F5 Selection key, F7 = Start button
 
 Loading a game in Atari++ Emulator
+===================================
 You can use the THEC64 joystick to scroll through the Atari ++ menu move, to make it work, press fire once and move then right and then left with the joystick and you should see the small mouse arrow should go to the next item in the menu, you can also plug in a USB mouse and use that instead
 use, that also works.
 
@@ -872,12 +887,19 @@ Atari_Games / Disk, then click on Preferences – Cold Start,
 Exit menu and continue
 
 Loading Atari 5200 Emulator
+=============================
 Its basically the same as the Atari800 Emulator, Open Menu – using F1 key then select Run Atari Program and press RETURN to load a game from extragames / Atari_Games folder on the USB stick open, go to one of the folders you want to load from Cartridge, if you just load the Bios screen it will crash, but you can still load a game and then reset it.
+
+
 
 RA Mode
 ==========
 Make sure Autoboot is activated or this mode will not load.
+============================================================
+
+
 These keys work on RA Mode.
+============================================================
 
 None – CTRL+F1
 To Go Back to PCUAE Mode – CTRL+F3
@@ -895,24 +917,31 @@ RA 1.7.0 runs better then RA 1.9.6 cause it uses less ram then RA 1.9.6 does but
 You can at the moment only use the virtual keyboard and mouse, I hope to fix it sometime now I have got them working in Amiga Mode.
 
 How To Add Your Own Controller/Joystick to RA Mode
+============================================================
+
 The controller/joystick .cfg files need to be put into the autoconfig folder in RA Mode’s two Retroarch folders under the autoconfig\sdl folder.
 USB:\Carousel_Games\Options\RA_Mode\retroarch1.7.0\retroarch\autoconfig\sdl
 USB:\Carousel_Games\Options\RA_Mode\retroarch1.9.6\retroarch\autoconfig\sdl
 
 You can do this by looking in the autoconfig folder and look in the folders sdl2, udev and then editing the cfg files in there for your joystick/controller, you need to look at the first line in the .cfg file that says input_driver = “sdl2”, input_driver = “udev” changing it to input_driver = “sdl” and then puting it into the sdl folder in the autoconfig folder, this is how Retroarch reads its controllers/joysticks
+then RA Mode should see your joystick/controller.
 
-Then RA Mode should see your joystick/controller.
 
 RA Mode uses sdl and Retroarch uses sdl2 so there are no contorllers/joysticks.cfgs files for sdl so you have to make them using the sdl2 or udev folders in autoconfig folder, RA Mode does not support sdl2 or udev, only sdl thats because thats what the carousel/firmware uses.
 
+
+
 VICE Mode
 ==========
+
 Make sure Autoboot is activated or this mode will not load.
+============================================================
+
 CTRL+F1 – None at the moment.
 
 CTRL+F5 – Mode Changer Menu
 
-CTRL+F7 – VICE Config Menu
+CTRL+F7 – VICE CONFIG Menu(in Yaft)
 
 CTRL+1 to 7 – select a VICE machine to run
 
@@ -928,10 +957,13 @@ Commodore 64 DTV – A C64 with games built into a joystick.
 CTRL+/ (forward slash) – Turn off CTRL 1 to 7 in VICE Mode only(this will disable the CTRL+F keys too).
 You need this if you are in a VICE machine to do some programming, if you need to change the colour of the cursor by using CTRL and one of the number keys.
 
+
 Information on Changing CBM Machines
 =======================================
 
 You can change machines in VICE Mode by using CTRL+1 to 7
+
+7 Computer Modes available.
 
 PET (CTRL+1)
 VIC-20 (CTRL+2)
@@ -942,13 +974,18 @@ SuperCPU64 (CTRL+6) it does work but only at low frame rate
 C64 DTV (CTRL+7)
 
 Menu button on thec64 Joystick will bring up VICE Emulator settings.
+
 CTRL+F7 or Menu and RIGHT Fire on THEC64 joystick to load the PCUAE VICE Mode Configuration Menu.
+
 CTRL+RESTORE(CTRL+Tab on a USB PC Keyboard) – This makes the machine reboot, not the emulator, Just reboots, nothing special, you never know when you need a reset button.
+
 CTRL+F5 to exit VICE Mode and select a different Mode.
+
 If you leave VICE Mode it does remember what machine you used last, next time you boot up to the carousel and switch to VICE Mode it will be on the last machine you used.
 
 VICE Settings Menu
 =======================
+
 Press the joystick Menu button and you will see the VICE Settings menu.
 Use this menu to explore the full power of the emulated machine.
 e.g. configure keys or joystick settings.
@@ -960,7 +997,7 @@ You can disable the CTRL key shortcuts in VICE Mode if you want to use the keybo
 Press CTRL key and Forward Slash (CTRL+/) Keys on THEC64 Maxi/VIC20 or on a USB PC keyboard on THEC64 Mini to disable or enable the CTRL key combination.
 
 
-16.PCUAAE Info
+16.PCUAE Info
 ============
 
 Pandory Mode added to The Mode Changer and with New Background Music and 50/60hz switch under Bash Playlist, this only works in PCUAAE if you run Pandory from USB Menu then it will load Pandory normally.
@@ -976,8 +1013,8 @@ Pandory Download link … https://github.com/emuchicken/pandory-a500/?fbclid=IwA
 IMPORTANT
 ===========
 
-INSTALL PCUAAE AND ACTIVATE AUTOBOOT MODE BEFORE installing The NEW UPDATE FROM RGL v1.1.0 or 1.1.1, HOST RUN had been REMOVED from Amiberry now, HOST RUN Works IN PCUAAE only.
-You WILL NOT be able to run PCUAAE if you have updated before installing PCUAAE Autoboot Mode.
+INSTALL PCUAE AND ACTIVATE AUTOBOOT MODE BEFORE installing The NEW UPDATE FROM RGL v1.1.0 or 1.1.1, HOST RUN had been REMOVED from Amiberry now, HOST RUN Works IN PCUAAE only.
+You WILL NOT be able to run PCUAE if you have updated before installing PCUAE Autoboot Mode.
 You will now have to wait for another hack to come out that will allow you to run Linux code from within the carousel, like the Fake Update on PCUAE and THEC64.
 
 

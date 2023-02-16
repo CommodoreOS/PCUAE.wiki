@@ -25,7 +25,7 @@ PCUAE Manager notifies you if there is a new version of PCUAE when it becomes av
 
 
 Running PCUAE for the first Time on THEC64 Models or THEA500
-=======================================
+=============================================================
 
 
 Make sure the carousel from the firmware has loaded and PCUAE USB stick is in one of the USB ports on the machine and you can see the USB Icon on the screen.
@@ -78,7 +78,7 @@ Now EJECT the PCUAEUSB Drive first before you remove it from your PC, now take o
 
 
 # PCUAE Key Combinations
-=======================
+=========================
 
 For more info on the Modes in PCUAE, go to... `How to Use the Modes`, its at section 12 of this WIKI.
 CTRL and the F Keys – Press and Hold Down the CTRL key and then press the F key you want to use for 2 seconds in PCUAE Mode below.

@@ -6,6 +6,38 @@ PCUAE WIKI
 
 ![PCUAE](https://ams03pap001files.storage.live.com/y4mmEYkLRRTzaTo3cdXtNJ4gsfVh5aX8VE1wvcOxzuma1h0guDqSIlRc7opldPtzKBl6e4od5Awmd62BbxqC3dO6gtmS3P1TGIw2iv1-oFgVkDSKd_bPM0xAqf_A21-nqKCnRZLu-ktDI833PXp8UoJQUVi3SWMv43xUmADG9AyquO0QjT7DjgHPTMdg1_awU7S?encodeFailures=1&width=700&height=112)
 
+**What's New:**
+===========================
+
+**You can enable Autoboot Mode using PCUAE Startup in Firmware v1.0.0 or Firmware v1.1.1 now, all good... :).**
+
+Installing PCUAE on THEA500 Mini... Here... https://thec64community.online/thread/1399/running-pcuae-thea500-mini-updated
+
+And for THEC64 Mini, THEC64 and THEVIC20... PCUAE Manager Here... 
+https://thec64community.online/thread/603/pcuae-manager
+
+**Soon PCUAE will not work without PCUAE Autoboot Mode been activated, Why?... cause all of its main features use it, like Modes and that, you really can't do anything in PCUAE without it anyway so do not see the point of users not using it now(I use it all the time but I am not you... :) and yes I do use PCUAE... :) on THEVIC20 and THEA500 Mini), you will still have a Yes/No choice but if you pick No then _THEC64/A500 will turn off/shut down and it will not go any further until you activate it, I could easily do it so it does by itself(activates Autoboot Mode automatically, I know how to do that from when I added it but I didn't add it) but no, thats the wrong choice, some might not be happy with this decision but its the best way forward, I think.**
+
+
+**ADF and CD32 Modes added to THEA500, so you can now get PCUAE to boot into ADF or CD32 Modes to load ADF or CD image files from bootup, you can enable them in The Carousel Version Changer.**
+**They take about 30 seconds to load too, I will be changing the way Modes boot up so they all load up in about 30 seconds, including PCUAE(TheCarousel) Mode.**
+
+
+**AGS 500 Mode - Load up THEA500 Games Selector by Paul Vince, you can enable it in The Carousel Version Changer so it loads it up every startup, you will have to add the HDD files for it, if you want to use it, info in its mode folder in modes on how too, its files are not included.**
+
+
+**Amiberry 5.3 is now included and works with the carousel(THEA500 Only), Thanks goes to Pandory Team(dajoho) for compiling it... :)
+You can now load games in Amiberry 5.3 via the carousels USB Media Menu where you can load ahl and adf files, if you load the Carousel(PCUAE Mode) then you can now do a quick switch to switch between Amiberry 3.3 and 5.3 by pressing down and holding the Menu button and then pressing the RSB(Right Shoulder Button) and holding them down together on THEGamepad and it will reload the Carousel with Amiberry 5.3 and press them again to go back to Amiberry 3.3... :)
+I added this so you can still load the 25 games on the carousel.**
+
+**You can switch between Amiberry 3.3 and Amiberry 5.3 using the keys CTRL+F2 too, the GUI Menu can by loaded up by CTRL+F1 or F12 so you can make save states if you want to save a uae file or change the settings in a game or want to make a uae file for Amiberry 5.3.**
+
+**It should take about 5 or 10 seconds to switch Amiberry versions.**
+
+
+**------------------------------------------------------------------------------------------------------------------------------------------**
+
+
 1.Quick Start Guide
 ===================
 

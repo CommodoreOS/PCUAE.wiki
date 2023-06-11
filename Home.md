@@ -4,7 +4,7 @@ PCUAE WIKI
 
 **------------------------------------------------------------------------------------------------------------------------------------------**
 
-![PCUAE](https://ams03pap001files.storage.live.com/y4mmEYkLRRTzaTo3cdXtNJ4gsfVh5aX8VE1wvcOxzuma1h0guDqSIlRc7opldPtzKBl6e4od5Awmd62BbxqC3dO6gtmS3P1TGIw2iv1-oFgVkDSKd_bPM0xAqf_A21-nqKCnRZLu-ktDI833PXp8UoJQUVi3SWMv43xUmADG9AyquO0QjT7DjgHPTMdg1_awU7S?encodeFailures=1&width=700&height=112)
+![PCUAE](https://camo.githubusercontent.com/0deed084f3b5c3dabf1d22d5a1aba801264722a2ce919cdde9b8e52ab14caf1f/68747470733a2f2f692e6962622e636f2f39596b486437662f5043552d416e6e69766572736172792d45646974696f6e2e6a7067)
 
 **What's New:**
 ===========================

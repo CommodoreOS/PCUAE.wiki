@@ -80,13 +80,13 @@ THESE ARE EXAMPLE PICTURES AND PCUAE MENU COULD OF CHANGED AND HAVE DIFFERET OPT
 New site finally here... https://projectcarouselusb.eu I changed my mind about having a site, it needs one, downloads are availble there too and other goodies.. :) you have to register on the site to download files and have access to the site.
 
 
-Showing the file has a virus but a false positive, anitviuses allways says it has the same virus(Trojan:Script/Wacatac.H!ml) when it don't have one, it because it can see scripts in it and its getting confused, if it looked properly it would see the scripts are for Linux only not Windows.
+Some of the files(EXE) look like they have a virus but its a false positive, antiviruses always says it has the same virus(Trojan:Script/Wacatac.H!ml) when it don't have one, it because it can see scripts in it and its getting confused, if it looked properly it would see the scripts are for Linux only not Windows.
 ![PCUAE VIRUS NOT](https://i.ibb.co/72PWzd7/Screenshot-2023-05-17-215743.jpg)
 
-There is now nothing in PCUAE that not allowed to be in it, all software like `Amiga Games Selector` and `Pandory for THEA500` is not included but you can download them in the PCUAE Menu using there download links, you have to add them yourself to `THEA500-USB-MENU folder`, thats really easy to do, `you just unpack there .ZIP file` to the `THEA500-USB-MENU folder` once they have been downloaded via the `PCUAE Menu` and they are then installed.
+There is now nothing in PCUAE that not allowed to be in it, all software like `Amiga Games Selector` and `Pandory for THEA500` is not included but you can download them in the PCUAE Menu using there download links, you have to add them yourself to `THEA500-USB-MENU folder`, thats really easy to do, `you just unpack there ZIP or RAR files` to the `THEA500-USB-MENU folder` once they have been downloaded via the `PCUAE Menu` and they are then installed.
 
 
-`AMiNIMiga` has now been completely removed, I decided to remove it completely when `Amiga Workbench 3.1` was removed from THEA500 version, because you need the `Workbench 3.1 disks` now to run it and it can not be set up to run normally like a `Workbench`, `Cloanto` proberly asked him to remove it, its proberly on to many systems thats why, I think it would of been different of it was only on THEA500 only.
+`AMiNIMiga` has now been completely removed, I decided to remove it completely when `Amiga Workbench 3.1` was removed from THEA500 version, because you need the `Workbench 3.1 disks` now to run it and it can not be set up to run normally like a `Workbench`, `Cloanto` probably asked him to remove it, its probably on to many systems thats why, I think it would of been different of it was only on THEA500 only, this is what happens when something become popular and Cloanto hear about it, this is the problem with older version of Workbench, they should be free to use in non payed products now but `AMiNIMiga` does get donations for it so like a payed product, that properly why not Workbench now, PCUAE Does not get donations now.
 
 Running PCUAE for the first Time on THEC64 Models or THEA500
 =============================================================

@@ -292,37 +292,43 @@ You do not need to update your machine to Firmware v1.1.1 if you do not want to,
 Main Modes
 ===========
 
-1. (THEC64)PCUAE Mode – Enhanced with multiple 254 Game Slots per Carousel and 1 Info Game Slot for info on what Carousel your on, and a Favorites Carousel for the games you like the most, Add games using PCUAEManager.
-   (THEA500)PCUAE Mode – Load TheCarousel Manhattan v1.0.0 or 1.1.1, can not add games at the moment to its carousel.
+1. (THEC64)PCUAE Mode – Enhanced with multiple 254 Game Slots per Carousel and 1 Info Game Slot for info on what Carousel your on, and a Favorites Carousel for the games you like the most, Add games using PCUAEManager and change TheCarousel in TheCarousel Changer.
+   (THEA500)PCUAE Mode – Load TheCarousel Manhattan v1.0.0 or 1.1.1, can not add games at the moment to its carousel, this would need a coder to do this, I am not a coder, when you change the carousel in PCUAE it will change the carousel in the firmware too so its uses the same one so if your on Manattan v1.0.0 then it will change it to v1.1.1 if you select TheCarousel Manhattan v1.1.1 in TheCarousel Changer.
 
 
-2.(THEC64)Amiga Mode – Run it as A1200 with Classic Workbench 1.3 or load games with Tiny Launcher using WHDLoad from HDF(Amiga Hard Drive File).
-  (THEA500)Amiga Mode – You can use Classic Workbench 1.3 or Classic Workbench Advanced using The AMIGA Mode Menu in The Mode Changer.
+2. (THEC64/THEA500)Amiga Mode – Run it as A1200 with Classic Workbench 1.3 with extra Ram Card(Like my A1700), load games with Tiny Launcher using WHDLoad from HDF(Amiga Hard Drive File) or change it using The AMIGA Mode Menu in The Mode Changer..
 
 
-3. Linux Mode –  Turn the machine in to a Linux system, you can edit CJM files or edit D64 files in PCUAE with this so do not need to use a PC to do it, Eg: Enable Accurate Disk by editing the D64 File with _AD and change it name to Game_AD.d64 to load in it in USB Media Access in THEC64.
+3. (THEC64/THEA500) ATARI Mode - Load Atari 8Bit Machines(800/600XL/800XL/65XE/130XE) Load Atari 16bit Machines(520ST/1040ST/MEGA/TT/FALCON), change it using The ATARI Mode Menu in The Mode Changer.
+
+4.  Linux Mode(THEC64/THEA500)  –  Turn the machine in to a Linux system, you can edit CJM files or edit D64 files in PCUAE with this so do not need to use a PC to do it, Eg: Enable Accurate Disk by editing the D64 File with _AD and change it name to Game_AD.d64 to load in it in USB Media Access in THEC64.
 
 
-4. (THEC64)RA Mode – Run Retroarch and most of its Emulators.
-   (THEA500) Run Pandory(Customised version of Retroarch) on THEA500 and most of its Emulators.
+5. RA Mode(THEC64) – Run Retroarch 1.7.0 and most of its Emulators, not all work because of THEC64 Models Ram, thats only 256MB on its PCB.
+   Pandory A500(THEA500) - Customised version of Retroarch for THEA500 by Pandory Team and can run all Emulators, download it by using the PCUAE Menu and its download link.
 
 
-5. VICE Mode - 7 Classic Machines(PET, VIC20, C64, PLUS/4, C128, C64 DTV and Super C64) with VICE Menu options.
+6. VICE Mode(THEC64/THEA500) - 7 Classic Machines(PET/VIC20/C64/PLUS/4/C128/C64DTV and Super CPU C64(Slow)) with VICE Config Menu options.
+
+
+7. Amiga Games Selector(AGS) for THEA500, you can run it in PCUAE and download it by using the PCUAE Menu and its download link or its torrent download.
 
 
 
-Optional Modes - THEC64 ONLY
+Optional Modes
 ============================
-1. Gadget Mode - Connect to a PC and access the PCUAE USB stick and Export games from PCUAE Manager to PCUAE USB stick.
-2. Restore Toolkit – Backup or Flash the Full NAND CHIP(Where the firmware is stored) on the machines. This now works on both THEC64 Mini and Maxi FEL Modes, it needs PCUAE Firmware Mode enabled to work though.
-3. PCUAE Network Mode – Connect to the internet to load BBS boards in VICE Mode(PCUAE1.9.0+).
+1. Gadget Mode(THEC64 Models) - Connect to a PC and access the PCUAE USB stick and Export games from PCUAE Manager to PCUAE USB stick, this is not the Internet.
+
+
+2. Restore Toolkit(THEC64/THEA500 Models) – Backup or Flash the Full NAND CHIP(Where the firmware is stored) on the machines. This now works on both THEC64 Mini and Maxi FEL Modes, I need to do more work on this when I get the time, THEA500 FEL Mode needs adding to it.
+
+
+3. PCUAE Network Mode(THEC64 Models) – Connect to the internet to load BBS boards in VICE Mode(PCUAE1.9.0+).
 
 
 
-Gadget Mode has 2 sub modes - PCUAE ONLY
+Gadget Mode has 2 sub modes - THEC64 Models ONLY
 ========================================
-
-
 **USB Mode** to Import and Export Games from/to PCUAE Manager to the **PCUAE USB Stick** and **NAND Mode** for Backing up NANDB only as a image that the firmware is on.
 
 
@@ -331,16 +337,15 @@ Quick Start Guide
 ===================
 How to install PCUAE
 ============================
+You will need a PC with Windows 10/11 on it for everything to work properly.
 
-First, download PCUAE Manager from [here](https://1drv.ms/u/s!AsiWKsjhQ2jelNJtFoF1RSaRBwx5Iw?e=3s5Ja5).
-You install PCUAE Manager the same way you do with PCUAE, but pick a location on your PC not on the PCUAE USB Drive, it will install to the C: drive under `C:\Games\Project Carousel USB\PCUAE Manager` folder if you do not change it, once its installed click on its icon on the desktop to load PCUAE Manager.
-Once PCUAE Manager has opened then click on the PCUAE Tab and you will see `PCUAE Install to a USB drive`, click on that item.
-PCUAE Manager will then ask `if you want to download PCUAE`, click on `Yes Button` and it will start downloading the latest version, it will not take long, then it will ask `do you want to install PCUAE`, click on `Yes button` again to start the setup so you can install PCUAE.
-
-PCUAE releases are downloadable from GitHub ([here](https://github.com/CommodoreOS/PCUAE/releases) ) too if you do not want to download PCUAE Manager and download PCUAE manually.
+First, download PCUAE Manager from [here](https://github.com/CommodoreOS/PCUAE-Update/releases/download/pcuae-update/pcuae-pcuaem-2.6.0-setup.exe).
+You install PCUAE Manager the same way you do with PCUAE Menu, but pick a location on your PC not on the PCUAE USB Drive, C:/ Drive is recommended, it will install to the C:/ Drive under `C:\Games\Project Carousel USB\PCUAE Manager` folder if you do not change it, once its installed click on its icon on the desktop to load PCUAE Manager.
+Once PCUAE Manager has opened then click on the PCUAE Tab(or if a PCUAE update has come up then click on its `Yes Button` to download the `PCUAE Menu`) and you will see `PCUAE Install to a USB drive`, click on that item.
+PCUAE Manager will then ask `if you want to download PCUAE`, click on `Yes Button` and it will start downloading the PCUAE Menu, it will not take long, then it will ask `do you want to install PCUAE`, click on `Yes button` again to start the setup so you can install PCUAE Menu.
 
 
-PCUAE Manager notifies you if there is a new version of PCUAE when it becomes available on GitHub so thats kind of handy too... :).
+PCUAE Manager notifies you if there is a new version of PCUAE Menu when it becomes available on GitHub.
 
 
 Running PCUAE for the first Time

@@ -6,6 +6,15 @@ PCUAE WIKI
 
 ![PCUAE](https://camo.githubusercontent.com/0deed084f3b5c3dabf1d22d5a1aba801264722a2ce919cdde9b8e52ab14caf1f/68747470733a2f2f692e6962622e636f2f39596b486437662f5043552d416e6e69766572736172792d45646974696f6e2e6a7067)
 
+Original Name - On 14 April 2020 - `***Project Carousel USB***`
+
+On the 9th October 2020, renamed to - `***Project Carousel USB: Anniversary Edition***` on THEC64 Mini NTSC 2 year Anniversary.
+
+`Project` came from `Project Luna`, I was using `PL` on my `Sega Mega Drive Mini` at the time and it gave me the idea, and `Carousel USB` came from `Carousel USB Chooser` that Fabafox made for THEC64 that I later added to `PCUAE`
+
+And that's how `PCUAE` got its name... :) I always call it `PCUAE` now, its a lot easier... :)
+
+
 **What's New:**
 ===========================
 

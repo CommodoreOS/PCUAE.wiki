@@ -51,8 +51,6 @@ You install PCUAE Manager the same way you do with PCUAE, but pick a location on
 Once PCUAE Manager has opened then click on the PCUAE Tab and you will see `PCUAE Install to a USB drive`, click on that item.
 PCUAE Manager will then ask `if you want to download PCUAE`, click on `Yes Button` and it will start downloading the latest version, it will not take long, then it will ask `do you want to install PCUAE`, click on `Yes button` again to start the setup so you can install PCUAE Menu to the your C:/ Drive.
 
-PCUAE releases are downloadable from GitHub ([here](https://github.com/CommodoreOS/PCUAE/releases) ) too if you do not want to download PCUAE Manager and download PCUAE manually.
-
 PCUAE Manager notifies you if there is a new version of PCUAE when it becomes available on GitHub so thats kind of handy too... :).
 Please read this below...
 

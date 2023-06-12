@@ -76,8 +76,10 @@ THESE ARE EXAMPLE PICTURES AND PCUAE MENU COULD OF CHANGED AND HAVE DIFFERET OPT
 ![PCUAE MENU1](https://i.ibb.co/LnxJ1sf/Screenshot-2023-05-17-004927.jpg)
 ![PCUAE MENU2](https://i.ibb.co/znVBSyB/Screenshot-2023-05-17-005550.jpg)
 
+Just look at the PCUAE Menu and read it, the main options you will need is options 1 and 2, option 1 for installing QBittorrent, if you do not have a BitTorrent program on your PC already, if you do than no need to install QBittorrent, you need it to download `PCUAE All In One Installer Setup` file, if you want the Full version of PCUAE.
+Option 2 for downloading and installing PCUAE all mosdt all the exe files are downloaded by the PCUAE Menu, the only one that is not is PCUAE AIO, thats a torrent file.
 
-New site finally here... https://projectcarouselusb.eu I changed my mind about having a site, it needs one, downloads are availble there too and other goodies.. :) you have to register on the site to download files and have access to the site.
+New site finally here... https://projectcarouselusb.eu I changed my mind about having a site, it needs one, downloads are available there too and other goodies.. :) you have to register on the site to download files and have access to the site.
 
 
 Some of the files(EXE) look like they have a virus but its a false positive, antiviruses always says it has the same virus(Trojan:Script/Wacatac.H!ml) when it don't have one, it because it can see scripts in it and its getting confused, if it looked properly it would see the scripts are for Linux only not Windows.

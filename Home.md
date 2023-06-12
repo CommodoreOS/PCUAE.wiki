@@ -49,12 +49,44 @@ First, download PCUAE Manager from [here](https://1drv.ms/u/s!AsiWKsjhQ2jelNJtFo
 You install PCUAE Manager the same way you do with PCUAE, but pick a location on your PC not on the PCUAE USB Drive, it will install to the C: drive under `C:\Games\Project Carousel USB\PCUAE Manager` folder if you do not change it, once its installed click on its icon on the desktop to load PCUAE Manager.
 
 Once PCUAE Manager has opened then click on the PCUAE Tab and you will see `PCUAE Install to a USB drive`, click on that item.
-PCUAE Manager will then ask `if you want to download PCUAE`, click on `Yes Button` and it will start downloading the latest version, it will not take long, then it will ask `do you want to install PCUAE`, click on `Yes button` again to start the setup so you can install PCUAE.
+PCUAE Manager will then ask `if you want to download PCUAE`, click on `Yes Button` and it will start downloading the latest version, it will not take long, then it will ask `do you want to install PCUAE`, click on `Yes button` again to start the setup so you can install PCUAE Menu to the your C:/ Drive.
 
 PCUAE releases are downloadable from GitHub ([here](https://github.com/CommodoreOS/PCUAE/releases) ) too if you do not want to download PCUAE Manager and download PCUAE manually.
 
 PCUAE Manager notifies you if there is a new version of PCUAE when it becomes available on GitHub so thats kind of handy too... :).
+Please read this below...
 
+IMPORTANT
+==========
+
+About PCUAE Menu that is run from PCUAE Manger
+============================
+To update the Menu, run PCUAE Manager again or will try and update itself now when you run it, if there is any new version of the PCUAE Menu that needs to be download in PCUAE Manager it will say there is a new version of PCUAE available, but only if something has changed that can be change in a updte inside the PCUAE Menu.
+You might need to disable your Antivirus while running this because it might delete the pcuae-update.exe file inside the PCUAE-MAIN_AIO-3.1.0-RC5-DOWNLOADER.exe so when it gets installed on to the C: Drive, just disable it when you start PCUAE Manager and once you started to download the PCUAE you want to download then enable it again, you only need to disable the monitoring part of the Antivirus so it don't remove any files, Defender on Windows removes it and you have to restore it again, it a false positive so has no virus in it.
+
+INSTALL PCUAE MENU FROM PCUAE MANAGER TO YOUR C:/ DRIVE, THIS IS NOT PCUAE INSTALL.
+
+THIS IS PCUAE MENU SO YOU CAN DOWNLOAD DIFFERENT VERSIONS OF PCUAE, THIS WAS THE ONLY WAY I COULD DO IT.
+
+IT WILL AUTOLOAD THE MENU WHEN YOU HAVE INSTALLED IT TO THE C:/ DRIVE IN WINDOWS.
+
+MICROSOFT WINDOWS 10/11 RECOMMENDED CAUSE THE PCUAE MENU USES POWERSHELL TO DOWNLOAD PCUAE INSTALLERS.
+
+THESE ARE EXAMPLE PICTURES AND PCUAE MENU COULD OF CHANGED AND HAVE DIFFERET OPTIONS IN IT.
+![PCUAE MENU1](https://i.ibb.co/LnxJ1sf/Screenshot-2023-05-17-004927.jpg)
+![PCUAE MENU2](https://i.ibb.co/znVBSyB/Screenshot-2023-05-17-005550.jpg)
+
+
+New site finally here... https://projectcarouselusb.eu I changed my mind about having a site, it needs one, downloads are availble there too and other goodies.. :) you have to register on the site to download files and have access to the site.
+
+
+Showing the file has a virus but a false positive, anitviuses allways says it has the same virus(Trojan:Script/Wacatac.H!ml) when it don't have one, it because it can see scripts in it and its getting confused, if it looked properly it would see the scripts are for Linux only not Windows.
+![PCUAE VIRUS NOT](https://i.ibb.co/72PWzd7/Screenshot-2023-05-17-215743.jpg)
+
+There is now nothing in PCUAE that not allowed to be in it, all software like `Amiga Games Selector` and `Pandory for THEA500` is not included but you can download them in the PCUAE Menu using there download links, you have to add them yourself to `THEA500-USB-MENU folder`, thats really easy to do, `you just unpack there .ZIP file` to the `THEA500-USB-MENU folder` once they have been downloaded via the `PCUAE Menu` and they are then installed.
+
+
+`AMiNIMiga` has now been completely removed, I decided to remove it completely when `Amiga Workbench 3.1` was removed from THEA500 version, because you need the `Workbench 3.1 disks` now to run it and it can not be set up to run normally like a `Workbench`, `Cloanto` proberly asked him to remove it, its proberly on to many systems thats why, I think it would of been different of it was only on THEA500 only.
 
 Running PCUAE for the first Time on THEC64 Models or THEA500
 =============================================================

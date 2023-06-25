@@ -69,7 +69,7 @@ IMPORTANT
 
 About PCUAE Menu that is run from PCUAE Manger
 ============================
-To update the Menu, run PCUAE Manager again or will try and update itself now when you run it, if there is any new version of the PCUAE Menu that needs to be download in PCUAE Manager it will say there is a new version of PCUAE available, but only if something has changed that can be change in a updte inside the PCUAE Menu.
+To update the Menu, run PCUAE Manager again or will try and update itself now when you run it, if there is any new version of the PCUAE Menu that needs to be download in PCUAE Manager it will say there is a new version of PCUAE available, but only if something has changed that can not be change in a  inside the PCUAE Menu.
 You might need to disable your Antivirus while running this because it might delete the pcuae-update.exe file inside the PCUAE-MAIN_AIO-3.1.0-RC5-DOWNLOADER.exe so when it gets installed on to the C: Drive, just disable it when you start PCUAE Manager and once you started to download the PCUAE you want to download then enable it again, you only need to disable the monitoring part of the Antivirus so it don't remove any files, Defender on Windows removes it and you have to restore it again, it a false positive so has no virus in it.
 
 INSTALL PCUAE MENU FROM PCUAE MANAGER TO YOUR C:/ DRIVE, THIS IS NOT PCUAE INSTALL.

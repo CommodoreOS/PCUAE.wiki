@@ -12,7 +12,7 @@ On the 9th October 2020, renamed to - `***Project Carousel USB: Anniversary Edit
 
 `Project` came from `Project Luna`, I was using `PL` on my `Sega Mega Drive Mini` at the time and it gave me the idea, and `Carousel USB` came from `Carousel USB Chooser` that Fabafox made for THEC64 that I later added to `PCUAE`
 
-And that's how `PCUAE` got its name... :) I always call it `PCUAE` now, its a lot easier... :)
+And that's how `PCUAE` got its name... :) I always call it `PCUAE` now, its a lot easier... :) and PCUAE is not a name or word, its P.C.U.A.E so you say its letters only.
 
 
 **What's New:**

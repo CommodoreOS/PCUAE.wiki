@@ -18,6 +18,8 @@ And that's how `PCUAE` got its name... :) I always call it `PCUAE` now, its a lo
 **What's New:**
 ===========================
 
+PCUAE Network Mode has been updated now to included THEA500, so THEA500 now has internet access.... :)
+
 **You can enable Autoboot Mode using PCUAE Startup in Firmware v1.0.0 or Firmware v1.1.1 now, all good... :).**
 
 Installing PCUAE on THEA500 Mini... Here... https://thec64community.online/thread/1399/running-pcuae-thea500-mini-updated
@@ -843,7 +845,7 @@ generates, change the GUID number (if different) to the one
 given by option 10, put the line in the gamecontrolerdb.txt
 echo ” and remove any other lines with the same GUID number.
 
-13.How to use PCUAE Network Mode
+13.How to use PCUAE Network Mode on THEC64 Mini, THEC64, THEVIC20.
 ==================================
 This allows you to use the internet on your THEC64MINI, THEC64 Maxi and THEVIC20 by load up BBS Boards in VICE Mode and C64 Mode…. FINALLY… 🙂
 You will need a compatible Ethernet Adapter for this to work, the .ko files that are loaded in to the kernal when it recognises a compatible adapter are in `PCUAE USB:/Carousel_Games/Options/PCUAE_Network_Mode/Mini or Maxi/lib/modules/3.4.39` so you need to find a network Adapter that compatible with the ko files that are included with PCUAE Network Mode.
@@ -896,6 +898,41 @@ Link about ST2014 below, it's made by Alwyz, there is no manual for it, you just
 More tips soon.
 https://1200baud.wordpress.com/2014/05/17/striketerm-2014-final/
 
+
+13a.How to use PCUAE Network Mode on THEA500... Update... FINALLY… 🙂
+==================================
+PCUAE Network Mode has been updated now to included THEA500, so you can now use the internet on the machine like you can on THEC64 but it only works with one USB Ethernet Adapter, TP-Link UE300 Ethernet Adapter, I bought one and it cost me £16 from eBay(its £17 New), so if you look around you might get one cheaper, it will depended on who selling it, I think they were original made for Apple MacOS X because it white like there old Apple Notebooks so it goes with the colour of THEA500 Mini very well... :)
+
+Currys sell the TP-Link UE300... https://www.currys.co.uk/products/tplink-ue300-usb-3.0-to-gigabit-ethernet-universal-adapter-10148411.html
+
+From the TP-Link website, you can buy it from there too... https://www.tp-link.com/uk/home-networking/computer-accessory/ue300/
+
+You will need a TP-Link UE300 Ethernet Adapter because it use a RealTek 1853 chip(IC) in it that THEA500 kernel only supports, you can use a 1852 too because it the same type of IC.
+
+![TP-Link-UE300](https://i.ibb.co/RyDjgcf/20230730-141432.jpg)
+
+
+You plug it in into one of THEA500 USB ports, not the one next to the HDMI port, that for your PCUAE USB Drive or USB Hub(PCUAE USB Drive is then plugged into it, like mine), you can plug it into a USB Hub but it might need powering, when I tested it in mine it didn't work becauase its not powered so I did try, the adapter does not get enought power to fuction so its light might be on but its not getting the right amount of volts, I plug it into the 2nd USB Port on THEA500.
+
+Once you plugged the adapter in to THEA500 then Open `thea500-Internet-ip.txt` in the `PCUAE USB Drive:\Network-SSID` folder to add THEA500 IP Address and the Routers Gateway IP.
+
+**IMPOTANT** Edit `thea500-internet-ip.txt` with `Notepad++` ONLY, `its a Linux file`, if you edit it with `Notepad on Windows` it will turn it into a `Windows file` and the Internet will not work, so download and `install Notpad++` first before editing it, its here... https://notepad-plus-plus.org
+You need to add the ip address you want to use for THEA500 Mini so pick one thats free and not used by any other device on the network and looks the same so if you see a device using say: `192.168.0.10` and the last number `10` and `11` is free and is not used by any other device then you can use it so like: 192.168.0.11, thats how I would do it.
+Then add your Gateway ip, your routers IP, it needs this so THEA500 can connect to the internet.
+These instructions are in the `thea500-internet-ip.txt` file too as a reminder.
+Then run PCUAE and select Amiga Mode>AmigaSYS4 3.1 WinUAE Version then you be able to use `IBrowse 2.4`(`IBrowse 2.5` is included, its in the other2 Amiga Hard Drive on the Workbench screen, you can run it from there too or move it where you want it) and load webpages in it.
+
+And thats it... :) Internet on THEA500... :)
+
+Video is here of it working in IBrowse 2.4... https://www.youtube.com/watch?v=Nvx4wTqNels
+
+Added to AmigaSYS4 AmiSSL 4.5 so you can use https sites now, they now load ok not like in the video where they don't.
+
+PCUAE Network Mode is not enabled on the carousel because you can not use it on it, it only works on a Workbench Mode and AmigaSYS Mode is best because it uses a bigger Workbench screen: 1280x720, other Workbenches like: WB 1.3/3.1 use a 300x400 screen size so they are best of games only.
+
+Games do not work properly in AmigaSYS4, it has a shadowing after affect on the screen when a game is playing(probably Amiberry v3.3, I added AmigaSYS4 mainly for the Internet only in a future release of PCUAE.
+
+
 14.How to use the Modes
 ==========================
 
@@ -931,6 +968,33 @@ You can do this by looking in the autoconfig folder and look in the folders sdl2
 
 RA Mode uses sdl and Retroarch uses sdl2 so there are no contorllers/joysticks.cfgs files for sdl so you have to make them using the sdl2 or udev folders in autoconfig folder, RA Mode does not support sdl2 or udev, only sdl thats because thats what the carousel/firmware uses.
 
+
+PCUAE Network Mode has been updated now to included THEA500, so you can now use the internet on the machine like you can on THEC64 but it only works with one USB Ethernet Adater, TP-Link UE300 Ethernet Adapter, I bought one and it cost me £16 from eBay, so if you look around you might get one cheaper, I think they were original made for Apple MacOS X because it white like there old Apple Notbooks so it goes with the colour of THEA500 Mini very well... :)
+
+Currys sell the TP-Link UE300... https://www.currys.co.uk/products/tplink-ue300-usb-3.0-to-gigabit-ethernet-universal-adapter-10148411.html
+
+TP-Link website, you can buy it from there too... https://www.tp-link.com/uk/home-networking/computer-accessory/ue300/
+
+You will need a TP-Link UE300 Ethernet Adapter because it use a RealTek 1853 chip(IC) in it that THEA500 kernel only supports, you can use a 1852 too because it the same type of IC.
+
+![TP-Link-UE300](https://i.ibb.co/RyDjgcf/20230730-141432.jpg)
+
+
+You plug it in into one of THEA500 USB ports, not the one next to the HDMI port, that for your PCUAE USB Drive or USB Hub(PCUAE USB Drive is then plugged into it, like mine), you can plug it into a USB Hub but it might need powering, when I tested it in mine it didn't work becauase its not powered so I did try, the adapter does not get enought power to fuction so its light might be on but its not getting the right amount of volts, I plug it into the 2nd USB Port.
+
+Once you pluged the adapter in to THEA500 then Open `thea500-Internet-ip.txt` in the `PCUAE USB Drive:\Network-SSID` folder to add THEA500 IP Address and the Routers Gateway IP.
+
+**IMPOTANT** Edit `thea500-internet-ip.txt` with `Notepad++` ONLY, `its a Linux file`, if you edit it with `Notepad on Windows` it will turn it into a `Windows file` and the Internet will not work, so download and `install Notpad++` first before editing it, its here... https://notepad-plus-plus.org
+You need to add the ip address you want to use for THEA500 Mini so pick one thats free and not used by any other device on the network and looks the same.
+Then add your Gateway ip, your routers IP, it needs this so THEA500 can connect to the internet.
+These instructions are in the `thea500-internet-ip.txt` file too as a reminder.
+Then run PCUAE and select Amiga Mode>AmigaSYS4 3.1 WinUAE Version then pick `Resoluion UAE:1280x720 RGBA` then you be able to use `IBrowse 2.4`(`IBrowse 2.5` is included, its in the other2 Amiga Hard Drive on the Workbench, you can run it from there too or move it where you want it) and load webpages in it.
+
+And thats it... :) Internet on THEA500... :)
+
+Video is here of it working in IBrowse 2.4... https://www.youtube.com/watch?v=Nvx4wTqNels
+
+Added to AmigaSYS4 AmiSSL 4.5 so you can use https sites now, they now load ok.
 
 ATARI Mode
 ===========

@@ -64,30 +64,7 @@ Once PCUAE Manager has opened then click on the PCUAE Tab and you will see `PCUA
 PCUAE Manager will then ask `if you want to download PCUAE`, click on `Yes Button` and it will start downloading the latest version, it will not take long, then it will ask `do you want to install PCUAE`, click on `Yes button` again to start the setup so you can install PCUAE Menu to the your C:/ Drive.
 
 PCUAE Manager notifies you if there is a new version of PCUAE when it becomes available on GitHub so thats kind of handy too... :).
-Please read this below...
 
-IMPORTANT
-==========
-
-About PCUAE Menu that is run from PCUAE Manger
-============================
-To update the Menu, run PCUAE Manager again or will try and update itself now when you run it, if there is any new version of the PCUAE Menu that needs to be download in PCUAE Manager it will say there is a new version of PCUAE available, but only if something has changed that can not be change in a  inside the PCUAE Menu.
-You might need to disable your Antivirus while running this because it might delete the pcuae-update.exe file inside the PCUAE-MAIN_AIO-3.1.0-RC5-DOWNLOADER.exe so when it gets installed on to the C: Drive, just disable it when you start PCUAE Manager and once you started to download the PCUAE you want to download then enable it again, you only need to disable the monitoring part of the Antivirus so it don't remove any files, Defender on Windows removes it and you have to restore it again, it a false positive so has no virus in it.
-
-INSTALL PCUAE MENU FROM PCUAE MANAGER TO YOUR C:/ DRIVE, THIS IS NOT PCUAE INSTALL.
-
-THIS IS PCUAE MENU SO YOU CAN DOWNLOAD DIFFERENT VERSIONS OF PCUAE, THIS WAS THE ONLY WAY I COULD DO IT.
-
-IT WILL AUTOLOAD THE MENU WHEN YOU HAVE INSTALLED IT TO THE C:/ DRIVE IN WINDOWS.
-
-MICROSOFT WINDOWS 10/11 RECOMMENDED CAUSE THE PCUAE MENU USES POWERSHELL TO DOWNLOAD PCUAE INSTALLERS.
-
-THESE ARE EXAMPLE PICTURES AND PCUAE MENU COULD OF CHANGED AND HAVE DIFFERET OPTIONS IN IT.
-![PCUAE MENU1](https://i.ibb.co/LnxJ1sf/Screenshot-2023-05-17-004927.jpg)
-![PCUAE MENU2](https://i.ibb.co/znVBSyB/Screenshot-2023-05-17-005550.jpg)
-
-Just look at the PCUAE Menu and read it, the main options you will need is options 1 and 2, option 1 for installing QBittorrent, if you do not have a BitTorrent program on your PC already, if you do than no need to install QBittorrent, you need it to download `PCUAE All In One Installer Setup` file, if you want the Full version of PCUAE.
-Option 2 for downloading and installing PCUAE all mosdt all the exe files are downloaded by the PCUAE Menu, the only one that is not is PCUAE AIO, thats a torrent file.
 
 New site finally here... https://projectcarouselusb.eu I changed my mind about having a site, it needs one, downloads are available there too and other goodies.. :) you have to register on the site to download files and have access to the site.
 
@@ -130,7 +107,7 @@ Now Highlight the `Yes or No buttons` on the screen by pressing the `Right Fire 
 
 5. Plug USB Stick back in THEA500 Mini and turn it on and wait for PCUAE to boot up, it will take about 40 seconds to load up.
 
-6. You can now run mods from `THEC64-USB-MENU folder`, so you can now copy Pandory there now and AMiNImga too, copy its files to the AMiNImga folder and then run them in the Carousel Media Menu. 
+6. You can now run mods from `THEA500-USB-MENU folder`, so you can now copy Pandory there now then run them in the Carousel Media Menu. 
 
 7. You can still run them from start up too by The Mode Changer, hold down Menu button and X button together for 2 seconds or until screen goes black, when the menu comes up pick RA 
 Mode(Pandory Mode) you installed and wait for it to load it and it will load ever time you run THEA500 Mini until you change the mode if you have the PCUAEUSB plunged in.

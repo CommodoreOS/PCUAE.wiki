@@ -21,18 +21,16 @@ Updated 08/08/2023
 
 PCUAE Network Mode has been updated now to included THEA500, so THEA500 now has internet access.... :)
 
-**You can enable Autoboot Mode using PCUAE Startup in Firmware v1.0.0 or Firmware v1.1.1 now, all good... :).**
+**You can enable Autoboot Mode using PCUAE Startup in Firmware v1.0.0 or Firmware v1.1.1 now, it will automatically install it now... :).**
 
 Installing PCUAE on THEA500 Mini... Here... https://thec64community.online/thread/1399/running-pcuae-thea500-mini-updated
 
 And for THEC64 Mini, THEC64 and THEVIC20... PCUAE Manager Here... 
 https://thec64community.online/thread/603/pcuae-manager
 
-**Soon PCUAE will not work without PCUAE Autoboot Mode been activated, Why?... cause all of its main features use it, like Modes and that, you really can't do anything in PCUAE without it anyway so do not see the point of users not using it now(I use it all the time but I am not you... :) and yes I do use PCUAE... :) on THEVIC20 and THEA500 Mini), you will still have a Yes/No choice but if you pick No then _THEC64/A500 will turn off/shut down and it will not go any further until you activate it, I could easily do it so it does by itself(activates Autoboot Mode automatically, I know how to do that from when I added it but I didn't add it) but no, thats the wrong choice, some might not be happy with this decision but its the best way forward, I think.**
-
 
 **ADF and CD32 Modes added to THEA500, so you can now get PCUAE to boot into ADF or CD32 Modes to load ADF or CD image files from bootup, you can enable them in The Carousel Version Changer.**
-**They take about 30 seconds to load too, I will be changing the way Modes boot up so they all load up in about 30 seconds, including PCUAE(TheCarousel) Mode.**
+**They take about 30 seconds to load too, I will be changing the way Modes boot up so they all load up in about 30 seconds, I hope... :), including PCUAE(TheCarousel) Mode.**
 
 
 **AGS 500 Mode - Load up THEA500 Games Selector by Paul Vince, you can enable it in The Carousel Version Changer so it loads it up every startup, you will have to add the HDD files for it, if you want to use it, info in its mode folder in modes on how too, its files are not included.**

@@ -946,37 +946,6 @@ You can do this by looking in the autoconfig folder and look in the folders sdl2
 RA Mode uses sdl and Retroarch uses sdl2 so there are no contorllers/joysticks.cfgs files for sdl so you have to make them using the sdl2 or udev folders in autoconfig folder, RA Mode does not support sdl2 or udev, only sdl thats because thats what the carousel/firmware uses.
 
 
-PCUAE Network Mode has been updated now to included THEA500, so you can now use the internet on the machine like you can on THEC64 but it only works with one USB Ethernet Adater, TP-Link UE300 Ethernet Adapter, I bought one and it cost me £16 from eBay, so if you look around you might get one cheaper, I think they were original made for Apple MacOS X because it white like there old Apple Notbooks so it goes with the colour of THEA500 Mini very well... :)
-
-Currys sell the TP-Link UE300... https://www.currys.co.uk/products/tplink-ue300-usb-3.0-to-gigabit-ethernet-universal-adapter-10148411.html
-
-TP-Link website, you can buy it from there too... https://www.tp-link.com/uk/home-networking/computer-accessory/ue300/
-
-You will need a TP-Link UE300 Ethernet Adapter because it use a RealTek 1853 chip(IC) in it that THEA500 kernel only supports, you can use a 1852 too because it the same type of IC.
-
-![TP-Link-UE300](https://i.ibb.co/RyDjgcf/20230730-141432.jpg)
-
-
-You plug it in into one of THEA500 USB ports, not the one next to the HDMI port, that for your PCUAE USB Drive or USB Hub(PCUAE USB Drive is then plugged into it, like mine), you can plug it into a USB Hub but it might need powering, when I tested it in mine it didn't work becauase its not powered so I did try, the adapter does not get enought power to fuction so its light might be on but its not getting the right amount of volts, I plug it into the 2nd USB Port.
-
-Once you pluged the adapter in to THEA500 then Open `thea500-Internet-ip.txt` in the `PCUAE USB Drive:\Network-SSID` folder to add THEA500 IP Address and the Routers Gateway IP.
-
-**IMPOTANT** Edit `thea500-internet-ip.txt` with `Notepad++` ONLY, `its a Linux file`, if you edit it with `Notepad on Windows` it will turn it into a `Windows file` and the Internet will not work, so download and `install Notpad++` first before editing it, its here... https://notepad-plus-plus.org
-You need to add the ip address you want to use for THEA500 Mini so pick one thats free and not used by any other device on the network and looks the same.
-Then add your Gateway ip, your routers IP, it needs this so THEA500 can connect to the internet.
-These instructions are in the `thea500-internet-ip.txt` file too as a reminder.
-Then run PCUAE and select Amiga Mode>AmigaSYS4 3.1 WinUAE Version then pick `Resoluion UAE:1280x720 RGBA` then you be able to use `IBrowse 2.4`(`IBrowse 2.5` is included, its in the other2 Amiga Hard Drive on the Workbench, you can run it from there too or move it where you want it) and load webpages in it.
-
-And thats it... :) Internet on THEA500... :)
-
-Video is here of it working in IBrowse 2.4... https://www.youtube.com/watch?v=Nvx4wTqNels
-
-Added to AmigaSYS4 AmiSSL 4.5 so you can use https sites now, they now load ok.
-
-ATARI Mode
-===========
-
-
 Workbench 1.3 not validated
 ============================
 
@@ -984,8 +953,8 @@ Workbench 1.3 not validated
 If you get on the screen `Workbench 1.3 not validated` and Classic Workbench 1.3 will not load if you press Retry button and is stuck on its gray Amiga screen then boot the `Boot-cwb1.3.hdf` image file in WinUAE and you will see the `HD` on the bottom bar in BOLD meaning its loading from the HDF image, Wait for it to change from BOLD to normal `HD`, once it has then click on Retry button and then it should load Classic Workbench 1.3, now close WinUAE and then put the USB Drive back into the machine and it should load it ok now.
 
 
-Make sure Autoboot is activated or this mode will not load.
-===========================================================
+ATARI Mode
+===========
 
 
 From PCUAE Mode – To activate Atari Mode use the Mode Changer Menu (CTRL-F5) Once Donkey Kong (Atari800 emulator) is loaded, you can switch emulators by pressing CTRL+1 for Atari800 emulator, CTRL +2 for Atari ++ Emulator and CTRL +3 for Atari 5200 Emulator, it will load that Emulator.
@@ -999,6 +968,7 @@ Load a game into Atari800 Emulator
 Open Menu – using F1 key then select Run Atari Program and press RETURN to load a game from extragames / Atari_Games folder on the USB stick open, go to one of the folders you want to load from (folders Cartridges, Disks or Tapes) to get out of a menu item press TAB or Restore key, after doing that you need to go to (use the CRSR Up and Down key) down currently only works becauseTHEC64 has only two cursor keys, Down and Right cursor keys on the CRSR keys but you can also use a USB keyboard) Cartridge Manager (to navigate to an item in the menu, you can press the first letter on the keyboard which it starts with, so if you press C on the keyboard, Cartridge Manager highlighted and just hit return to open that item) and remove the Donkey Kong cartridge by tapping highlight it and press the INST DEL key to delete it, use the Tab or Restore key to get out and open the menu close and now the game you selected will run.
 I managed to update the mapping on the F keys so that they are now… F1 = Menu key, F3 = Option key, F5 Selection key, F7 = Start button
 
+
 Loading a game in Atari++ Emulator
 ===================================
 You can use the THEC64 joystick to scroll through the Atari ++ menu move, to make it work, press fire once and move then right and then left with the joystick and you should see the small mouse arrow should go to the next item in the menu, you can also plug in a USB mouse and use that instead
@@ -1010,17 +980,14 @@ For disk image – Select disk drive and make sure it is enabled by pressing Ena
 Atari_Games / Disk, then click on Preferences – Cold Start,
 Exit menu and continue
 
+
 Loading Atari 5200 Emulator
 =============================
 Its basically the same as the Atari800 Emulator, Open Menu – using F1 key then select Run Atari Program and press RETURN to load a game from extragames / Atari_Games folder on the USB stick open, go to one of the folders you want to load from Cartridge, if you just load the Bios screen it will crash, but you can still load a game and then reset it.
 
 
-
 RA Mode
 ==========
-Make sure Autoboot is activated or this mode will not load.
-============================================================
-
 
 These keys work on RA Mode.
 ============================================================
@@ -1040,7 +1007,8 @@ To load a emulator select Load Core and then Load Content to load a game you wan
 RA 1.7.0 runs better then RA 1.9.6 cause it uses less ram then RA 1.9.6 does but does depend on how big the core is too.
 You can at the moment only use the virtual keyboard and mouse, I hope to fix it sometime now I have got them working in Amiga Mode.
 
-How To Add Your Own Controller/Joystick to RA Mode
+
+How To Add Your Own Controller/Joystick to RA Mode on THEC64 Modes
 ============================================================
 
 The controller/joystick .cfg files need to be put into the autoconfig folder in RA Mode’s two Retroarch folders under the autoconfig\sdl folder.
@@ -1050,9 +1018,7 @@ USB:\Carousel_Games\Options\RA_Mode\retroarch1.9.6\retroarch\autoconfig\sdl
 You can do this by looking in the autoconfig folder and look in the folders sdl2, udev and then editing the cfg files in there for your joystick/controller, you need to look at the first line in the .cfg file that says input_driver = “sdl2”, input_driver = “udev” changing it to input_driver = “sdl” and then puting it into the sdl folder in the autoconfig folder, this is how Retroarch reads its controllers/joysticks
 then RA Mode should see your joystick/controller.
 
-
-RA Mode uses sdl and Retroarch uses sdl2 so there are no contorllers/joysticks.cfgs files for sdl so you have to make them using the sdl2 or udev folders in autoconfig folder, RA Mode does not support sdl2 or udev, only sdl thats because thats what the carousel/firmware uses.
-
+RA Mode's RA 1.7.0 uses sdl1 and newer versions of Retroarch uses sdl2 so there are no controllers/joysticks.cfgs files for sdl1 so you have to make them using the sdl2 or udev folders in autoconfig folder, RA Mode does not support sdl2 or udev, only sdl1 on THEC64 Models thats because thats what the carousel/firmware uses.
 
 
 VICE Mode

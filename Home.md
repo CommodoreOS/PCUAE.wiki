@@ -1,4 +1,4 @@
-PCUAE WIKI
+PCUAE WIKI Updated 08/08/2023
 ===========
 
 
@@ -14,7 +14,6 @@ On the 9th October 2020, renamed to - `***Project Carousel USB: Anniversary Edit
 
 And that's how `PCUAE` got its name... :) I always call it `PCUAE` now, its a lot easier... :) and PCUAE is not a name or word, it is its name abbreviated so say P.C.U.A.E so you say its letters only (P)roject (C)arousel (U)SB: (A)nniversary (E)dition.
 
-Updated 08/08/2023
 
 **What's New:**
 ===========================

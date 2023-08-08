@@ -19,7 +19,7 @@ Updated 08/08/2023
 **What's New:**
 ===========================
 
-PCUAE Network Mode has been updated now to included THEA500, so THEA500 now has internet access.... :)
+PCUAE Network Mode has been updated now to included THEA500, so THEA500 now has internet access.... :) go to section 13a for more info.
 
 **You can enable Autoboot Mode using PCUAE Startup in Firmware v1.0.0 or Firmware v1.1.1 now, it will automatically install it now... :).**
 

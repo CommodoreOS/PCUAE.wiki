@@ -50,6 +50,24 @@ I added this so you can still load the 25 games on the carousel.**
 1.Quick Start Guide
 ===================
 
+If you get a `Cannot read USB stick` in `File Loader` when you press left fire button on the `USB Icon` on THEC64 Mini, THEC64, THEVIC20.
+======
+
+Do not worry about it... Just select and press `left fire button` on the `Game Slot image`, its will show `Games Favorties 1, C64 Games, VIC20 Games` where it says what gamelist your on(its selected when you start the carousel) and it will load into `Classic Mode`(`C64 Basic` or `VIC20 Basic`) then press `Menu button` on `THEC64joystick` on the `Basic screen` and select `Media access` and press `Left fire button` and your `USB stick/drive` content will apear on the screen, you should use this anyway, it has more options in it like `disk swaping`, RGL should link the `USB Icon` on the `carousel` to `Media Accsess` anyway now becuase all models use it, you do not need `two USB file loaders`, only need one... `Media access`.
+
+On TheCarousel - Press on `left fire button` on `Game Slot image`...
+
+![Game Slot image](https://i.ibb.co/hDBHB5X/Screenshot-2023-08-09-153743.jpg)
+
+On Classic Mode - then press `Menu button` on `THEC64joystick` on the `Basic screen` and select `Media Access`...
+
+![Classic Mode](https://i.ibb.co/5jqSzrk/Screenshot-2023-08-09-153838.jpg)
+
+Media Access - `USB stick/drive` content will apear on the screen... :).. BINGO.
+
+![Media Accsess](https://i.ibb.co/YZx66Wp/Screenshot-2023-08-09-153911.jpg)
+
+
 How to install PCUAE
 ============================
 Make sure that the USB Drive you pick is formatted in Fat32 and in MBR(do not use GPT it will not work) , You can use a 8, 16, 32, 64 and 128GB USB Drive with THEC64 models and THEA500 and PCUAE should be OK to install on them too, I use a 64GB SD card with mine.
@@ -84,10 +102,10 @@ Running PCUAE for the first Time on THEC64 Models or THEA500
 Make sure the carousel from the firmware has loaded and PCUAE USB stick is in one of the USB ports on the machine and you can see the USB Icon on the screen.
 
 **On THE64 Mini/THEC64/THEVIC20:**
-1. Highlight `Spanner` Icon(Device Settings) then press Left Fire then Highlight `System Information` then press Left Fire again, you will see a `Fake Update` in there called `theC64-9_9_90.bin`.
+1. Select `Spanner` Icon(Device Settings) then press Left Fire then select `System Information` then press Left Fire again, you will see a `Fake Update` in there called `theC64-9_9_90.bin`.
 
 
-2. Now Highlight `Apply Button` and then press Left Fire again, PCUAE will start and you will see a black screen for about 5 or 10 seconds and you should see `Loading PCUAE, Please Read...` on the screen and it should checking if the autoboot startup script is installed and if it is, it will update it automatically, if its not installed then the Autoboot Mode Screen will appear so you can activate Autoboot Mode to install it.
+2. Now select `Apply Button` and then press Left Fire again, PCUAE will start and you will see a black screen for about 5 or 10 seconds and you should see `Loading PCUAE, Please Read...` on the screen and it should checking if the autoboot startup script is installed and if it is, it will update it automatically, if its not installed then the Autoboot Mode Screen will appear so you can activate Autoboot Mode to install it.
 
 Now Highlight the `Yes or No buttons` on the screen by pressing the `Right Fire button` to `select Yes or No`, you can switch between them with the `Right Fire Button`, if you select `Yes` then select `yes` again after it to active Autoboot then it will activate Autoboot and copy the `Autoboot Start-up Script` to the firmware then PCUAE will be able to boot by itself, if you pick `No` then it will go back to the firmware carousel, if you install Autoboot Mode then it tell you its completed it and then should reboot the THEC64 and autoboot into PCUAE and thats it.
 

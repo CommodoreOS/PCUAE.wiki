@@ -95,6 +95,14 @@ There is now nothing in PCUAE that not allowed to be in it, all software like `A
 
 `AMiNIMiga` has now been completely removed, I decided to remove it completely when `Amiga Workbench 3.1` was removed from THEA500 version, because you need the `Workbench 3.1 disks` now to run it and it can not be set up to run normally like a `Workbench`, `Cloanto` probably asked him to remove it, its probably on to many systems thats why, I think it would of been different of it was only on THEA500 only, this is what happens when something become popular and Cloanto hear about it, this is the problem with older version of Workbench, they should be free to use in non payed products now but `AMiNIMiga` does get donations for it so like a payed product, that properly why not Workbench now, PCUAE Does not get donations now.
 
+
+How to Uninstall PCUAE
+=======================
+
+
+You need to run PCUAE Mode then Run The Mode Changer Menu(CTRL-F3 or Menu+Right Triangle Button on THEC64 Joystick or Menu+X on THEGampad, then select Option 1 then select option 4 then select Yes to Remove Autoboot Start up Script and anything else it needs too, then wait and let it do its thing and then PCUAE will be Uninstalled at the end of it, it will not take long to complete.
+
+
 Running PCUAE for the first Time on THEC64 Models or THEA500
 =============================================================
 

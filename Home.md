@@ -128,22 +128,17 @@ Now Highlight the `Yes or No buttons` on the screen by pressing the `Right Fire 
 3. It should take about 40 seconds for PCUAE to boot up and show the first carousel, it will boot into 1.6.1 but in PCUAE Mode but only if you have exported Favorites 1(PCUAE ONLY), it only needs Favorites 1 Gamelist View to load into PCUAE Mode if its not included then TheCarousel Firmware will load.
 
 **On THEA500 Mini:**
-1. Run `PCUAAE_StartUp(Firmware_v1.0.0).LHA` if your on Firmware v1.0.0 thats in the PCUAE_Startup Folder in the USB Media Access Menu.
+1. Run `PCUAAE_StartUp(Firmware_v1.0.0).LHA` if your on Firmware v1.0.0 thats in the `PCUAE_Startup_A500` Folder in the USB Media Access Menu.
 
-2. Activate Autoboot Mode, it will ask you if you want to when you start PCUAE from PCUAAE Startup LHA.
+2. it will now Activate Autoboot Mode and copy its Autoboot Startup Script.
 
-3. Once its finished activating Autoboot Mode, it will then continue to reboot THEA500 but you might need to unplug the power cable out and plug it back in cause it can get stuck(its to do with built-in Amiberry).
+3. Once its finished activating Autoboot Mode, it will then continue to reboot THEA500 but you might need to unplug the power cable and plug it back in cause it can get stuck(its to do with built-in Amiberry).
 
-4. Turn off THEA500 and install Pandory by copying its files to PCUAEUSB://THEC64-USB-MENU folder.
+7. You can now run mods from `THEA500-USB-MENU folder`, so you can now copy `A A500 mod` there now then run them in the Carousel USB Media Access Menu. 
 
-5. Plug USB Stick back in THEA500 Mini and turn it on and wait for PCUAE to boot up, it will take about 40 seconds to load up.
+7. You can run Modes from start up too by using The Mode Changer, hold down Menu button and X button together for 2 seconds or until screen goes black, when the menu comes up pick a mode, the Mode you installed and wait for it to load it and it will load ever time you run THEA500 Mini until you change the mode if you have the PCUAEUSB plunged in.
 
-6. You can now run mods from `THEA500-USB-MENU folder`, so you can now copy Pandory there now then run them in the Carousel Media Menu. 
-
-7. You can still run them from start up too by The Mode Changer, hold down Menu button and X button together for 2 seconds or until screen goes black, when the menu comes up pick RA 
-Mode(Pandory Mode) you installed and wait for it to load it and it will load ever time you run THEA500 Mini until you change the mode if you have the PCUAEUSB plunged in.
-
-8. Your done... :) if you want to run another Mode just do the same but install and pick a different Mode, the modes are on GitHub too, download them from PCUAE Release, link https://github.com/CommodoreOS/PCUAE/releases.
+8. Your done... :) if you want to run another Mode just do the same but install and pick a different Mode, the modes are on GitHub too, download them from PCUAE Release, link https://github.com/CommodoreOS/PCUAE/releases or on the Website - https://projectcarouselusb.eu/ modes for the A500 are on there.
 
 TIP: If at any time you need to update the `Autoboot Startup Script` then just run the `Fake Update` again or `PCUAE Startup from Media Menu`.
 
@@ -151,7 +146,7 @@ TIP: If at any time you need to update the `Autoboot Startup Script` then just r
 How to Install a Mode Pack in PCUAE
 ======================================
 
-To install a Mode Pack, its very easy, you download them from PCUAE Manager or from GitHub and then install them to the PCUAE USB drive.
+To install a Mode Pack, its very easy, you download them from PCUAE Manager or from on the Website - https://projectcarouselusb.eu/ and then install them to the PCUAE USB Drive.
 
 If you want to add the Modes Packs then install them the same way as How to install PCUAE, Click on `PCUAE Tab` then click on `Mode Packs` then click on `Install Amiga Mode`, `Install Atari Mode`, `Install Linux Mode` or `Install Vice Mode`.
 It will ask if you want to download them, Click on Yes Button and PCUAE Manager will download them, and then click on Yes Button again to start the Install to install them to the PCUAEUSB/PCUAAEUSB Drive.

@@ -100,7 +100,14 @@ How to Uninstall PCUAE
 =======================
 
 
-You need to run PCUAE Mode then Run The Mode Changer Menu(CTRL-F3 or Menu+Right Triangle Button on THEC64 Joystick or Menu+X on THEGampad, then select Option 1 then select option 4 then select Yes to Remove Autoboot Start up Script and anything else it needs too, then wait and let it do its thing and then PCUAE will be Uninstalled at the end of it, it will not take long to complete.
+1. You need to run PCUAE Mode 
+2. Then load The Mode Changer Menu -CTRL-F3 or Menu+Right Triangle Button on THEC64 Joystick or Menu+X on THEGampad.
+3. Then Select Option 1.
+4. Then Select option 4.
+5. Then select Yes to Remove Autoboot Start up Script and anything else it needs too.
+6. Then just wait and let it do its thing and.
+7. Then PCUAE will be uninstalled at the end of it, it will not take that long to complete.
+8. Done... :) .
 
 
 Running PCUAE for the first Time on THEC64 Models or THEA500

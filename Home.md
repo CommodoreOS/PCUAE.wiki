@@ -5,6 +5,11 @@ Updated 06/10/2023
 **------------------------------------------------------------------------------------------------------------------------------------------**
 
 ![PCUAE](https://camo.githubusercontent.com/0deed084f3b5c3dabf1d22d5a1aba801264722a2ce919cdde9b8e52ab14caf1f/68747470733a2f2f692e6962622e636f2f39596b486437662f5043552d416e6e69766572736172792d45646974696f6e2e6a7067)
+PCUAE is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+PCUAE is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with PCUAE. If not, see [www.gnu.org/licenses/](http://redirect.viglink.com/?key=71fe2139a887ad501313cd8cce3053c5&subId=6934309&u=https%3A//www.gnu.org/licenses/)
 
 Original Name - On 14 April 2020 - `***Project Carousel USB***`
 

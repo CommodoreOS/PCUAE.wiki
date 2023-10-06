@@ -72,12 +72,12 @@ How to install PCUAE
 ============================
 Make sure that the USB Drive you pick is formatted in Fat32 and in MBR(do not use GPT it will not work) , You can use a 8, 16, 32, 64 and 128GB USB Drive with THEC64 models and THEA500 and PCUAE should be OK to install on them too, I use a 64GB SD card with mine.
 
-First, download PCUAE Manager from [here](https://github.com/CommodoreOS/PCUAE-Update/releases/download/pcuae-update/pcuae-manager-2.10.2-setup.exe) New Updated Version 2.10.2.
+First, download PCUAE Manager from [here](https://github.com/CommodoreOS/PCUAE-Update/releases/download/pcuae-update/pcuae-manager-3.3.1-setup.exe) New Updated Version.
 
 You install PCUAE Manager the same way you do with PCUAE, but pick a location on your PC not on the PCUAE USB Drive, it will install to the C: drive under `C:\Games\PCUAE\PCUAE-Manager` folder if you do not change it, once its installed click on its icon on the desktop to load PCUAE Manager.
 
 Once PCUAE Manager has opened then click on the PCUAE Tab and you will see `PCUAE Install to a USB drive`, click on that item.
-PCUAE Manager will then ask `if you want to download PCUAE`, click on `Yes Button` and it will start downloading the latest version, it will not take long, then it will ask `do you want to install PCUAE`, click on `Yes button` again to start the setup so you can install PCUAE Menu to the your C:/ Drive.
+PCUAE Manager will then ask `if you want to download PCUAE`, click on `Yes Button` and it will start downloading the latest version, it will not take long, then it will ask `do you want to install PCUAE`, click on `Yes button` again to start the setup so you can install PCUAE to the your USB Drive.
 
 PCUAE Manager notifies you if there is a new version of PCUAE when it becomes available on GitHub so thats kind of handy too... :).
 
@@ -120,12 +120,10 @@ Make sure the carousel from the firmware has loaded and PCUAE USB stick is in on
 1. Select `Spanner` Icon(Device Settings) then press Left Fire then select `System Information` then press Left Fire again, you will see a `Fake Update` in there called `theC64-9_9_90.bin`.
 
 
-2. Now select `Apply Button` and then press Left Fire again, PCUAE will start and you will see a black screen for about 5 or 10 seconds and you should see `Loading PCUAE, Please Read...` on the screen and it should checking if the autoboot startup script is installed and if it is, it will update it automatically, if its not installed then the Autoboot Mode Screen will appear so you can activate Autoboot Mode to install it.
-
-Now Highlight the `Yes or No buttons` on the screen by pressing the `Right Fire button` to `select Yes or No`, you can switch between them with the `Right Fire Button`, if you select `Yes` then select `yes` again after it to active Autoboot then it will activate Autoboot and copy the `Autoboot Start-up Script` to the firmware then PCUAE will be able to boot by itself, if you pick `No` then it will go back to the firmware carousel, if you install Autoboot Mode then it tell you its completed it and then should reboot the THEC64 and autoboot into PCUAE and thats it.
+2. Now select `Apply Button` and then press Left Fire again, PCUAE will start and you will see a black screen for about 5 or 10 seconds and you should see a blue screen on the screen and it should checking if the autoboot startup script is installed and if it is, it will update it automatically, if its not installed then the Autoboot Mode Screen will appear so you can activate Autoboot Mode to install it.
 
 
-3. It should take about 40 seconds for PCUAE to boot up and show the first carousel, it will boot into 1.6.1 but in PCUAE Mode but only if you have exported Favorites 1(PCUAE ONLY), it only needs Favorites 1 Gamelist View to load into PCUAE Mode if its not included then TheCarousel Firmware will load.
+3. It should take about 40 seconds for PCUAE to boot up and show the first carousel, it will boot into 1.6.1 but in PCUAE Mode but only if you have exported Favorites 1(THEC64 ONLY), it only needs Favorites 1 Gamelist View to load into PCUAE Mode if its not included then TheCarousel Firmware will load.
 
 **On THEA500 Mini:**
 1. Run `PCUAAE_StartUp(Firmware_v1.0.0).LHA` if your on Firmware v1.0.0 thats in the `PCUAE_Startup_A500` Folder in the USB Media Access Menu.

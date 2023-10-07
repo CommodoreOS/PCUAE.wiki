@@ -92,6 +92,10 @@ PCUAE Manager notifies you if there is a new version of PCUAE when it becomes av
 
 New site finally here... https://projectcarouselusb.eu I changed my mind about having a site, it needs one, downloads are available there too and other goodies.. :) you have to register on the site to download files and have access to the site.
 
+For THEA500 you can use the PCUAE Menu or the website to download PCUAE.
+
+On the PCUAE Menu if you want to download PCUAE when you open it you have to select option 2 Download PCUAE then pick a PCUAE you want to download, PCUAE All In One is in there too.
+
 
 Some of the files(EXE) look like they have a virus but its a false positive, antiviruses always says it has the same virus(Trojan:Script/Wacatac.H!ml) when it don't have one, it because it can see scripts in it and its getting confused, if it looked properly it would see the scripts are for Linux only not Windows.
 

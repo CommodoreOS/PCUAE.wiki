@@ -20,7 +20,7 @@ Now its PCUAE or  `***Project Carousel USB Anniversary Edition***`
 
 `Project` came from `Project Luna, Project ERIS`(from Mod My Classic), I was using `Project Luna` on my `Sega Mega Drive Mini` and `Project ERIS` on my `PS Classic` at the time and it gave me the idea for the name well the start of it, Project something... and then had `Carousel USB` in the back of my mind that came from `Carousel USB Chooser` that Fabafox made for THEC64(that I later added to PCUAE) then it all clicked in to place really, `Project Carousel USB`.
 
-And that's how `PCUAE` got its name... :) I always call it `PCUAE` now, its a lot easier... :) and PCUAE is not a name or word, it is its name abbreviated so say P.C.U.A.E so you say its letters only (P)roject (C)arousel (U)SB: (A)nniversary (E)dition.
+And that's how `PCUAE` got its name... :) I always call it `PCUAE` now, its a lot easier... :) and PCUAE is not a name or word, it is its name abbreviated so say P.C.U.A.E so you say its letters only (P)roject (C)arousel (U)SB (A)nniversary (E)dition.
 
 
 **What's New:**

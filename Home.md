@@ -299,7 +299,7 @@ Main Modes
 
 3. (THEC64/THEA500) ATARI Mode - Load Atari 8Bit Machines(800/600XL/800XL/65XE/130XE) Load Atari 16bit Machines(520ST/1040ST/MEGA/TT/FALCON), change it using The ATARI Mode Menu in The Mode Changer.
 
-4.  Linux Mode(THEC64/THEA500)  –  Turn the machine in to a Linux system, you can edit CJM files or edit D64 files in PCUAE with this so do not need to use a PC to do it, Eg: Enable Accurate Disk by editing the D64 File with _AD and change it name to Game_AD.d64 to load in it in USB Media Access in THEC64.
+4.  Linux Mode(THEC64/THEA500)  –  Turn the machine in to a Linux system[LXDE Linux System](https://en.wikipedia.org/wiki/LXDE), you can edit CJM files or edit D64 files in PCUAE with this so do not need to use a PC to do it, Eg: Enable Accurate Disk by editing the D64 File with _AD and change it name to Game_AD.d64 to load in it in USB Media Access in THEC64.
 
 
 5. RA Mode(THEC64) – Run Retroarch 1.7.0 and most of its Emulators, not all work because of THEC64 Models Ram, thats only 256MB on its PCB.

@@ -2,4 +2,4 @@ WiKI needs remaking, look at the main page now for info, most of it now you can 
 
 I removed this because it was too old and to much in it to read.
 
-Main Page: https://github.com/CommodoreOS/PCUAE/blob/main/README.md
+Main Page: https://github.com/CommodoreOS/PCUAE

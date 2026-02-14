@@ -7,3 +7,5 @@ Main Page: https://github.com/CommodoreOS/PCUAE
 Look here for help with Installing PCUAE: https://thec64community.online/board/59/pcuae-install-help-more 
 
 PCUAE Dumpy: https://github.com/CommodoreOS/PCUAE-Update/releases/download/pcuae-update/PCUAE-Dummy-Guide.pdf
+
+PCUAE Old Manual: https://github.com/CommodoreOS/PCUAE-Update/releases/download/pcuae-update/PCUAE_User_Manual.pdf
